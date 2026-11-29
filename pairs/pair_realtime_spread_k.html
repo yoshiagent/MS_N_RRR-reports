@@ -61,7 +61,7 @@
   .mf-title { font-size:.88rem; color:var(--th-text,#cbd5e1); margin:0 0 4px 0; font-weight:600; display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
   .mf-ts { font-size:.78rem; font-weight:400; color:var(--th-muted,#94a3b8); white-space:nowrap; }
   .mf-val { font-size:.8rem; font-weight:400; margin-right:auto; white-space:nowrap; }
-  #chart-t, #chart-v { width:100%; }
+  #chart-t, #chart-v, #chart-spi { width:100%; }
   .sw-wrap { box-sizing:border-box; width:100%; overflow-x:auto; }
   table.snap { width:100%; border-collapse:collapse; font-size:.82rem; white-space:nowrap; }
   table.snap th, table.snap td { padding:4px 8px; border:1px solid var(--th-border,#2d3f55); text-align:center; }
@@ -163,6 +163,14 @@
 <div id="chart-info">（點圖／◀▶ 或鍵盤 ← → 移游標 → 顯示當日 價差 OHLC ＋ MA20 ＋ 帶寬 ＋ Z20 ＋ 來源）</div>
 <div id="chart"></div>
 
+<div id="spi-section">
+  <div class="mf-h">📈 即時價差走勢 · <span id="spi-pair"></span></div>
+  <div class="mfcard">
+    <div class="mf-title">價差(A−B) 盤中走勢(元·5 秒·市價)<span class="mf-val" id="spi-val"></span><span class="mf-ts" id="spi-ts"></span></div>
+    <div id="chart-spi"></div>
+  </div>
+</div>
+
 <div id="mf-section">
   <div class="mf-h">🔍 主力動向觀察 · <span id="mf-pair"></span></div>
   <div class="mfcard">
@@ -239,10 +247,12 @@
   <b style="color:var(--th-amber,#fcd34d);">━琥珀折線 = SHSL 結構線</b>(confirmed SH/SL 依時序連線·<b style="color:var(--th-red,#f87171);">▼SH 波段高</b>/<b style="color:var(--th-green,#4ade80);">▲SL 波段低</b>·┄虛線=延伸到當前未確認候選):規則同 shsl_agent 正典(swing_core.find_swings_3stage·三條件硬閘+SH-F 快速路徑·ATR zigzag),對本頁同款價差K序列自算、<b>每日</b>匯出(rt_shsl.json·今日 live 棒不在內·確認轉折延遲≤1 日屬預期),與 <a href="spread_candle_block.html" style="color:var(--th-blue,#93c5fd);">B22 ①格</a>同法。
   ◆ = <b>MA20 扣抵記號</b>(現行 MA20 窗最舊一根,下一交易日換窗即被扣掉=月線扣抵慣例的價差版):<b style="color:var(--th-red,#f87171);">紅◆</b>=最新收盤&gt;扣抵值(中軸傾向上彎·偏 A)/<b style="color:var(--th-green,#4ade80);">綠◆</b>=&lt;扣抵值(下彎·偏 B);今日 live 棒盤中變動時顏色即時跟著更新,與 <a href="spread_candle_block.html" style="color:var(--th-blue,#93c5fd);">B22 ①格</a>同款記號。
   K線正下方 <b style="color:var(--th-blue,#60a5fa);">價差(A−B) 折線</b> = 兩檔還原收盤相減(元·與訊息列元價差同源·末筆=今日 live 併棒即時);白細橫線 = <b>y=0 正負分界</b>(軸強制含 0,價差恆正的配對才看得到分界);格標題 = 游標日 價差(附增減箭頭)+<b>兩檔成交價/漲跌/漲跌幅</b>(紅漲綠跌·較前一有值日·末筆=盤中即時),仿 <a href="spread_candle_block.html" style="color:var(--th-blue,#93c5fd);">B22 ②格</a>。
+  <b style="color:var(--th-amber,#fbbf24);">┅琥珀虛線 = 可見區間最高/最低、┈點線 = 2/3·1/3</b>(高−低三等分·各線右端標值):隨範圍鈕(1月/3月/6月/全部)重算,今日 live 棒創區間新高/新低時盤中即時跟著移動;價差落在上 1/3 帶 = 區間相對高檔、下 1/3 帶 = 相對低檔(僅位置參考),與 B22 ②格同款。
   <b style="color:var(--th-amber,#fbbf24);">MACD(12/26/9)</b> = 直接算在價差 ln(A/B) 上的動能(非個股):<b style="color:var(--th-amber,#fbbf24);">DIF</b>(琥珀)與 <b style="color:var(--th-blue,#60a5fa);">DEA</b>(藍)黃金/死亡交叉、柱(OSC)零軸翻正/翻負,輔助判斷價差趨勢轉折;因算在對數價差上,數值量級與個股 MACD 不同(此配對約 0.0x~0.1x),判讀看<b>交叉方向與零軸正負</b>即可,不必與個股數值互相比較。
   <b style="color:var(--th-cyan,#22d3ee);">相對價量淨力(線)</b> = B26a(Δ金額增減%×Δ漲跌% 4Q相位)Q1−Q3 淨力量(−100~+100)：＋= A 量價動能雙優力量／−= B;參考線 ±20=主導·±5=NEUTRAL;<b>每日</b>序列(非即時·當日收盤後更新),與 <a href="relative_pv_phase_chg_block.html" style="color:var(--th-blue,#93c5fd);">B26a 頁</a>/<a href="spread_candle_block.html" style="color:var(--th-blue,#93c5fd);">B22 ④格</a>同源。
   ③ <b>CP_power(柱)</b> = B2 相位(PAB×CAB) Q1−Q3 象限力量差(近 20 日窗)：紅≥0 偏抱 A / 綠&lt;0 偏換 B;
   <b style="color:var(--th-pink,#e879f9);">CAB20(線)</b> = Qpower20(A)−Qpower20(B)(當日純籌碼淨力差·±0.05 為決策門檻)。二者為<b>每日</b>序列(pair_rotation journal·非即時),與 <a href="spread_candle_block.html" style="color:var(--th-blue,#93c5fd);">B22 ③格</a>同源。
+  K 線圖下方「<b style="color:var(--th-blue,#60a5fa);">即時價差走勢</b>」= 本配對兩檔盤中成交價相減(A−B·<b>市價</b>·元·每 5 秒一點,讀 rt_intraday.json + 5 秒增量;任一腿報價過期該點斷線);<b style="color:var(--th-amber,#fbbf24);">琥珀虛線 = 昨收價差</b>(兩檔昨收相減)作盤中基準,標題列 = 現價差／較昨收增減／盤中高低。注意:日K與第二圖用<b>還原價</b>,本格用市價,除權息前後兩者會有落差。
   下方「主力動向觀察」為本配對兩檔的 T(主力)/V(主散背離)盤中走勢,自 poller 啟動起累積(讀 rt_intraday.json + 5 秒增量),與 <a href="pair_mainforce_live.html" style="color:var(--th-blue,#93c5fd);">主力動向 12 檔版</a>同源。
   資料源:XQ 全球贏家 RTD(即時)+ FinMind 還原價(歷史,stockHisData)。
 </footer>
@@ -541,6 +551,8 @@ function draw(){
   }
   if (yLo===Infinity){ yLo=Math.min(...sl.filter(x=>x!=null)); yHi=Math.max(...sh.filter(x=>x!=null)); }
   const pad = (yHi - yLo) * 0.06 || 0.01;
+  // 價差(元)可見區間原始高低(強制含 0 之前)→ 四水平線用(同 B22 ② qlo/qhi 口徑)
+  const qlo = pdn, qhi = pdx;
   // 價差(元)軸強制含 0(仿 B22 ② yfit:價差恆正的配對否則永遠看不到正負分界線)
   if (pdn===Infinity){ pdn=0; pdx=1; }
   if (pdn>0) pdn=0; if (pdx<0) pdx=0;
@@ -624,6 +636,25 @@ function draw(){
     { type:"scatter", mode:"lines", x:xIdx, y:pdArr, name:"價差(元)", yaxis:"y5",
       line:{color:"#60a5fa", width:1.5}, connectgaps:false, hoverinfo:"skip", showlegend:false },
   );
+  // 價差(元)可見區間四水平線(2026-11-29 CIO·同 B22 ②格):可見窗 i0~i1 元價差
+  //   最高−最低三等分 → ┅琥珀虛線=高/低、┈點線=2/3·1/3,右端標值。draw() 每次依
+  //   範圍鈕與 5 秒輪詢重算(今日 live 棒創區間新高/低時線即時跟著動);游標只 relayout
+  //   shapes/annotations 不動 trace。窗內無價差值則不畫。
+  if (qlo !== Infinity){
+    const qs = (qhi - qlo) / 3;
+    const qLines = [[0,"高",qhi],[0,"低",qlo],[1,"2/3",qlo+2*qs],[1,"1/3",qlo+qs]];
+    const qx = [[],[]], qy = [[],[]], qt = [[],[]];
+    qLines.forEach(([b, lab, v]) => {
+      const vv = Math.round(v*100)/100;
+      qx[b].push(i0, i1, null); qy[b].push(vv, vv, null); qt[b].push("", `${lab} ${v.toFixed(1)}`, "");
+    });
+    [["PDQ_EXT", "rgba(251,191,36,0.62)", "dash"], ["PDQ_MID", "rgba(251,191,36,0.40)", "dot"]]
+      .forEach(([nm, col, dsh], b) => traces.push({
+        type:"scatter", mode:"lines+text", x:qx[b], y:qy[b], text:qt[b], name:nm, yaxis:"y5",
+        line:{color:col, width:1, dash:dsh}, connectgaps:false,
+        textposition:"top left", textfont:{size:9, color:"rgba(251,191,36,0.85)"},
+        hoverinfo:"skip", showlegend:false }));
+  }
   // MACD:柱(OSC·正紅負綠) + DIF/DEA 線
   traces.push(
     { type:"bar", x:xIdx, y:mdOsc, name:"MACD柱", yaxis:"y2", opacity:.8,
@@ -938,8 +969,58 @@ function mfLayout(){
             zeroline:true, zerolinecolor:T("--th-border2","#334155"), zerolinewidth:1.5 },
   };
 }
+/* ── 即時價差走勢(2026-11-29 CIO·主力動向觀察上方一格):當前配對 pA−pB(市價·元)
+   逐 5 秒樣本(MF.p:seed rt_intraday + appendIntraday 增量);任一腿 null(非 fresh)該點斷線。
+   琥珀虛線=昨收價差(prev_close A−B)作盤中基準;標題=現價差+較昨收+盤中高/低。
+   與 T/V 圖同一重繪路徑(drawMainforce)·同 hovermode:x 互動 */
+function drawSpreadIntra(){
+  const p = currentPair(), sa = p.stocks[0], sb = p.stocks[1];
+  const a = MF[sa.symbol] || {p:[]}, b = MF[sb.symbol] || {p:[]};
+  const ys = mfTimes.map((_, i) => (a.p[i]!=null && b.p[i]!=null) ? Math.round((a.p[i]-b.p[i])*100)/100 : null);
+  const qa = QUOTES && QUOTES.stocks ? QUOTES.stocks[sa.symbol] : null;
+  const qb = QUOTES && QUOTES.stocks ? QUOTES.stocks[sb.symbol] : null;
+  const base = (qa && qb && qa.prev_close!=null && qb.prev_close!=null)
+             ? Math.round((qa.prev_close - qb.prev_close)*100)/100 : null;
+  const traces = [{
+    type:"scatter", mode:"lines", name:`價差(${sa.name[0]}−${sb.name[0]})`,
+    x:mfTimes.slice(), y:ys, connectgaps:false, line:{color:"#60a5fa", width:1.9},
+    hovertemplate:"價差 %{y:.2f} 元<extra>%{x}</extra>",
+    hoverlabel:{bgcolor:"#1e293b", bordercolor:"#334155", font:{color:"#e2e8f0", size:12}},
+  }];
+  if (base != null && mfTimes.length){
+    traces.push({ type:"scatter", mode:"lines", name:"昨收價差",
+      x:[mfTimes[0], mfTimes[mfTimes.length-1]], y:[base, base],
+      line:{color:"rgba(251,191,36,0.6)", width:1, dash:"dash"}, hoverinfo:"skip" });
+  }
+  const lay = mfLayout();
+  lay.yaxis.zeroline = false;                    // 盤中價差不強制含 0(恆正配對會被擠扁)
+  Plotly.react("chart-spi", traces, lay, CFG_MF);
+
+  const elP = $("#spi-pair");
+  if (elP) elP.innerHTML = `<span style="color:${VA_C}">${sa.name}</span> − <span style="color:${VB_C}">${sb.name}</span>`;
+  let li = -1; for (let i = ys.length-1; i >= 0; i--){ if (ys[i] != null){ li = i; break; } }
+  const valEl = $("#spi-val"), tsEl = $("#spi-ts");
+  if (li < 0){
+    if (valEl) valEl.innerHTML = `<span class="neutral">(今日尚無盤中資料·poller 開盤後每 5 秒累積)</span>`;
+    if (tsEl) tsEl.textContent = "";
+    return;
+  }
+  const cur = ys[li], vs = ys.filter(v => v != null);
+  const hi = Math.max(...vs), lo = Math.min(...vs);
+  const sg = v => (v >= 0 ? "+" : "") + v.toFixed(2);
+  const cc = cur >= 0 ? "pos" : "neg";
+  let chg = "";
+  if (base != null){
+    const d = cur - base;
+    chg = `　較昨收 <span class="${d>0?"pos":d<0?"neg":"neutral"}">${sg(d)}</span>`;
+  }
+  if (valEl) valEl.innerHTML = `現 <span class="${cc}">${sg(cur)}</span> 元${chg}`
+    + `　<span class="neutral">盤中高 ${sg(hi)}／低 ${sg(lo)}</span>`;
+  if (tsEl) tsEl.textContent = `圖 @ ${mfTimes[li]}`;
+}
 function drawMainforce(){
   if (!HIST) return;
+  drawSpreadIntra();
   Plotly.react("chart-t", mfTraces("t"), mfLayout(), CFG_MF);
   Plotly.react("chart-v", mfTraces("v"), mfLayout(), CFG_MF);
   const p = currentPair(), el = $("#mf-pair");
