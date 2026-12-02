@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "n_pairs": 6,
-  "n_z_gate_passed": 2,
+  "n_z_gate_passed": 1,
   "n_strong": 0,
-  "n_strong_stays_strong": 0,
+  "n_strong_stays_strong": 1,
   "z_mode": "gate",
   "weights": {
     "z_reversal": 30,
@@ -25,13 +25,13 @@
       ],
       "signal": "no_action",
       "z_gate_passed": false,
-      "zscore": -2.46,
+      "zscore": -3.04,
       "switch_direction": null,
       "switch_into": null,
       "components": {
         "rcga": {
-          "score": 55.0,
-          "src": "YELLOW"
+          "score": 20.0,
+          "src": "RED"
         },
         "rcr": {
           "score": null,
@@ -54,7 +54,7 @@
         "box": 20
       },
       "switch_score": null,
-      "switch_score_ref": 55.0,
+      "switch_score_ref": 20.0,
       "strong_stays_strong": false,
       "trim": null,
       "recommendation": {
@@ -76,7 +76,7 @@
       ],
       "signal": "switch_to_A",
       "z_gate_passed": true,
-      "zscore": -1.0,
+      "zscore": -0.85,
       "switch_direction": "A",
       "switch_into": {
         "code": "3006",
@@ -88,7 +88,7 @@
           "src": "YELLOW"
         },
         "rcr": {
-          "score": 1.96,
+          "score": 14.79,
           "src": "no_rotation"
         },
         "box": {
@@ -109,14 +109,26 @@
         "rcr": 25,
         "box": 20
       },
-      "switch_score": 33.2,
-      "switch_score_ref": 33.2,
-      "strong_stays_strong": false,
-      "trim": null,
+      "switch_score": 37.8,
+      "switch_score_ref": 37.8,
+      "strong_stays_strong": true,
+      "trim": {
+        "target": {
+          "code": "3035",
+          "name": "智原"
+        },
+        "pct_range": [
+          0,
+          20
+        ],
+        "sell_chip_state": "no_signal",
+        "buy_chip_state": "no_signal",
+        "sell_mbs_increasing": true
+      },
       "recommendation": {
-        "label": "Z 到但籌碼/結構不支持 · 觀望",
-        "color": "#ef4444",
-        "icon": "🚫"
+        "label": "強者恆強 · 延後換股 · 減碼 智原 0–20% · 等待",
+        "color": "#a78bfa",
+        "icon": "💪"
       }
     },
     {
@@ -130,33 +142,28 @@
         "華邦電",
         "南亞科"
       ],
-      "signal": "switch_to_A",
-      "z_gate_passed": true,
-      "zscore": -1.09,
-      "switch_direction": "A",
-      "switch_into": {
-        "code": "2344",
-        "name": "華邦電"
-      },
+      "signal": "no_action",
+      "z_gate_passed": false,
+      "zscore": -2.28,
+      "switch_direction": null,
+      "switch_into": null,
       "components": {
         "rcga": {
           "score": 20.0,
           "src": "RED"
         },
         "rcr": {
-          "score": 1.32,
+          "score": null,
           "src": "no_rotation"
         },
         "box": {
-          "score": 90.0,
-          "src": "above_up",
-          "healthy": true
+          "score": null,
+          "src": null,
+          "healthy": null
         }
       },
       "active_weights": {
-        "rcga": 25,
-        "rcr": 25,
-        "box": 20
+        "rcga": 25
       },
       "z_mode": "gate",
       "weights": {
@@ -165,14 +172,14 @@
         "rcr": 25,
         "box": 20
       },
-      "switch_score": 33.3,
-      "switch_score_ref": 33.3,
+      "switch_score": null,
+      "switch_score_ref": 20.0,
       "strong_stays_strong": false,
       "trim": null,
       "recommendation": {
-        "label": "Z 到但籌碼/結構不支持 · 觀望",
-        "color": "#ef4444",
-        "icon": "🚫"
+        "label": "延後 · Z60 未過換股門檻",
+        "color": "#64748b",
+        "icon": "⏸"
       }
     },
     {
@@ -186,33 +193,28 @@
         "上銀",
         "大銀微系統"
       ],
-      "signal": "hold_B",
+      "signal": "no_action",
       "z_gate_passed": false,
-      "zscore": -0.68,
-      "switch_direction": "B",
-      "switch_into": {
-        "code": "4576",
-        "name": "大銀微系統"
-      },
+      "zscore": -2.5,
+      "switch_direction": null,
+      "switch_into": null,
       "components": {
         "rcga": {
           "score": 20.0,
           "src": "RED"
         },
         "rcr": {
-          "score": 12.02,
+          "score": null,
           "src": "no_rotation"
         },
         "box": {
-          "score": 60.0,
-          "src": "inbox_up",
-          "healthy": true
+          "score": null,
+          "src": null,
+          "healthy": null
         }
       },
       "active_weights": {
-        "rcga": 25,
-        "rcr": 25,
-        "box": 20
+        "rcga": 25
       },
       "z_mode": "gate",
       "weights": {
@@ -222,7 +224,7 @@
         "box": 20
       },
       "switch_score": null,
-      "switch_score_ref": 28.6,
+      "switch_score_ref": 20.0,
       "strong_stays_strong": false,
       "trim": null,
       "recommendation": {
@@ -244,7 +246,7 @@
       ],
       "signal": "hold_B",
       "z_gate_passed": false,
-      "zscore": -1.0,
+      "zscore": -0.9,
       "switch_direction": "B",
       "switch_into": {
         "code": "3035",
@@ -256,7 +258,7 @@
           "src": "YELLOW"
         },
         "rcr": {
-          "score": 28.19,
+          "score": 1.75,
           "src": "no_rotation"
         },
         "box": {
@@ -278,7 +280,7 @@
         "box": 20
       },
       "switch_score": null,
-      "switch_score_ref": 42.6,
+      "switch_score_ref": 33.1,
       "strong_stays_strong": false,
       "trim": null,
       "recommendation": {
@@ -300,7 +302,7 @@
       ],
       "signal": "hold_A",
       "z_gate_passed": false,
-      "zscore": 1.32,
+      "zscore": 1.27,
       "switch_direction": "A",
       "switch_into": {
         "code": "2492",
@@ -312,7 +314,7 @@
           "src": "RED"
         },
         "rcr": {
-          "score": 1.4,
+          "score": 1.71,
           "src": "no_rotation"
         },
         "box": {
@@ -334,7 +336,7 @@
         "box": 20
       },
       "switch_score": null,
-      "switch_score_ref": 24.8,
+      "switch_score_ref": 24.9,
       "strong_stays_strong": false,
       "trim": null,
       "recommendation": {
@@ -345,6 +347,6 @@
     }
   ],
   "schema_version": "v1",
-  "generated_at": "2026-12-01T22:30:34",
+  "generated_at": "2026-12-02T22:31:10",
   "available": true
 }

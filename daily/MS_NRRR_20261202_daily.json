@@ -1,0 +1,2389 @@
+{
+  "as_of": "2026-12-02",
+  "period": "daily",
+  "market": {
+    "as_of": "2026-12-02",
+    "market_state": "exit",
+    "score": 37,
+    "subscores": {
+      "twii_daily": 40,
+      "twii_weekly": 10,
+      "twii_monthly": 50,
+      "otci_weekly": 10,
+      "fx": 45,
+      "vix": 60,
+      "foreign_oi": 18,
+      "trust_oi": 87,
+      "dealer_oi": 39,
+      "market_insti": 21,
+      "market_margin": 65
+    },
+    "reason": [
+      "日線：收盤 > 日MA20、收盤 < 日MA60、日MA20 斜率向下",
+      "週線：收盤 < 週MA20、週MA20 斜率向下",
+      "月線：月收 < 月MA10、月MA10 斜率向上",
+      "OTC 週線：收盤 < 週MA20、週MA20 斜率向下",
+      "匯率：USDTWD 高出 60日均 +1.91%（台幣微貶）",
+      "VIX=19.1（中性）",
+      "外資台指期：未平倉 -108,075 口（外資淨空 > 6 萬（深空））；趨勢 5d 均 < 20d 均 5000 口（空單加碼）",
+      "投信台指期：未平倉 +104,449 口（投信淨多 ≥ 4 萬（強多））；趨勢 5d 均 > 20d 均 3000 口（持續加碼）",
+      "自營台指期：未平倉 -4,141 口（自營淨空 < 8000）；趨勢 5d 均 < 20d 均 2000 口",
+      "大盤法人現貨：外資+投信 5日 -2655 億（外資+投信 5日淨賣 ≥ 500 億）；近5日轉賣 (5d均<20d均)",
+      "散戶融資：大盤融資 20日 -0.5%（微減）；大盤券資比 2.43%",
+      "Z-score 模型：foreign_pressure=+0.52、etf_support=-0.19、市場結構分=-0.71（mild_bear）；RR 動態 Z 門檻=1.5"
+    ],
+    "allowed_action": "stop",
+    "foreign_pressure_score": 0.522,
+    "etf_support_score": -0.187,
+    "market_structure_score": -0.71,
+    "regime": "mild_bear",
+    "dynamic_z_threshold": 1.5,
+    "taiex_above_wma20": false,
+    "z_subscores": {
+      "Z_foreign_spot": 0.472,
+      "Z_foreign_fut": -1.728,
+      "Z_usdtwd": 0.728,
+      "Z_sox": null,
+      "Z_trust": 0.021,
+      "Z_hidiv_vol": -1.14,
+      "Z_mkt_dd_narrow": 0.165,
+      "Z_etf_holder": null
+    },
+    "raw_values": {
+      "foreign_spot_billion": -30.3,
+      "trust_billion": 111.6,
+      "foreign_fut_net_oi": -108075,
+      "foreign_fut_net_oi_chg": 2509,
+      "retail_net_oi": -7229,
+      "retail_net_oi_chg": -2574,
+      "retail_ratio_pct": -20.32,
+      "retail_ratio_pct_chg": -6.61,
+      "foreign_opt_pcr_net": 0.11,
+      "market_pcr_oi_pct": 57.11,
+      "market_pcr_vol_pct": 97.32,
+      "max_pain": 42000,
+      "max_pain_gap_pct": 1.81,
+      "usdtwd": 32.974,
+      "taiex": 41252.01,
+      "taiex_drawdown": -0.172
+    },
+    "z_stale_inputs": []
+  },
+  "n_shape": [
+    {
+      "symbol": "2603",
+      "n_shape_score": 89,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 100,
+        "pullback_test": 85,
+        "daily_pullback_quality": 75
+      },
+      "status": "candidate",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（256.0 > 221.3）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +27.98%（180.5 → 231.0）",
+        "[weekly_ma20] 週收 > 週MA20（高出 +7.1%）",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +5.0%",
+        "[pullback_test] 近 8 週內第 7 週曾觸及週MA20 ± 3%，目前已收回上方",
+        "[daily_pullback_quality] 距日MA20 +1.7%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.64×）"
+      ]
+    },
+    {
+      "symbol": "2618",
+      "n_shape_score": 85,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 70,
+        "weekly_ma20": 100,
+        "pullback_test": 85,
+        "daily_pullback_quality": 75
+      },
+      "status": "candidate",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（46.9 > 40.9）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 微幅上移 +1.35%",
+        "[weekly_ma20] 週收 > 週MA20（高出 +8.7%）",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +2.4%",
+        "[pullback_test] 近 8 週內第 7 週曾觸及週MA20 ± 3%，目前已收回上方",
+        "[daily_pullback_quality] 距日MA20 +0.9%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.28×）"
+      ]
+    },
+    {
+      "symbol": "2610",
+      "n_shape_score": 84,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 70,
+        "weekly_ma20": 85,
+        "pullback_test": 85,
+        "daily_pullback_quality": 100
+      },
+      "status": "candidate",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（21.9 > 20.4）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 微幅上移 +0.75%",
+        "[weekly_ma20] 週收 > 週MA20（高出 +4.4%）",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +0.6%",
+        "[pullback_test] 近 8 週內第 8 週曾觸及週MA20 ± 3%，目前已收回上方",
+        "[daily_pullback_quality] 距日MA20 -1.8%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.67× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "1303",
+      "n_shape_score": 83,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 50,
+        "weekly_ma20": 100,
+        "pullback_test": 85,
+        "daily_pullback_quality": 85
+      },
+      "status": "candidate",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（254.0 > 189.3）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 近 30 週內 swing low 不足，給予中性 50",
+        "[weekly_ma20] 週收 > 週MA20（高出 +5.8%）",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +6.2%",
+        "[pullback_test] 近 8 週內第 8 週曾觸及週MA20 ± 3%，目前已收回上方",
+        "[daily_pullback_quality] 距日MA20 -1.2%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.92×）"
+      ]
+    },
+    {
+      "symbol": "2884",
+      "n_shape_score": 72,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 60,
+        "pullback_test": 60,
+        "daily_pullback_quality": 70
+      },
+      "status": "candidate",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（39.1 > 37.5）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +34.91%（32.8 → 44.2）",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +3.7%",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 -9.8%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.86× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2609",
+      "n_shape_score": 71,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "candidate",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（57.1 > 54.4）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +22.96%（47.2 → 58.1）",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +2.5%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -0.6%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.66× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "1301",
+      "n_shape_score": 67,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 70
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（61.4 > 58.4）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +15.69%（52.9 → 61.2）",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +1.3%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -3.6%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.58× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2615",
+      "n_shape_score": 66,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 75
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（105.0 > 93.6）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 上移 +3.29%",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +4.5%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +0.7%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.58×）"
+      ]
+    },
+    {
+      "symbol": "2885",
+      "n_shape_score": 64,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 45,
+        "pullback_test": 30,
+        "daily_pullback_quality": 75
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（65.8 > 61.0）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +7.61%（61.8 → 66.5）",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +0.9%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -0.3%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.04×）"
+      ]
+    },
+    {
+      "symbol": "2881",
+      "n_shape_score": 63,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 55
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（138.0 > 126.7）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 上移 +2.49%",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +2.7%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -5.8%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.90×）"
+      ]
+    },
+    {
+      "symbol": "2887",
+      "n_shape_score": 63,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 45
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（33.9 > 32.7）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +25.90%（31.9 → 40.1）",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +1.3%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -8.4%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.05×）"
+      ]
+    },
+    {
+      "symbol": "2891",
+      "n_shape_score": 61,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 45
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（66.5 > 63.6）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 上移 +2.31%",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +1.2%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -7.4%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.10×）"
+      ]
+    },
+    {
+      "symbol": "2882",
+      "n_shape_score": 61,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 45
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（102.0 > 96.9）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 上移 +4.86%",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +1.4%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -4.1%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.53×）"
+      ]
+    },
+    {
+      "symbol": "2886",
+      "n_shape_score": 61,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 45
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（49.0 > 45.8）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 上移 +4.24%",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +2.4%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -5.9%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.71×）"
+      ]
+    },
+    {
+      "symbol": "2207",
+      "n_shape_score": 60,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 50,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 75
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（525.0 > 505.1）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 近 30 週內 swing low 不足，給予中性 50",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +1.8%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -0.6%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.31×）"
+      ]
+    },
+    {
+      "symbol": "9904",
+      "n_shape_score": 60,
+      "subscores": {
+        "monthly_breakout": 60,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 45,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "watch",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（24.9 > 24.9）",
+        "[monthly_breakout] 月MA10 斜率非向上",
+        "[weekly_higher_low] 週 swing low 上移 +4.29%",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +0.6%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -2.1%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.58× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2382",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 273.5 < 月MA10 307.7 且斜率向下",
+        "[weekly_higher_low] 否決：週線最近 swing low 247.5 < 前一個 279.0（破壞底底高，-11.29%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-2.543)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 -1.1%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.72× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "3231",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 85
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（165.0 > 161.0）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 否決：週線最近 swing low 173.5 < 前一個 178.0（破壞底底高，-2.53%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-1.149)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +1.4%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.94×）"
+      ]
+    },
+    {
+      "symbol": "2376",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 70,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 55
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 微幅上移 +1.64%",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-4.372)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -4.9%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.97×）"
+      ]
+    },
+    {
+      "symbol": "2356",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 55
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 42.0 < 月MA10 54.8 且斜率向下",
+        "[weekly_higher_low] 否決：週線最近 swing low 37.7 < 前一個 56.3（破壞底底高，-33.04%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-1.291)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 -6.7%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.91×）"
+      ]
+    },
+    {
+      "symbol": "3017",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 50,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 40
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（2830.0 > 2805.5）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 近 30 週內 swing low 不足，給予中性 50",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-3.839)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +5.8%（略高）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.04×）"
+      ]
+    },
+    {
+      "symbol": "3324",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 45
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 否決：週線最近 swing low 810.0 < 前一個 950.1（破壞底底高，-14.75%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-1.693)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 -8.8%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.14×）"
+      ]
+    },
+    {
+      "symbol": "2308",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 1125.0 < 月MA10 1690.4 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +9.47%（1425.0 → 1560.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-40.711)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +0.6%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.90× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2330",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 55,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（2310.0 > 2287.4）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 近似持平 -1.36%（雜訊範圍，給中性 55）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-10.294)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +4.4%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.87× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2454",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（3925.0 > 3681.5）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 否決：週線最近 swing low 3115.0 < 前一個 3655.0（破壞底底高，-14.77%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-10.455)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +3.5%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.87× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2303",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 75
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 否決：週線最近 swing low 79.4 < 前一個 112.0（破壞底底高，-29.11%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-1.916)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 -0.7%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.05×）"
+      ]
+    },
+    {
+      "symbol": "3711",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 85
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +21.16%（465.5 → 564.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-2.226)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +3.8%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.98×）"
+      ]
+    },
+    {
+      "symbol": "2449",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 85
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 194.5 < 月MA10 258.4 且斜率向下",
+        "[weekly_higher_low] 否決：週線最近 swing low 195.0 < 前一個 250.0（破壞底底高，-22.01%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-2.942)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +0.0%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.98×）"
+      ]
+    },
+    {
+      "symbol": "3034",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 85
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 上移 +4.71%",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-3.233)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -0.6%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.95×）"
+      ]
+    },
+    {
+      "symbol": "2379",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 75,
+        "pullback_test": 85,
+        "daily_pullback_quality": 75
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（729.0 > 670.3）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 否決：週線最近 swing low 658.0 < 前一個 680.0（破壞底底高，-3.24%）",
+        "[weekly_ma20] 週收 > 週MA20（高出 +0.4%）",
+        "[pullback_test] 近 8 週內第 8 週曾觸及週MA20 ± 3%，目前已收回上方",
+        "[daily_pullback_quality] 距日MA20 +0.7%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.20×）"
+      ]
+    },
+    {
+      "symbol": "6488",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +12.08%（778.0 → 872.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-24.833)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +3.2%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.86× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "8046",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 45
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +27.53%（792.0 → 1010.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-15.662)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -10.5%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.64×）"
+      ]
+    },
+    {
+      "symbol": "3037",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 40
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +33.69%（653.0 → 873.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-11.606)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +8.5%（略高）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.09×）"
+      ]
+    },
+    {
+      "symbol": "6213",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 60,
+        "pullback_test": 60,
+        "daily_pullback_quality": 0
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（516.0 > 413.3）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +103.38%（237.0 → 482.0）",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +3.7%",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 否決：日收高出日MA20 +10.5%（追高風險）"
+      ]
+    },
+    {
+      "symbol": "2383",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 0
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +18.48%（3912.1 → 4635.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-88.772)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 否決：日收高出日MA20 +11.0%（追高風險）"
+      ]
+    },
+    {
+      "symbol": "2368",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 75
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 921.0 < 月MA10 1078.4 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +34.75%（705.0 → 950.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-1.113)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +1.5%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.15×）"
+      ]
+    },
+    {
+      "symbol": "2367",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 0
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 45.4 < 月MA10 50.2 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +20.33%（32.9 → 39.5）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-0.200)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 否決：日收高出日MA20 +26.2%（追高風險）"
+      ]
+    },
+    {
+      "symbol": "3043",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 17.0 < 月MA10 19.7 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +7.90%（18.4 → 19.8）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-0.230)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 -1.9%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.34× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "3008",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +57.83%（3636.8 → 5740.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-17.597)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -2.2%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.87× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2354",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 否決：週線最近 swing low 51.2 < 前一個 53.1（破壞底底高，-3.60%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-0.672)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -2.1%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.62× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "3105",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 85,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 100,
+        "pullback_test": 85,
+        "daily_pullback_quality": 0
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（564.0 > 474.9）",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +20.17%（349.5 → 420.0）",
+        "[weekly_ma20] 週收 > 週MA20（高出 +22.9%）",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +4.4%",
+        "[pullback_test] 近 8 週內第 2 週曾觸及週MA20 ± 3%，目前已收回上方",
+        "[daily_pullback_quality] 否決：日收高出日MA20 +20.0%（追高風險）"
+      ]
+    },
+    {
+      "symbol": "3504",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 48.1 < 月MA10 66.8 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +28.33%（60.0 → 77.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-1.563)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -2.4%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.81× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "3027",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 70
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 12.9 < 月MA10 17.7 且斜率向下",
+        "[weekly_higher_low] 否決：週線最近 swing low 12.1 < 前一個 17.4（破壞底底高，-30.46%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-0.264)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -9.2%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.54× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2344",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 75
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 否決：週線最近 swing low 88.2 < 前一個 155.6（破壞底底高，-43.33%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-2.934)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +1.1%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.18×）"
+      ]
+    },
+    {
+      "symbol": "2408",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 50
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +44.57%（322.0 → 465.5）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-7.457)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +6.6%（略高）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.91×）"
+      ]
+    },
+    {
+      "symbol": "5269",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 70,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 微幅上移 +1.17%",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-12.635)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +2.4%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.63× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "3260",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 75
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 273.5 < 月MA10 354.6 且斜率向下",
+        "[weekly_higher_low] 週 swing low 上移 +2.67%",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-6.475)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 -1.8%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.09×）"
+      ]
+    },
+    {
+      "symbol": "8299",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 0
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 1770.0 < 月MA10 1970.7 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +31.49%（1445.0 → 1900.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-21.282)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 否決：日收高出日MA20 +11.3%（追高風險）"
+      ]
+    },
+    {
+      "symbol": "2451",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 85
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 否決：週線最近 swing low 197.5 < 前一個 270.0（破壞底底高，-26.85%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-3.259)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +2.2%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量略縮（0.94×）"
+      ]
+    },
+    {
+      "symbol": "4977",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 55,
+        "weekly_ma20": 60,
+        "pullback_test": 30,
+        "daily_pullback_quality": 70
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 137.0 < 月MA10 163.6 且斜率向下",
+        "[weekly_higher_low] 週 swing low 近似持平 -1.25%（雜訊範圍，給中性 55）",
+        "[weekly_ma20] 週收 < 週MA20",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +1.1%",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -16.8%（深跌）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.63× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "3596",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 137.5 < 月MA10 160.1 且斜率向下",
+        "[weekly_higher_low] 否決：週線最近 swing low 163.5 < 前一個 175.5（破壞底底高，-6.84%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-2.261)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +1.4%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.69× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "3380",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 28.1 < 月MA10 31.4 且斜率向下",
+        "[weekly_higher_low] 週 swing low 上移 +2.94%",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-0.034)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +2.5%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.70× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "3491",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 60,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 100,
+        "pullback_test": 60,
+        "daily_pullback_quality": 0
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 > 月MA10（1635.0 > 1484.0）",
+        "[monthly_breakout] 月MA10 斜率非向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +17.16%（909.0 → 1065.0）",
+        "[weekly_ma20] 週收 > 週MA20（高出 +18.2%）",
+        "[weekly_ma20] 週MA20 過去 5 週上升 +2.2%",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 否決：日收高出日MA20 +17.8%（追高風險）"
+      ]
+    },
+    {
+      "symbol": "2345",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 0,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 40
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 1595.0 < 月MA10 1941.2 且斜率向下",
+        "[weekly_higher_low] 否決：週線最近 swing low 1770.0 < 前一個 1825.5（破壞底底高，-3.04%）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-45.210)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +8.9%（略高）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.15×）"
+      ]
+    },
+    {
+      "symbol": "4906",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 32.8 < 月MA10 37.3 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +5.13%（33.1 → 34.9）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-0.080)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +4.1%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.70× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "1503",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 165.5 < 月MA10 191.8 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +7.18%（181.0 → 194.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-2.426)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +1.3%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.67× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "1504",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 0,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 否決：月收 59.6 < 月MA10 65.7 且斜率向下",
+        "[weekly_higher_low] 週 swing low 明顯上移 +12.67%（60.0 → 67.6）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-0.531)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -0.5%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.86× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "6206",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +21.79%（108.8 → 132.5）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-1.587)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 -1.6%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.65× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "6669",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 90,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 75
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 明顯上移 +45.63%（1424.8 → 2075.0）",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-34.137)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 +0.0%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量未縮（1.22×）"
+      ]
+    },
+    {
+      "symbol": "2317",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 0,
+        "pullback_test": 60,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 上移 +2.31%",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-1.855)",
+        "[pullback_test] 近 8 週未明顯回測週MA20，給予中性 60",
+        "[daily_pullback_quality] 距日MA20 -0.5%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.87× 20日均量）"
+      ]
+    },
+    {
+      "symbol": "2105",
+      "n_shape_score": 0,
+      "subscores": {
+        "monthly_breakout": 45,
+        "weekly_higher_low": 80,
+        "weekly_ma20": 0,
+        "pullback_test": 30,
+        "daily_pullback_quality": 100
+      },
+      "status": "reject",
+      "reason": [
+        "[monthly_breakout] 月收 < 月MA10",
+        "[monthly_breakout] 月MA10 斜率向上",
+        "[weekly_higher_low] 週 swing low 上移 +2.58%",
+        "[weekly_ma20] 否決：週MA20 斜率向下 (-0.092)",
+        "[pullback_test] 近期觸及週MA20 但目前週收仍在 MA20 之下",
+        "[daily_pullback_quality] 距日MA20 +1.0%（位置適中）",
+        "[daily_pullback_quality] 近 5 日均量縮（0.89× 20日均量）"
+      ]
+    }
+  ],
+  "rrr_pairs": [
+    {
+      "pair": [
+        "2603",
+        "2884"
+      ],
+      "rrr_score": 90,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=42.0%(100) / B=40.2%(100)",
+        "[phase] 日報酬相關 +0.25",
+        "[cycle] 近 120 日 Z60 零軸交叉 11 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+3.02, min=-2.26）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 70,
+        "cycle": 90,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.42,
+          "vol_b": 0.402
+        },
+        "phase": {
+          "corr": 0.251
+        },
+        "cycle": {
+          "zero_crossings": 11
+        },
+        "mean_reversion": {
+          "z_max": 3.02,
+          "z_min": -2.26,
+          "span": 5.28
+        }
+      }
+    },
+    {
+      "pair": [
+        "2610",
+        "2884"
+      ],
+      "rrr_score": 90,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=33.7%(100) / B=40.2%(100)",
+        "[phase] 日報酬相關 +0.29",
+        "[cycle] 近 120 日 Z60 零軸交叉 9 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+3.50, min=-2.53）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 70,
+        "cycle": 90,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.337,
+          "vol_b": 0.402
+        },
+        "phase": {
+          "corr": 0.293
+        },
+        "cycle": {
+          "zero_crossings": 9
+        },
+        "mean_reversion": {
+          "z_max": 3.5,
+          "z_min": -2.53,
+          "span": 6.02
+        }
+      }
+    },
+    {
+      "pair": [
+        "2884",
+        "2609"
+      ],
+      "rrr_score": 90,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=40.2%(100) / B=35.7%(100)",
+        "[phase] 日報酬相關 +0.24",
+        "[cycle] 近 120 日 Z60 零軸交叉 7 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+2.23, min=-2.43）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 70,
+        "cycle": 90,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.402,
+          "vol_b": 0.357
+        },
+        "phase": {
+          "corr": 0.244
+        },
+        "cycle": {
+          "zero_crossings": 7
+        },
+        "mean_reversion": {
+          "z_max": 2.23,
+          "z_min": -2.43,
+          "span": 4.65
+        }
+      }
+    },
+    {
+      "pair": [
+        "2603",
+        "2610"
+      ],
+      "rrr_score": 86,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=42.0%(100) / B=33.7%(100)",
+        "[phase] 日報酬相關 +0.22",
+        "[cycle] 近 120 日 Z60 零軸交叉 3 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+2.04, min=-4.37）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 70,
+        "cycle": 75,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.42,
+          "vol_b": 0.337
+        },
+        "phase": {
+          "corr": 0.22
+        },
+        "cycle": {
+          "zero_crossings": 3
+        },
+        "mean_reversion": {
+          "z_max": 2.04,
+          "z_min": -4.37,
+          "span": 6.41
+        }
+      }
+    },
+    {
+      "pair": [
+        "2618",
+        "2884"
+      ],
+      "rrr_score": 84,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=41.5%(100) / B=40.2%(100)",
+        "[phase] 日報酬相關 +0.32",
+        "[cycle] 近 120 日 Z60 零軸交叉 9 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+3.15, min=-3.10）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 50,
+        "cycle": 90,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.415,
+          "vol_b": 0.402
+        },
+        "phase": {
+          "corr": 0.318
+        },
+        "cycle": {
+          "zero_crossings": 9
+        },
+        "mean_reversion": {
+          "z_max": 3.15,
+          "z_min": -3.1,
+          "span": 6.25
+        }
+      }
+    },
+    {
+      "pair": [
+        "2618",
+        "2609"
+      ],
+      "rrr_score": 82,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=41.5%(100) / B=35.7%(100)",
+        "[phase] 日報酬相關 +0.27",
+        "[cycle] 近 120 日 Z60 零軸交叉 2 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+4.10, min=-2.23）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 70,
+        "cycle": 55,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.415,
+          "vol_b": 0.357
+        },
+        "phase": {
+          "corr": 0.274
+        },
+        "cycle": {
+          "zero_crossings": 2
+        },
+        "mean_reversion": {
+          "z_max": 4.1,
+          "z_min": -2.23,
+          "span": 6.33
+        }
+      }
+    },
+    {
+      "pair": [
+        "2610",
+        "2609"
+      ],
+      "rrr_score": 82,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=33.7%(100) / B=35.7%(100)",
+        "[phase] 日報酬相關 +0.24",
+        "[cycle] 近 120 日 Z60 零軸交叉 2 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+3.83, min=-2.80）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 70,
+        "cycle": 55,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.337,
+          "vol_b": 0.357
+        },
+        "phase": {
+          "corr": 0.235
+        },
+        "cycle": {
+          "zero_crossings": 2
+        },
+        "mean_reversion": {
+          "z_max": 3.83,
+          "z_min": -2.8,
+          "span": 6.64
+        }
+      }
+    },
+    {
+      "pair": [
+        "2603",
+        "2618"
+      ],
+      "rrr_score": 77,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=42.0%(100) / B=41.5%(100)",
+        "[phase] 日報酬相關 +0.32",
+        "[cycle] 近 120 日 Z60 零軸交叉 5 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+1.73, min=-4.78）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 50,
+        "cycle": 90,
+        "mean_reversion": 75
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.42,
+          "vol_b": 0.415
+        },
+        "phase": {
+          "corr": 0.317
+        },
+        "cycle": {
+          "zero_crossings": 5
+        },
+        "mean_reversion": {
+          "z_max": 1.73,
+          "z_min": -4.78,
+          "span": 6.5
+        }
+      }
+    },
+    {
+      "pair": [
+        "2618",
+        "2610"
+      ],
+      "rrr_score": 77,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=41.5%(100) / B=33.7%(100)",
+        "[phase] 日報酬相關 +0.82",
+        "[cycle] 近 120 日 Z60 零軸交叉 12 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+3.71, min=-2.70）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 25,
+        "cycle": 90,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.415,
+          "vol_b": 0.337
+        },
+        "phase": {
+          "corr": 0.817
+        },
+        "cycle": {
+          "zero_crossings": 12
+        },
+        "mean_reversion": {
+          "z_max": 3.71,
+          "z_min": -2.7,
+          "span": 6.41
+        }
+      }
+    },
+    {
+      "pair": [
+        "2603",
+        "1303"
+      ],
+      "rrr_score": 76,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=42.0%(100) / B=93.5%(40)",
+        "[phase] 日報酬相關 +0.21",
+        "[cycle] 近 120 日 Z60 零軸交叉 5 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+1.60, min=-4.20）"
+      ],
+      "subscores": {
+        "volatility": 70,
+        "phase": 70,
+        "cycle": 90,
+        "mean_reversion": 75
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.42,
+          "vol_b": 0.935
+        },
+        "phase": {
+          "corr": 0.208
+        },
+        "cycle": {
+          "zero_crossings": 5
+        },
+        "mean_reversion": {
+          "z_max": 1.6,
+          "z_min": -4.2,
+          "span": 5.8
+        }
+      }
+    },
+    {
+      "pair": [
+        "1303",
+        "2884"
+      ],
+      "rrr_score": 76,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=93.5%(40) / B=40.2%(100)",
+        "[phase] 日報酬相關 +0.17",
+        "[cycle] 近 120 日 Z60 零軸交叉 12 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+3.36, min=-0.90）"
+      ],
+      "subscores": {
+        "volatility": 70,
+        "phase": 70,
+        "cycle": 90,
+        "mean_reversion": 75
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.935,
+          "vol_b": 0.402
+        },
+        "phase": {
+          "corr": 0.175
+        },
+        "cycle": {
+          "zero_crossings": 12
+        },
+        "mean_reversion": {
+          "z_max": 3.36,
+          "z_min": -0.9,
+          "span": 4.26
+        }
+      }
+    },
+    {
+      "pair": [
+        "1303",
+        "2609"
+      ],
+      "rrr_score": 76,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=93.5%(40) / B=35.7%(100)",
+        "[phase] 日報酬相關 +0.27",
+        "[cycle] 近 120 日 Z60 零軸交叉 6 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+3.51, min=-0.79）"
+      ],
+      "subscores": {
+        "volatility": 70,
+        "phase": 70,
+        "cycle": 90,
+        "mean_reversion": 75
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.935,
+          "vol_b": 0.357
+        },
+        "phase": {
+          "corr": 0.267
+        },
+        "cycle": {
+          "zero_crossings": 6
+        },
+        "mean_reversion": {
+          "z_max": 3.51,
+          "z_min": -0.79,
+          "span": 4.3
+        }
+      }
+    },
+    {
+      "pair": [
+        "2618",
+        "1303"
+      ],
+      "rrr_score": 67,
+      "status": "watch",
+      "reason": [
+        "[volatility] 年化波動 A=41.5%(100) / B=93.5%(40)",
+        "[phase] 日報酬相關 +0.34",
+        "[cycle] 近 120 日 Z60 零軸交叉 3 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+1.84, min=-3.52）"
+      ],
+      "subscores": {
+        "volatility": 70,
+        "phase": 50,
+        "cycle": 75,
+        "mean_reversion": 75
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.415,
+          "vol_b": 0.935
+        },
+        "phase": {
+          "corr": 0.339
+        },
+        "cycle": {
+          "zero_crossings": 3
+        },
+        "mean_reversion": {
+          "z_max": 1.84,
+          "z_min": -3.52,
+          "span": 5.36
+        }
+      }
+    },
+    {
+      "pair": [
+        "2610",
+        "1303"
+      ],
+      "rrr_score": 67,
+      "status": "watch",
+      "reason": [
+        "[volatility] 年化波動 A=33.7%(100) / B=93.5%(40)",
+        "[phase] 日報酬相關 +0.32",
+        "[cycle] 近 120 日 Z60 零軸交叉 3 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+1.74, min=-3.54）"
+      ],
+      "subscores": {
+        "volatility": 70,
+        "phase": 50,
+        "cycle": 75,
+        "mean_reversion": 75
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.337,
+          "vol_b": 0.935
+        },
+        "phase": {
+          "corr": 0.317
+        },
+        "cycle": {
+          "zero_crossings": 3
+        },
+        "mean_reversion": {
+          "z_max": 1.74,
+          "z_min": -3.54,
+          "span": 5.28
+        }
+      }
+    },
+    {
+      "pair": [
+        "2603",
+        "2609"
+      ],
+      "rrr_score": 62,
+      "status": "watch",
+      "reason": [
+        "[volatility] 年化波動 A=42.0%(100) / B=35.7%(100)",
+        "[phase] 日報酬相關 +0.76",
+        "[cycle] 近 120 日 Z60 零軸交叉 16 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+2.82, min=-1.71）"
+      ],
+      "subscores": {
+        "volatility": 100,
+        "phase": 25,
+        "cycle": 55,
+        "mean_reversion": 75
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.42,
+          "vol_b": 0.357
+        },
+        "phase": {
+          "corr": 0.755
+        },
+        "cycle": {
+          "zero_crossings": 16
+        },
+        "mean_reversion": {
+          "z_max": 2.82,
+          "z_min": -1.71,
+          "span": 4.53
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "pair": [
+        "2610",
+        "2609"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": -0.9606,
+      "zscore": 1.12,
+      "signal": "switch_to_B",
+      "confidence": 80,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=-0.9606, Z60=+1.12",
+        "近 20 日 Z 範圍 [+0.75, +2.68]",
+        "近期 Z 極大 +2.68 已折返至 +1.12（≤ +1.2） → 賣 2610 換 2609"
+      ]
+    },
+    {
+      "pair": [
+        "2603",
+        "2618"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": 1.6982,
+      "zscore": -0.76,
+      "signal": "switch_to_A",
+      "confidence": 70,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=+1.6982, Z60=-0.76",
+        "近 20 日 Z 範圍 [-2.15, +0.09]",
+        "近期 Z 極小 -2.15 已折返至 -0.76（≥ -1.2） → 賣 2618 換 2603"
+      ]
+    },
+    {
+      "pair": [
+        "2603",
+        "2610"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": 2.461,
+      "zscore": -0.21,
+      "signal": "switch_to_A",
+      "confidence": 50,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=+2.4610, Z60=-0.21",
+        "近 20 日 Z 範圍 [-1.63, +0.13]",
+        "近期 Z 極小 -1.63 已折返至 -0.21（≥ -1.2） → 賣 2610 換 2603"
+      ]
+    },
+    {
+      "pair": [
+        "2603",
+        "1303"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": 0.0078,
+      "zscore": 0.64,
+      "signal": "switch_to_B",
+      "confidence": 50,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=+0.0078, Z60=+0.64",
+        "近 20 日 Z 範圍 [-1.19, +1.60]",
+        "近期 Z 極大 +1.60 已折返至 +0.64（≤ +1.2） → 賣 2603 換 1303"
+      ]
+    },
+    {
+      "pair": [
+        "1303",
+        "2884"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": 1.8712,
+      "zscore": 1.05,
+      "signal": "switch_to_B",
+      "confidence": 50,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=+1.8712, Z60=+1.05",
+        "近 20 日 Z 範圍 [-0.90, +1.55]",
+        "近期 Z 極大 +1.55 已折返至 +1.05（≤ +1.2） → 賣 1303 換 2884"
+      ]
+    },
+    {
+      "pair": [
+        "1303",
+        "2609"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": 1.4925,
+      "zscore": 0.05,
+      "signal": "switch_to_B",
+      "confidence": 50,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=+1.4925, Z60=+0.05",
+        "近 20 日 Z 範圍 [-0.79, +1.55]",
+        "近期 Z 極大 +1.55 已折返至 +0.05（≤ +1.2） → 賣 1303 換 2609"
+      ]
+    },
+    {
+      "pair": [
+        "2618",
+        "2609"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": -0.1979,
+      "zscore": 1.45,
+      "signal": "hold_A",
+      "confidence": 30,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=-0.1979, Z60=+1.45",
+        "近 20 日 Z 範圍 [+0.90, +2.79]",
+        "近期無極端訊號，當前 RS 偏 A 多頭（Z=+1.45）"
+      ]
+    },
+    {
+      "pair": [
+        "2603",
+        "2884"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": 1.8791,
+      "zscore": 2.55,
+      "signal": "no_action",
+      "confidence": 40,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=+1.8791, Z60=+2.55",
+        "近 20 日 Z 範圍 [-0.86, +3.02]",
+        "Z=+2.55 ≥ +1.5（A 過強，等待折返）"
+      ]
+    },
+    {
+      "pair": [
+        "2884",
+        "2609"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": -0.3787,
+      "zscore": -2.43,
+      "signal": "no_action",
+      "confidence": 35,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=-0.3787, Z60=-2.43",
+        "近 20 日 Z 範圍 [-2.43, +1.49]",
+        "Z=-2.43 ≤ -1.5（A 過弱，等待折返）"
+      ]
+    },
+    {
+      "pair": [
+        "2618",
+        "2884"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": 0.1808,
+      "zscore": 2.18,
+      "signal": "no_action",
+      "confidence": 35,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=+0.1808, Z60=+2.18",
+        "近 20 日 Z 範圍 [-0.43, +2.98]",
+        "Z=+2.18 ≥ +1.5（A 過強，等待折返）"
+      ]
+    },
+    {
+      "pair": [
+        "2610",
+        "2884"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": -0.5819,
+      "zscore": 1.99,
+      "signal": "no_action",
+      "confidence": 25,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=-0.5819, Z60=+1.99",
+        "近 20 日 Z 範圍 [-0.33, +2.52]",
+        "Z=+1.99 ≥ +1.5（A 過強，等待折返）"
+      ]
+    },
+    {
+      "pair": [
+        "2618",
+        "2610"
+      ],
+      "as_of": "2026-12-02",
+      "rs_value": 0.7628,
+      "zscore": 1.96,
+      "signal": "no_action",
+      "confidence": 25,
+      "reason": [
+        "as_of=2026-12-02",
+        "RS=+0.7628, Z60=+1.96",
+        "近 20 日 Z 範圍 [-2.70, +3.71]",
+        "Z=+1.96 ≥ +1.5（A 過強，等待折返）"
+      ]
+    }
+  ],
+  "chips": {
+    "2603": {
+      "symbol": "2603",
+      "chip_score": 61,
+      "foreign_score": 90,
+      "investment_trust_score": 10,
+      "dealer_score": 65,
+      "main_force_score": 50,
+      "warning": [
+        "投信佔量比 5d=-49.87%（持續賣超）"
+      ],
+      "status": "neutral",
+      "stubbed": false,
+      "details": {
+        "foreign_pct_5d": 0.4756,
+        "foreign_pct_20d": 0.2111,
+        "trust_pct_5d": -0.4987,
+        "dealer_pct_5d": 0.0113,
+        "rows_used": 20
+      }
+    },
+    "2884": {
+      "symbol": "2884",
+      "chip_score": 21,
+      "foreign_score": 10,
+      "investment_trust_score": 10,
+      "dealer_score": 65,
+      "main_force_score": 50,
+      "warning": [
+        "外資佔量比 5d=-8.41% / 20d=-7.01%（持續賣超）",
+        "投信佔量比 5d=-5.69%（持續賣超）"
+      ],
+      "status": "reject",
+      "stubbed": false,
+      "details": {
+        "foreign_pct_5d": -0.0841,
+        "foreign_pct_20d": -0.0701,
+        "trust_pct_5d": -0.0569,
+        "dealer_pct_5d": 0.0166,
+        "rows_used": 20
+      }
+    },
+    "2610": {
+      "symbol": "2610",
+      "chip_score": 60,
+      "foreign_score": 50,
+      "investment_trust_score": 90,
+      "dealer_score": 40,
+      "main_force_score": 50,
+      "warning": [],
+      "status": "neutral",
+      "stubbed": false,
+      "details": {
+        "foreign_pct_5d": -0.1617,
+        "foreign_pct_20d": 0.2207,
+        "trust_pct_5d": 0.1855,
+        "dealer_pct_5d": -0.0103,
+        "rows_used": 20
+      }
+    },
+    "2609": {
+      "symbol": "2609",
+      "chip_score": 56,
+      "foreign_score": 37,
+      "investment_trust_score": 90,
+      "dealer_score": 55,
+      "main_force_score": 50,
+      "warning": [],
+      "status": "neutral",
+      "stubbed": false,
+      "details": {
+        "foreign_pct_5d": -0.0948,
+        "foreign_pct_20d": 0.0194,
+        "trust_pct_5d": 0.1644,
+        "dealer_pct_5d": -0.0005,
+        "rows_used": 20
+      }
+    },
+    "2618": {
+      "symbol": "2618",
+      "chip_score": 70,
+      "foreign_score": 65,
+      "investment_trust_score": 90,
+      "dealer_score": 55,
+      "main_force_score": 50,
+      "warning": [],
+      "status": "support",
+      "stubbed": false,
+      "details": {
+        "foreign_pct_5d": -0.0052,
+        "foreign_pct_20d": 0.122,
+        "trust_pct_5d": 0.0952,
+        "dealer_pct_5d": 0.0049,
+        "rows_used": 20
+      }
+    },
+    "1303": {
+      "symbol": "1303",
+      "chip_score": 46,
+      "foreign_score": 25,
+      "investment_trust_score": 75,
+      "dealer_score": 55,
+      "main_force_score": 50,
+      "warning": [
+        "外資佔量比 5d=-1.87% / 20d=-5.38%（持續賣超）"
+      ],
+      "status": "neutral",
+      "stubbed": false,
+      "details": {
+        "foreign_pct_5d": -0.0187,
+        "foreign_pct_20d": -0.0538,
+        "trust_pct_5d": 0.0233,
+        "dealer_pct_5d": -0.0006,
+        "rows_used": 20
+      }
+    }
+  },
+  "decisions": [
+    {
+      "pair": [
+        "2610",
+        "2609"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2603",
+        "2618"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2603",
+        "2610"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2603",
+        "1303"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "1303",
+        "2884"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "1303",
+        "2609"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2618",
+        "2609"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2603",
+        "2884"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2884",
+        "2609"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2618",
+        "2884"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2610",
+        "2884"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    },
+    {
+      "pair": [
+        "2618",
+        "2610"
+      ],
+      "allowed": false,
+      "position_action": "stop",
+      "position_size": "0%",
+      "risk_reason": [
+        "市場狀態 出清 → 最大部位 0%",
+        "市場進入出清區，停止積極換股"
+      ]
+    }
+  ]
+}
