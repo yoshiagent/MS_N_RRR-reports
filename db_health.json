@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02 22:00:42",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03 22:00:43",
+  "as_of": "2026-12-03",
   "fix_applied": true,
   "overall_status": "warning",
   "summary": {
@@ -18,13 +18,13 @@
       "message": "全部 8 個必要表存在",
       "detail": {
         "counts": {
-          "price": 3386712,
-          "indices": 3578,
-          "institutional": 3107792,
-          "futures": 2068,
-          "macro": 10523,
+          "price": 3389459,
+          "indices": 3582,
+          "institutional": 3129144,
+          "futures": 2069,
+          "macro": 10534,
           "symbols": 1935,
-          "signal_history": 173656,
+          "signal_history": 173882,
           "update_log": 1
         }
       },
@@ -36,14 +36,18 @@
       "name": "最新日資料齊全度",
       "category": "freshness",
       "status": "healthy",
-      "message": "最新日 2026-12-02 全市場 2748 檔齊全（≥ 1000）",
+      "message": "最新日 2026-12-03 全市場 2747 檔齊全（≥ 1000）",
       "detail": {
-        "latest_date": "2026-12-02",
-        "latest_count": 2748,
-        "second_date": "2026-12-01",
-        "second_count": 2750,
+        "latest_date": "2026-12-03",
+        "latest_count": 2747,
+        "second_date": "2026-12-02",
+        "second_count": 2748,
         "days_lag": 0,
         "recent_5": [
+          {
+            "date": "2026-12-03",
+            "n": 2747
+          },
           {
             "date": "2026-12-02",
             "n": 2748
@@ -59,10 +63,6 @@
           {
             "date": "2026-11-27",
             "n": 2857
-          },
-          {
-            "date": "2026-11-26",
-            "n": 2856
           }
         ]
       },
@@ -90,8 +90,8 @@
       "detail": {
         "future_dates": 0,
         "non_positive_close": 0,
-        "zero_volume": 58301,
-        "total_rows": 3386712,
+        "zero_volume": 58372,
+        "total_rows": 3389459,
         "zero_vol_pct": 1.72
       },
       "fixable": true,
@@ -102,7 +102,7 @@
       "name": "價量完整度",
       "category": "integrity",
       "status": "healthy",
-      "message": "近 138 交易日 price 檔數皆齊全（無部分缺料日）",
+      "message": "近 139 交易日 price 檔數皆齊全（無部分缺料日）",
       "detail": {},
       "fixable": false,
       "fix_applied": false,
@@ -115,17 +115,17 @@
       "message": "全部 2 個關鍵指數齊全",
       "detail": {
         "latest_per_index": {
-          "OTCI": {
+          "KOSPI": {
             "last_date": "2026-12-02",
-            "rows": 1189
+            "rows": 1200
           },
           "TWII": {
-            "last_date": "2026-12-02",
-            "rows": 1191
+            "last_date": "2026-12-03",
+            "rows": 1192
           },
-          "KOSPI": {
-            "last_date": "2026-11-30",
-            "rows": 1198
+          "OTCI": {
+            "last_date": "2026-12-03",
+            "rows": 1190
           }
         }
       },
@@ -140,20 +140,20 @@
       "message": "期貨/總經/三大法人皆 ≤ 7 天",
       "detail": {
         "futures": {
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-02",
           "days_lag": 1
         },
         "macro": {
+          "USDKRW": "2026-12-02",
+          "TWVIX": "2026-12-02",
+          "FEARGREED": "2026-12-02",
+          "SOX": "2026-12-01",
+          "USDTWD": "2026-12-02",
           "USDJPY": "2026-12-01",
-          "FEARGREED": "2026-11-30",
-          "USDKRW": "2026-11-30",
-          "VIX": "2026-11-30",
-          "SOX": "2026-11-30",
-          "TWVIX": "2026-11-30",
-          "USDTWD": "2026-11-30"
+          "VIX": "2026-12-02"
         },
         "institutional": {
-          "last_date": "2026-12-02",
+          "last_date": "2026-12-03",
           "days_lag": 0
         }
       },
@@ -169,27 +169,27 @@
       "detail": {
         "market_pcr": {
           "label": "全市場 PCR（TAIFEX 官方）",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-02",
           "days_lag": 1,
-          "rows": 5386
+          "rows": 5387
         },
         "max_pain": {
           "label": "TXO Max Pain",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-02",
           "days_lag": 1,
-          "rows": 2902
+          "rows": 2903
         },
         "foreign_opt": {
           "label": "外資選擇權淨 OI",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-02",
           "days_lag": 1,
-          "rows": 2068
+          "rows": 2069
         },
         "retail_oi": {
           "label": "散戶（小台）未平倉",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-02",
           "days_lag": 1,
-          "rows": 2068
+          "rows": 2069
         }
       },
       "fixable": false,
@@ -200,14 +200,14 @@
       "name": "Sector map 對照表",
       "category": "coverage",
       "status": "warning",
-      "message": "sector_map 已 139 天未更新（XQ csv 建議每月更新）",
+      "message": "sector_map 已 140 天未更新（XQ csv 建議每月更新）",
       "detail": {
         "total": 1981,
         "with_xq": 1940,
         "with_theme": 1853,
         "with_mcap": 1961,
         "xq_coverage_pct": 97.9,
-        "file_age_days": 139,
+        "file_age_days": 140,
         "last_modified": "2026-07-16 20:40"
       },
       "fixable": false,
