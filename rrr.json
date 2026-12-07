@@ -1,40 +1,40 @@
 {
-  "as_of": "2026-12-04",
-  "n_tradable": 13,
-  "n_switches": 9,
-  "n_holds": 2,
+  "as_of": "2026-12-07",
+  "n_tradable": 6,
+  "n_switches": 5,
+  "n_holds": 1,
   "n_allowed": 0,
-  "n_blocked": 13,
+  "n_blocked": 6,
   "tradable": [
     {
       "pair": [
         "2603",
         "2610"
       ],
-      "rrr_score": 90,
+      "rrr_score": 86,
       "status": "tradable",
       "reason": [
-        "[volatility] 年化波動 A=42.9%(100) / B=34.1%(100)",
+        "[volatility] 年化波動 A=43.2%(100) / B=34.1%(100)",
         "[phase] 日報酬相關 +0.22",
-        "[cycle] 近 120 日 Z60 零軸交叉 4 次",
+        "[cycle] 近 120 日 Z60 零軸交叉 3 次",
         "[mean_reversion] Z60 雙邊觸極端（max=+2.04, min=-4.37）"
       ],
       "subscores": {
         "volatility": 100,
         "phase": 70,
-        "cycle": 90,
+        "cycle": 75,
         "mean_reversion": 100
       },
       "details": {
         "volatility": {
-          "vol_a": 0.429,
+          "vol_a": 0.432,
           "vol_b": 0.341
         },
         "phase": {
-          "corr": 0.216
+          "corr": 0.217
         },
         "cycle": {
-          "zero_crossings": 4
+          "zero_crossings": 3
         },
         "mean_reversion": {
           "z_max": 2.04,
@@ -59,38 +59,89 @@
     },
     {
       "pair": [
-        "2603",
-        "2884"
+        "2618",
+        "3491"
       ],
-      "rrr_score": 90,
+      "rrr_score": 83,
       "status": "tradable",
       "reason": [
-        "[volatility] 年化波動 A=42.9%(100) / B=37.9%(100)",
-        "[phase] 日報酬相關 +0.25",
-        "[cycle] 近 120 日 Z60 零軸交叉 10 次",
-        "[mean_reversion] Z60 雙邊觸極端（max=+3.02, min=-2.26）"
+        "[volatility] 年化波動 A=42.2%(100) / B=96.5%(40)",
+        "[phase] 日報酬相關 +0.20",
+        "[cycle] 近 120 日 Z60 零軸交叉 7 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+3.31, min=-2.09）"
       ],
       "subscores": {
-        "volatility": 100,
+        "volatility": 70,
         "phase": 70,
         "cycle": 90,
         "mean_reversion": 100
       },
       "details": {
         "volatility": {
-          "vol_a": 0.429,
-          "vol_b": 0.379
+          "vol_a": 0.422,
+          "vol_b": 0.965
         },
         "phase": {
-          "corr": 0.252
+          "corr": 0.196
         },
         "cycle": {
-          "zero_crossings": 10
+          "zero_crossings": 7
         },
         "mean_reversion": {
-          "z_max": 3.02,
-          "z_min": -2.26,
-          "span": 5.28
+          "z_max": 3.31,
+          "z_min": -2.09,
+          "span": 5.41
+        }
+      },
+      "A_state": "above_down",
+      "A_label": "箱上回測",
+      "A_icon": "🟡",
+      "A_color": "#fcd34d",
+      "A_modifiers": [],
+      "A_healthy": true,
+      "B_state": "inbox_side",
+      "B_label": "箱內盤整",
+      "B_icon": "⚪",
+      "B_color": "#94a3b8",
+      "B_modifiers": [],
+      "B_healthy": false,
+      "healthy_pair": false,
+      "pair_health": "a_only"
+    },
+    {
+      "pair": [
+        "2603",
+        "3491"
+      ],
+      "rrr_score": 83,
+      "status": "tradable",
+      "reason": [
+        "[volatility] 年化波動 A=43.2%(100) / B=96.5%(40)",
+        "[phase] 日報酬相關 +0.25",
+        "[cycle] 近 120 日 Z60 零軸交叉 12 次",
+        "[mean_reversion] Z60 雙邊觸極端（max=+2.54, min=-2.15）"
+      ],
+      "subscores": {
+        "volatility": 70,
+        "phase": 70,
+        "cycle": 90,
+        "mean_reversion": 100
+      },
+      "details": {
+        "volatility": {
+          "vol_a": 0.432,
+          "vol_b": 0.965
+        },
+        "phase": {
+          "corr": 0.25
+        },
+        "cycle": {
+          "zero_crossings": 12
+        },
+        "mean_reversion": {
+          "z_max": 2.54,
+          "z_min": -2.15,
+          "span": 4.69
         }
       },
       "A_state": "inbox_up",
@@ -111,270 +162,15 @@
     {
       "pair": [
         "2618",
-        "2884"
-      ],
-      "rrr_score": 90,
-      "status": "tradable",
-      "reason": [
-        "[volatility] 年化波動 A=42.3%(100) / B=37.9%(100)",
-        "[phase] 日報酬相關 +0.30",
-        "[cycle] 近 120 日 Z60 零軸交叉 8 次",
-        "[mean_reversion] Z60 雙邊觸極端（max=+3.15, min=-3.10）"
-      ],
-      "subscores": {
-        "volatility": 100,
-        "phase": 70,
-        "cycle": 90,
-        "mean_reversion": 100
-      },
-      "details": {
-        "volatility": {
-          "vol_a": 0.423,
-          "vol_b": 0.379
-        },
-        "phase": {
-          "corr": 0.3
-        },
-        "cycle": {
-          "zero_crossings": 8
-        },
-        "mean_reversion": {
-          "z_max": 3.15,
-          "z_min": -3.1,
-          "span": 6.25
-        }
-      },
-      "A_state": "above_down",
-      "A_label": "箱上回測",
-      "A_icon": "🟡",
-      "A_color": "#fcd34d",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "2610",
-        "2884"
-      ],
-      "rrr_score": 90,
-      "status": "tradable",
-      "reason": [
-        "[volatility] 年化波動 A=34.1%(100) / B=37.9%(100)",
-        "[phase] 日報酬相關 +0.28",
-        "[cycle] 近 120 日 Z60 零軸交叉 7 次",
-        "[mean_reversion] Z60 雙邊觸極端（max=+3.50, min=-2.53）"
-      ],
-      "subscores": {
-        "volatility": 100,
-        "phase": 70,
-        "cycle": 90,
-        "mean_reversion": 100
-      },
-      "details": {
-        "volatility": {
-          "vol_a": 0.341,
-          "vol_b": 0.379
-        },
-        "phase": {
-          "corr": 0.276
-        },
-        "cycle": {
-          "zero_crossings": 7
-        },
-        "mean_reversion": {
-          "z_max": 3.5,
-          "z_min": -2.53,
-          "span": 6.02
-        }
-      },
-      "A_state": "inbox_down",
-      "A_label": "箱內向下",
-      "A_icon": "🟠",
-      "A_color": "#fb923c",
-      "A_modifiers": [],
-      "A_healthy": false,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "none"
-    },
-    {
-      "pair": [
-        "2609",
-        "2884"
-      ],
-      "rrr_score": 90,
-      "status": "tradable",
-      "reason": [
-        "[volatility] 年化波動 A=36.0%(100) / B=37.9%(100)",
-        "[phase] 日報酬相關 +0.24",
-        "[cycle] 近 120 日 Z60 零軸交叉 7 次",
-        "[mean_reversion] Z60 雙邊觸極端（max=+2.69, min=-2.23）"
-      ],
-      "subscores": {
-        "volatility": 100,
-        "phase": 70,
-        "cycle": 90,
-        "mean_reversion": 100
-      },
-      "details": {
-        "volatility": {
-          "vol_a": 0.36,
-          "vol_b": 0.379
-        },
-        "phase": {
-          "corr": 0.24
-        },
-        "cycle": {
-          "zero_crossings": 7
-        },
-        "mean_reversion": {
-          "z_max": 2.69,
-          "z_min": -2.23,
-          "span": 4.91
-        }
-      },
-      "A_state": "inbox_side",
-      "A_label": "箱內盤整",
-      "A_icon": "⚪",
-      "A_color": "#94a3b8",
-      "A_modifiers": [],
-      "A_healthy": false,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "none"
-    },
-    {
-      "pair": [
-        "2618",
-        "2609"
-      ],
-      "rrr_score": 82,
-      "status": "tradable",
-      "reason": [
-        "[volatility] 年化波動 A=42.3%(100) / B=36.0%(100)",
-        "[phase] 日報酬相關 +0.28",
-        "[cycle] 近 120 日 Z60 零軸交叉 2 次",
-        "[mean_reversion] Z60 雙邊觸極端（max=+4.10, min=-2.23）"
-      ],
-      "subscores": {
-        "volatility": 100,
-        "phase": 70,
-        "cycle": 55,
-        "mean_reversion": 100
-      },
-      "details": {
-        "volatility": {
-          "vol_a": 0.423,
-          "vol_b": 0.36
-        },
-        "phase": {
-          "corr": 0.278
-        },
-        "cycle": {
-          "zero_crossings": 2
-        },
-        "mean_reversion": {
-          "z_max": 4.1,
-          "z_min": -2.23,
-          "span": 6.33
-        }
-      },
-      "A_state": "above_down",
-      "A_label": "箱上回測",
-      "A_icon": "🟡",
-      "A_color": "#fcd34d",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "2610",
-        "2609"
-      ],
-      "rrr_score": 82,
-      "status": "tradable",
-      "reason": [
-        "[volatility] 年化波動 A=34.1%(100) / B=36.0%(100)",
-        "[phase] 日報酬相關 +0.24",
-        "[cycle] 近 120 日 Z60 零軸交叉 2 次",
-        "[mean_reversion] Z60 雙邊觸極端（max=+3.83, min=-2.80）"
-      ],
-      "subscores": {
-        "volatility": 100,
-        "phase": 70,
-        "cycle": 55,
-        "mean_reversion": 100
-      },
-      "details": {
-        "volatility": {
-          "vol_a": 0.341,
-          "vol_b": 0.36
-        },
-        "phase": {
-          "corr": 0.237
-        },
-        "cycle": {
-          "zero_crossings": 2
-        },
-        "mean_reversion": {
-          "z_max": 3.83,
-          "z_min": -2.8,
-          "span": 6.64
-        }
-      },
-      "A_state": "inbox_down",
-      "A_label": "箱內向下",
-      "A_icon": "🟠",
-      "A_color": "#fb923c",
-      "A_modifiers": [],
-      "A_healthy": false,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "none"
-    },
-    {
-      "pair": [
-        "2603",
-        "2618"
+        "2603"
       ],
       "rrr_score": 77,
       "status": "tradable",
       "reason": [
-        "[volatility] 年化波動 A=42.9%(100) / B=42.3%(100)",
+        "[volatility] 年化波動 A=42.2%(100) / B=43.2%(100)",
         "[phase] 日報酬相關 +0.31",
-        "[cycle] 近 120 日 Z60 零軸交叉 6 次",
-        "[mean_reversion] Z60 單邊觸極端（max=+1.73, min=-4.78）"
+        "[cycle] 近 120 日 Z60 零軸交叉 5 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+4.78, min=-1.73）"
       ],
       "subscores": {
         "volatility": 100,
@@ -384,31 +180,31 @@
       },
       "details": {
         "volatility": {
-          "vol_a": 0.429,
-          "vol_b": 0.423
+          "vol_a": 0.422,
+          "vol_b": 0.432
         },
         "phase": {
-          "corr": 0.314
+          "corr": 0.313
         },
         "cycle": {
-          "zero_crossings": 6
+          "zero_crossings": 5
         },
         "mean_reversion": {
-          "z_max": 1.73,
-          "z_min": -4.78,
+          "z_max": 4.78,
+          "z_min": -1.73,
           "span": 6.5
         }
       },
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
+      "A_state": "above_down",
+      "A_label": "箱上回測",
+      "A_icon": "🟡",
+      "A_color": "#fcd34d",
       "A_modifiers": [],
       "A_healthy": true,
-      "B_state": "above_down",
-      "B_label": "箱上回測",
-      "B_icon": "🟡",
-      "B_color": "#fcd34d",
+      "B_state": "inbox_up",
+      "B_label": "箱內向上",
+      "B_icon": "🔵",
+      "B_color": "#60a5fa",
       "B_modifiers": [],
       "B_healthy": true,
       "healthy_pair": true,
@@ -422,7 +218,7 @@
       "rrr_score": 77,
       "status": "tradable",
       "reason": [
-        "[volatility] 年化波動 A=42.3%(100) / B=34.1%(100)",
+        "[volatility] 年化波動 A=42.2%(100) / B=34.1%(100)",
         "[phase] 日報酬相關 +0.82",
         "[cycle] 近 120 日 Z60 零軸交叉 12 次",
         "[mean_reversion] Z60 雙邊觸極端（max=+3.71, min=-2.70）"
@@ -435,11 +231,11 @@
       },
       "details": {
         "volatility": {
-          "vol_a": 0.423,
+          "vol_a": 0.422,
           "vol_b": 0.341
         },
         "phase": {
-          "corr": 0.817
+          "corr": 0.819
         },
         "cycle": {
           "zero_crossings": 12
@@ -467,16 +263,16 @@
     },
     {
       "pair": [
-        "2603",
-        "1303"
+        "2610",
+        "3491"
       ],
       "rrr_score": 76,
       "status": "tradable",
       "reason": [
-        "[volatility] 年化波動 A=42.9%(100) / B=94.0%(40)",
-        "[phase] 日報酬相關 +0.23",
-        "[cycle] 近 120 日 Z60 零軸交叉 5 次",
-        "[mean_reversion] Z60 單邊觸極端（max=+1.60, min=-4.20）"
+        "[volatility] 年化波動 A=34.1%(100) / B=96.5%(40)",
+        "[phase] 日報酬相關 +0.18",
+        "[cycle] 近 120 日 Z60 零軸交叉 7 次",
+        "[mean_reversion] Z60 單邊觸極端（max=+3.28, min=-1.91）"
       ],
       "subscores": {
         "volatility": 70,
@@ -486,78 +282,27 @@
       },
       "details": {
         "volatility": {
-          "vol_a": 0.429,
-          "vol_b": 0.94
+          "vol_a": 0.341,
+          "vol_b": 0.965
         },
         "phase": {
-          "corr": 0.228
+          "corr": 0.184
         },
         "cycle": {
-          "zero_crossings": 5
+          "zero_crossings": 7
         },
         "mean_reversion": {
-          "z_max": 1.6,
-          "z_min": -4.2,
-          "span": 5.8
+          "z_max": 3.28,
+          "z_min": -1.91,
+          "span": 5.18
         }
       },
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
+      "A_state": "inbox_down",
+      "A_label": "箱內向下",
+      "A_icon": "🟠",
+      "A_color": "#fb923c",
       "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_up",
-      "B_label": "箱內向上",
-      "B_icon": "🔵",
-      "B_color": "#60a5fa",
-      "B_modifiers": [],
-      "B_healthy": true,
-      "healthy_pair": true,
-      "pair_health": "both_healthy"
-    },
-    {
-      "pair": [
-        "1303",
-        "2609"
-      ],
-      "rrr_score": 76,
-      "status": "tradable",
-      "reason": [
-        "[volatility] 年化波動 A=94.0%(40) / B=36.0%(100)",
-        "[phase] 日報酬相關 +0.27",
-        "[cycle] 近 120 日 Z60 零軸交叉 6 次",
-        "[mean_reversion] Z60 單邊觸極端（max=+3.51, min=-0.79）"
-      ],
-      "subscores": {
-        "volatility": 70,
-        "phase": 70,
-        "cycle": 90,
-        "mean_reversion": 75
-      },
-      "details": {
-        "volatility": {
-          "vol_a": 0.94,
-          "vol_b": 0.36
-        },
-        "phase": {
-          "corr": 0.27
-        },
-        "cycle": {
-          "zero_crossings": 6
-        },
-        "mean_reversion": {
-          "z_max": 3.51,
-          "z_min": -0.79,
-          "span": 4.3
-        }
-      },
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
+      "A_healthy": false,
       "B_state": "inbox_side",
       "B_label": "箱內盤整",
       "B_icon": "⚪",
@@ -565,109 +310,7 @@
       "B_modifiers": [],
       "B_healthy": false,
       "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "1303",
-        "2884"
-      ],
-      "rrr_score": 76,
-      "status": "tradable",
-      "reason": [
-        "[volatility] 年化波動 A=94.0%(40) / B=37.9%(100)",
-        "[phase] 日報酬相關 +0.16",
-        "[cycle] 近 120 日 Z60 零軸交叉 12 次",
-        "[mean_reversion] Z60 單邊觸極端（max=+3.36, min=-0.90）"
-      ],
-      "subscores": {
-        "volatility": 70,
-        "phase": 70,
-        "cycle": 90,
-        "mean_reversion": 75
-      },
-      "details": {
-        "volatility": {
-          "vol_a": 0.94,
-          "vol_b": 0.379
-        },
-        "phase": {
-          "corr": 0.162
-        },
-        "cycle": {
-          "zero_crossings": 12
-        },
-        "mean_reversion": {
-          "z_max": 3.36,
-          "z_min": -0.9,
-          "span": 4.26
-        }
-      },
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "1303",
-        "2610"
-      ],
-      "rrr_score": 70,
-      "status": "tradable",
-      "reason": [
-        "[volatility] 年化波動 A=94.0%(40) / B=34.1%(100)",
-        "[phase] 日報酬相關 +0.32",
-        "[cycle] 近 120 日 Z60 零軸交叉 5 次",
-        "[mean_reversion] Z60 單邊觸極端（max=+3.54, min=-1.74）"
-      ],
-      "subscores": {
-        "volatility": 70,
-        "phase": 50,
-        "cycle": 90,
-        "mean_reversion": 75
-      },
-      "details": {
-        "volatility": {
-          "vol_a": 0.94,
-          "vol_b": 0.341
-        },
-        "phase": {
-          "corr": 0.317
-        },
-        "cycle": {
-          "zero_crossings": 5
-        },
-        "mean_reversion": {
-          "z_max": 3.54,
-          "z_min": -1.74,
-          "span": 5.28
-        }
-      },
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_down",
-      "B_label": "箱內向下",
-      "B_icon": "🟠",
-      "B_color": "#fb923c",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
+      "pair_health": "none"
     }
   ],
   "signals": [
@@ -676,16 +319,16 @@
         "2618",
         "2610"
       ],
-      "as_of": "2026-12-04",
-      "rs_value": 0.7517,
-      "zscore": 1.08,
+      "as_of": "2026-12-07",
+      "rs_value": 0.7495,
+      "zscore": 0.91,
       "signal": "switch_to_B",
       "confidence": 90,
       "reason": [
-        "as_of=2026-12-04",
-        "RS=+0.7517, Z60=+1.08",
-        "近 20 日 Z 範圍 [-2.70, +3.71]",
-        "近期 Z 極大 +3.71 已折返至 +1.08（≤ +1.2） → 賣 2618 換 2610"
+        "as_of=2026-12-07",
+        "RS=+0.7495, Z60=+0.91",
+        "近 20 日 Z 範圍 [-2.30, +3.71]",
+        "近期 Z 極大 +3.71 已折返至 +0.91（≤ +1.2） → 賣 2618 換 2610"
       ],
       "A_state": "above_down",
       "A_label": "箱上回測",
@@ -705,147 +348,23 @@
     {
       "pair": [
         "2618",
-        "2609"
+        "2603"
       ],
-      "as_of": "2026-12-04",
-      "rs_value": -0.2519,
-      "zscore": 0.72,
+      "as_of": "2026-12-07",
+      "rs_value": -1.7596,
+      "zscore": -0.35,
       "signal": "switch_to_B",
-      "confidence": 80,
+      "confidence": 70,
       "reason": [
-        "as_of=2026-12-04",
-        "RS=-0.2519, Z60=+0.72",
-        "近 20 日 Z 範圍 [+0.72, +2.79]",
-        "近期 Z 極大 +2.79 已折返至 +0.72（≤ +1.2） → 賣 2618 換 2609"
+        "as_of=2026-12-07",
+        "RS=-1.7596, Z60=-0.35",
+        "近 20 日 Z 範圍 [-0.79, +2.15]",
+        "近期 Z 極大 +2.15 已折返至 -0.35（≤ +1.2） → 賣 2618 換 2603"
       ],
       "A_state": "above_down",
       "A_label": "箱上回測",
       "A_icon": "🟡",
       "A_color": "#fcd34d",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "2610",
-        "2609"
-      ],
-      "as_of": "2026-12-04",
-      "rs_value": -1.0036,
-      "zscore": 0.52,
-      "signal": "switch_to_B",
-      "confidence": 80,
-      "reason": [
-        "as_of=2026-12-04",
-        "RS=-1.0036, Z60=+0.52",
-        "近 20 日 Z 範圍 [+0.52, +2.68]",
-        "近期 Z 極大 +2.68 已折返至 +0.52（≤ +1.2） → 賣 2610 換 2609"
-      ],
-      "A_state": "inbox_down",
-      "A_label": "箱內向下",
-      "A_icon": "🟠",
-      "A_color": "#fb923c",
-      "A_modifiers": [],
-      "A_healthy": false,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "none"
-    },
-    {
-      "pair": [
-        "2603",
-        "2618"
-      ],
-      "as_of": "2026-12-04",
-      "rs_value": 1.7821,
-      "zscore": 0.79,
-      "signal": "switch_to_A",
-      "confidence": 70,
-      "reason": [
-        "as_of=2026-12-04",
-        "RS=+1.7821, Z60=+0.79",
-        "近 20 日 Z 範圍 [-2.15, +0.79]",
-        "近期 Z 極小 -2.15 已折返至 +0.79（≥ -1.2） → 賣 2618 換 2603"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "above_down",
-      "B_label": "箱上回測",
-      "B_icon": "🟡",
-      "B_color": "#fcd34d",
-      "B_modifiers": [],
-      "B_healthy": true,
-      "healthy_pair": true,
-      "pair_health": "both_healthy"
-    },
-    {
-      "pair": [
-        "2603",
-        "2610"
-      ],
-      "as_of": "2026-12-04",
-      "rs_value": 2.5337,
-      "zscore": 1.06,
-      "signal": "switch_to_A",
-      "confidence": 50,
-      "reason": [
-        "as_of=2026-12-04",
-        "RS=+2.5337, Z60=+1.06",
-        "近 20 日 Z 範圍 [-1.63, +1.06]",
-        "近期 Z 極小 -1.63 已折返至 +1.06（≥ -1.2） → 賣 2610 換 2603"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_down",
-      "B_label": "箱內向下",
-      "B_icon": "🟠",
-      "B_color": "#fb923c",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "2603",
-        "1303"
-      ],
-      "as_of": "2026-12-04",
-      "rs_value": 0.0132,
-      "zscore": 0.72,
-      "signal": "switch_to_B",
-      "confidence": 50,
-      "reason": [
-        "as_of=2026-12-04",
-        "RS=+0.0132, Z60=+0.72",
-        "近 20 日 Z 範圍 [-1.19, +1.60]",
-        "近期 Z 極大 +1.60 已折返至 +0.72（≤ +1.2） → 賣 2603 換 1303"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
       "A_modifiers": [],
       "A_healthy": true,
       "B_state": "inbox_up",
@@ -859,81 +378,19 @@
     },
     {
       "pair": [
-        "1303",
-        "2609"
-      ],
-      "as_of": "2026-12-04",
-      "rs_value": 1.5169,
-      "zscore": 0.23,
-      "signal": "switch_to_B",
-      "confidence": 50,
-      "reason": [
-        "as_of=2026-12-04",
-        "RS=+1.5169, Z60=+0.23",
-        "近 20 日 Z 範圍 [-0.79, +1.55]",
-        "近期 Z 極大 +1.55 已折返至 +0.23（≤ +1.2） → 賣 1303 換 2609"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "1303",
-        "2884"
-      ],
-      "as_of": "2026-12-04",
-      "rs_value": 1.8883,
-      "zscore": 1.11,
-      "signal": "switch_to_B",
-      "confidence": 50,
-      "reason": [
-        "as_of=2026-12-04",
-        "RS=+1.8883, Z60=+1.11",
-        "近 20 日 Z 範圍 [-0.90, +1.72]",
-        "近期 Z 極大 +1.72 已折返至 +1.11（≤ +1.2） → 賣 1303 換 2884"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "1303",
+        "2603",
         "2610"
       ],
-      "as_of": "2026-12-04",
-      "rs_value": 2.5205,
-      "zscore": -0.12,
+      "as_of": "2026-12-07",
+      "rs_value": 2.509,
+      "zscore": 0.59,
       "signal": "switch_to_A",
       "confidence": 50,
       "reason": [
-        "as_of=2026-12-04",
-        "RS=+2.5205, Z60=-0.12",
-        "近 20 日 Z 範圍 [-1.74, +0.51]",
-        "近期 Z 極小 -1.74 已折返至 -0.12（≥ -1.2） → 賣 2610 換 1303"
+        "as_of=2026-12-07",
+        "RS=+2.5090, Z60=+0.59",
+        "近 20 日 Z 範圍 [-1.63, +1.06]",
+        "近期 Z 極小 -1.63 已折返至 +0.59（≥ -1.2） → 賣 2610 換 2603"
       ],
       "A_state": "inbox_up",
       "A_label": "箱內向上",
@@ -953,18 +410,18 @@
     {
       "pair": [
         "2618",
-        "2884"
+        "3491"
       ],
-      "as_of": "2026-12-04",
-      "rs_value": 0.1195,
-      "zscore": 1.43,
-      "signal": "hold_A",
-      "confidence": 30,
+      "as_of": "2026-12-07",
+      "rs_value": -3.4919,
+      "zscore": -0.09,
+      "signal": "switch_to_B",
+      "confidence": 50,
       "reason": [
-        "as_of=2026-12-04",
-        "RS=+0.1195, Z60=+1.43",
-        "近 20 日 Z 範圍 [-0.40, +2.98]",
-        "近期無極端訊號，當前 RS 偏 A 多頭（Z=+1.43）"
+        "as_of=2026-12-07",
+        "RS=-3.4919, Z60=-0.09",
+        "近 20 日 Z 範圍 [-1.46, +1.64]",
+        "近期 Z 極大 +1.64 已折返至 -0.09（≤ +1.2） → 賣 2618 換 3491"
       ],
       "A_state": "above_down",
       "A_label": "箱上回測",
@@ -984,18 +441,18 @@
     {
       "pair": [
         "2610",
-        "2884"
+        "3491"
       ],
-      "as_of": "2026-12-04",
-      "rs_value": -0.6322,
-      "zscore": 1.36,
-      "signal": "hold_A",
-      "confidence": 30,
+      "as_of": "2026-12-07",
+      "rs_value": -4.2414,
+      "zscore": -0.21,
+      "signal": "switch_to_A",
+      "confidence": 50,
       "reason": [
-        "as_of=2026-12-04",
-        "RS=-0.6322, Z60=+1.36",
-        "近 20 日 Z 範圍 [-0.08, +2.52]",
-        "近期無極端訊號，當前 RS 偏 A 多頭（Z=+1.36）"
+        "as_of=2026-12-07",
+        "RS=-4.2414, Z60=-0.21",
+        "近 20 日 Z 範圍 [-1.76, +1.73]",
+        "近期 Z 極小 -1.76 已折返至 -0.21（≥ -1.2） → 賣 3491 換 2610"
       ],
       "A_state": "inbox_down",
       "A_label": "箱內向下",
@@ -1015,18 +472,18 @@
     {
       "pair": [
         "2603",
-        "2884"
+        "3491"
       ],
-      "as_of": "2026-12-04",
-      "rs_value": 1.9015,
-      "zscore": 2.42,
-      "signal": "no_action",
-      "confidence": 35,
+      "as_of": "2026-12-07",
+      "rs_value": -1.7323,
+      "zscore": 0.07,
+      "signal": "hold_A",
+      "confidence": 30,
       "reason": [
-        "as_of=2026-12-04",
-        "RS=+1.9015, Z60=+2.42",
-        "近 20 日 Z 範圍 [-0.86, +3.02]",
-        "Z=+2.42 ≥ +1.5（A 過強，等待折返）"
+        "as_of=2026-12-07",
+        "RS=-1.7323, Z60=+0.07",
+        "近 20 日 Z 範圍 [-1.40, +1.14]",
+        "近期無極端訊號，當前 RS 偏 A 多頭（Z=+0.07）"
       ],
       "A_state": "inbox_up",
       "A_label": "箱內向上",
@@ -1042,37 +499,6 @@
       "B_healthy": false,
       "healthy_pair": false,
       "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "2609",
-        "2884"
-      ],
-      "as_of": "2026-12-04",
-      "rs_value": 0.3714,
-      "zscore": 1.98,
-      "signal": "no_action",
-      "confidence": 25,
-      "reason": [
-        "as_of=2026-12-04",
-        "RS=+0.3714, Z60=+1.98",
-        "近 20 日 Z 範圍 [-1.43, +2.69]",
-        "Z=+1.98 ≥ +1.5（A 過強，等待折返）"
-      ],
-      "A_state": "inbox_side",
-      "A_label": "箱內盤整",
-      "A_icon": "⚪",
-      "A_color": "#94a3b8",
-      "A_modifiers": [],
-      "A_healthy": false,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "none"
     }
   ],
   "decisions": [
@@ -1106,7 +532,7 @@
     {
       "pair": [
         "2618",
-        "2609"
+        "2603"
       ],
       "allowed": false,
       "position_action": "stop",
@@ -1121,114 +547,6 @@
       "A_color": "#fcd34d",
       "A_modifiers": [],
       "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "2610",
-        "2609"
-      ],
-      "allowed": false,
-      "position_action": "stop",
-      "position_size": "0%",
-      "risk_reason": [
-        "市場狀態 出清 → 最大部位 0%",
-        "市場進入出清區，停止積極換股"
-      ],
-      "A_state": "inbox_down",
-      "A_label": "箱內向下",
-      "A_icon": "🟠",
-      "A_color": "#fb923c",
-      "A_modifiers": [],
-      "A_healthy": false,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "none"
-    },
-    {
-      "pair": [
-        "2603",
-        "2618"
-      ],
-      "allowed": false,
-      "position_action": "stop",
-      "position_size": "0%",
-      "risk_reason": [
-        "市場狀態 出清 → 最大部位 0%",
-        "市場進入出清區，停止積極換股"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "above_down",
-      "B_label": "箱上回測",
-      "B_icon": "🟡",
-      "B_color": "#fcd34d",
-      "B_modifiers": [],
-      "B_healthy": true,
-      "healthy_pair": true,
-      "pair_health": "both_healthy"
-    },
-    {
-      "pair": [
-        "2603",
-        "2610"
-      ],
-      "allowed": false,
-      "position_action": "stop",
-      "position_size": "0%",
-      "risk_reason": [
-        "市場狀態 出清 → 最大部位 0%",
-        "市場進入出清區，停止積極換股"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_down",
-      "B_label": "箱內向下",
-      "B_icon": "🟠",
-      "B_color": "#fb923c",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "2603",
-        "1303"
-      ],
-      "allowed": false,
-      "position_action": "stop",
-      "position_size": "0%",
-      "risk_reason": [
-        "市場狀態 出清 → 最大部位 0%",
-        "市場進入出清區，停止積極換股"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
       "B_state": "inbox_up",
       "B_label": "箱內向上",
       "B_icon": "🔵",
@@ -1240,61 +558,7 @@
     },
     {
       "pair": [
-        "1303",
-        "2609"
-      ],
-      "allowed": false,
-      "position_action": "stop",
-      "position_size": "0%",
-      "risk_reason": [
-        "市場狀態 出清 → 最大部位 0%",
-        "市場進入出清區，停止積極換股"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "1303",
-        "2884"
-      ],
-      "allowed": false,
-      "position_action": "stop",
-      "position_size": "0%",
-      "risk_reason": [
-        "市場狀態 出清 → 最大部位 0%",
-        "市場進入出清區，停止積極換股"
-      ],
-      "A_state": "inbox_up",
-      "A_label": "箱內向上",
-      "A_icon": "🔵",
-      "A_color": "#60a5fa",
-      "A_modifiers": [],
-      "A_healthy": true,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "1303",
+        "2603",
         "2610"
       ],
       "allowed": false,
@@ -1322,7 +586,7 @@
     {
       "pair": [
         "2618",
-        "2884"
+        "3491"
       ],
       "allowed": false,
       "position_action": "stop",
@@ -1349,7 +613,7 @@
     {
       "pair": [
         "2610",
-        "2884"
+        "3491"
       ],
       "allowed": false,
       "position_action": "stop",
@@ -1376,7 +640,7 @@
     {
       "pair": [
         "2603",
-        "2884"
+        "3491"
       ],
       "allowed": false,
       "position_action": "stop",
@@ -1399,33 +663,6 @@
       "B_healthy": false,
       "healthy_pair": false,
       "pair_health": "a_only"
-    },
-    {
-      "pair": [
-        "2609",
-        "2884"
-      ],
-      "allowed": false,
-      "position_action": "stop",
-      "position_size": "0%",
-      "risk_reason": [
-        "市場狀態 出清 → 最大部位 0%",
-        "市場進入出清區，停止積極換股"
-      ],
-      "A_state": "inbox_side",
-      "A_label": "箱內盤整",
-      "A_icon": "⚪",
-      "A_color": "#94a3b8",
-      "A_modifiers": [],
-      "A_healthy": false,
-      "B_state": "inbox_side",
-      "B_label": "箱內盤整",
-      "B_icon": "⚪",
-      "B_color": "#94a3b8",
-      "B_modifiers": [],
-      "B_healthy": false,
-      "healthy_pair": false,
-      "pair_health": "none"
     }
   ]
 }
