@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "n_pairs": 6,
-  "n_z_gate_passed": 3,
+  "n_z_gate_passed": 2,
   "n_strong": 0,
   "n_strong_stays_strong": 1,
   "z_mode": "gate",
@@ -25,7 +25,7 @@
       ],
       "signal": "no_action",
       "z_gate_passed": false,
-      "zscore": -2.57,
+      "zscore": -2.07,
       "switch_direction": null,
       "switch_into": null,
       "components": {
@@ -76,7 +76,7 @@
       ],
       "signal": "switch_to_A",
       "z_gate_passed": true,
-      "zscore": -1.11,
+      "zscore": -1.07,
       "switch_direction": "A",
       "switch_into": {
         "code": "3006",
@@ -88,7 +88,7 @@
           "src": "YELLOW"
         },
         "rcr": {
-          "score": 6.84,
+          "score": 11.46,
           "src": "no_rotation"
         },
         "box": {
@@ -109,14 +109,26 @@
         "rcr": 25,
         "box": 20
       },
-      "switch_score": 34.9,
-      "switch_score_ref": 34.9,
-      "strong_stays_strong": false,
-      "trim": null,
+      "switch_score": 36.6,
+      "switch_score_ref": 36.6,
+      "strong_stays_strong": true,
+      "trim": {
+        "target": {
+          "code": "3035",
+          "name": "智原"
+        },
+        "pct_range": [
+          0,
+          20
+        ],
+        "sell_chip_state": "no_signal",
+        "buy_chip_state": "no_signal",
+        "sell_mbs_increasing": true
+      },
       "recommendation": {
-        "label": "Z 到但籌碼/結構不支持 · 觀望",
-        "color": "#ef4444",
-        "icon": "🚫"
+        "label": "強者恆強 · 延後換股 · 減碼 智原 0–20% · 等待",
+        "color": "#a78bfa",
+        "icon": "💪"
       }
     },
     {
@@ -132,7 +144,7 @@
       ],
       "signal": "switch_to_A",
       "z_gate_passed": true,
-      "zscore": 0.75,
+      "zscore": -0.17,
       "switch_direction": "A",
       "switch_into": {
         "code": "2344",
@@ -144,7 +156,7 @@
           "src": "RED"
         },
         "rcr": {
-          "score": 1.36,
+          "score": 1.7,
           "src": "no_rotation"
         },
         "box": {
@@ -165,26 +177,14 @@
         "rcr": 25,
         "box": 20
       },
-      "switch_score": 33.3,
-      "switch_score_ref": 33.3,
-      "strong_stays_strong": true,
-      "trim": {
-        "target": {
-          "code": "2408",
-          "name": "南亞科"
-        },
-        "pct_range": [
-          0,
-          20
-        ],
-        "sell_chip_state": "no_signal",
-        "buy_chip_state": "no_signal",
-        "sell_mbs_increasing": true
-      },
+      "switch_score": 33.5,
+      "switch_score_ref": 33.5,
+      "strong_stays_strong": false,
+      "trim": null,
       "recommendation": {
-        "label": "強者恆強 · 延後換股 · 減碼 南亞科 0–20% · 等待",
-        "color": "#a78bfa",
-        "icon": "💪"
+        "label": "Z 到但籌碼/結構不支持 · 觀望",
+        "color": "#ef4444",
+        "icon": "🚫"
       }
     },
     {
@@ -198,28 +198,33 @@
         "上銀",
         "大銀微系統"
       ],
-      "signal": "no_action",
+      "signal": "hold_B",
       "z_gate_passed": false,
-      "zscore": -1.88,
-      "switch_direction": null,
-      "switch_into": null,
+      "zscore": -1.89,
+      "switch_direction": "B",
+      "switch_into": {
+        "code": "4576",
+        "name": "大銀微系統"
+      },
       "components": {
         "rcga": {
           "score": 20.0,
           "src": "RED"
         },
         "rcr": {
-          "score": null,
+          "score": 0.72,
           "src": "no_rotation"
         },
         "box": {
-          "score": null,
-          "src": null,
-          "healthy": null
+          "score": 60.0,
+          "src": "inbox_up",
+          "healthy": true
         }
       },
       "active_weights": {
-        "rcga": 25
+        "rcga": 25,
+        "rcr": 25,
+        "box": 20
       },
       "z_mode": "gate",
       "weights": {
@@ -229,7 +234,7 @@
         "box": 20
       },
       "switch_score": null,
-      "switch_score_ref": 20.0,
+      "switch_score_ref": 24.5,
       "strong_stays_strong": false,
       "trim": null,
       "recommendation": {
@@ -251,7 +256,7 @@
       ],
       "signal": "hold_B",
       "z_gate_passed": false,
-      "zscore": -0.39,
+      "zscore": -0.47,
       "switch_direction": "B",
       "switch_into": {
         "code": "3035",
@@ -263,7 +268,7 @@
           "src": "YELLOW"
         },
         "rcr": {
-          "score": 0.66,
+          "score": 15.66,
           "src": "no_rotation"
         },
         "box": {
@@ -285,7 +290,7 @@
         "box": 20
       },
       "switch_score": null,
-      "switch_score_ref": 32.7,
+      "switch_score_ref": 38.1,
       "strong_stays_strong": false,
       "trim": null,
       "recommendation": {
@@ -305,13 +310,13 @@
         "華新科",
         "禾伸堂"
       ],
-      "signal": "switch_to_B",
-      "z_gate_passed": true,
-      "zscore": 0.83,
-      "switch_direction": "B",
+      "signal": "hold_A",
+      "z_gate_passed": false,
+      "zscore": 1.1,
+      "switch_direction": "A",
       "switch_into": {
-        "code": "3026",
-        "name": "禾伸堂"
+        "code": "2492",
+        "name": "華新科"
       },
       "components": {
         "rcga": {
@@ -319,13 +324,13 @@
           "src": "RED"
         },
         "rcr": {
-          "score": 10.56,
+          "score": 0.58,
           "src": "no_rotation"
         },
         "box": {
-          "score": 45.0,
-          "src": "inbox_side",
-          "healthy": false
+          "score": 60.0,
+          "src": "inbox_up",
+          "healthy": true
         }
       },
       "active_weights": {
@@ -340,18 +345,18 @@
         "rcr": 25,
         "box": 20
       },
-      "switch_score": 23.8,
-      "switch_score_ref": 23.8,
+      "switch_score": null,
+      "switch_score_ref": 24.5,
       "strong_stays_strong": false,
       "trim": null,
       "recommendation": {
-        "label": "Z 到但籌碼/結構不支持 · 觀望",
-        "color": "#ef4444",
-        "icon": "🚫"
+        "label": "延後 · Z60 未過換股門檻",
+        "color": "#64748b",
+        "icon": "⏸"
       }
     }
   ],
   "schema_version": "v1",
-  "generated_at": "2026-12-07T22:24:53",
+  "generated_at": "2026-12-08T22:31:39",
   "available": true
 }
