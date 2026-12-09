@@ -1,27 +1,26 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "schema_version": "v2",
   "market_phase": {
     "value": "ACCUMULATION",
     "confidence": 71,
     "confidence_band": "HIGH",
     "reason": [
-      "站上 MA20 比例 34.0%, 多數仍在均線下",
-      "近期 20 日新高股 3.6%, 偏少",
+      "站上 MA20 比例 33.7%, 多數仍在均線下",
+      "近期 20 日新高股 3.8%, 偏少",
       "大盤風險訊號少 (≤2)"
     ]
   },
   "risk_mode": {
-    "value": "NORMAL",
+    "value": "DEFENSIVE",
     "confidence": 60,
     "confidence_band": "MEDIUM",
     "reason": [
-      "phase=ACCUMULATION, triggers=0",
-      "不到 AGGRESSIVE 條件, 也未達 DEFENSIVE 門檻"
+      "phase=ACCUMULATION, triggers=2"
     ]
   },
   "market_structure": {
-    "taiex_trend": "SIDEWAYS",
+    "taiex_trend": "DOWN",
     "otc_trend": "UP",
     "leadership": "MID_SMALL_CAP",
     "breadth_status": "EXPANDING",
@@ -59,11 +58,11 @@
   },
   "discipline_policy": {
     "max_position_ratio_per_stock": 15,
-    "max_total_exposure": 70,
+    "max_total_exposure": 52,
     "allow_new_position": true,
     "allow_add_position": true,
-    "stop_loss_strictness": "NORMAL",
-    "cash_minimum_ratio": 30
+    "stop_loss_strictness": "HIGH",
+    "cash_minimum_ratio": 48
   },
   "orchestrator_instruction": {
     "action_bias": "MAINTAIN",
@@ -83,29 +82,29 @@
   "skill_feedback": {
     "active": true,
     "skill_index": {
-      "Wyckoff": 35.8,
+      "Wyckoff": 35.92,
       "Minervini": 0.0,
       "ONeil": 0.0,
-      "Weinstein": 29.5,
+      "Weinstein": 29.42,
       "Darvas": 33.9,
       "Livermore": 0.0,
-      "Lynch": 0.2,
-      "Fisher": 0.55,
+      "Lynch": 0.18,
+      "Fisher": 0.52,
       "Buffett": 0.0
     },
     "n_days_with_data": 7,
-    "alpha": 0.355,
+    "alpha": 0.367,
     "alpha_mode": "dynamic",
-    "avg_skill_std": 4.52,
+    "avg_skill_std": 3.26,
     "skill_source": "phase_specific:ACCUMULATION",
-    "phase_days_current": 4
+    "phase_days_current": 5
   },
   "summary": {
     "phase": "ACCUMULATION",
-    "risk_mode": "NORMAL",
+    "risk_mode": "DEFENSIVE",
     "action_bias": "MAINTAIN",
     "skill_feedback_active": true
   },
-  "generated_at": "2026-12-08T22:00:57",
+  "generated_at": "2026-12-09T22:01:02",
   "available": true
 }
