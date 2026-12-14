@@ -1,24 +1,23 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "schema_version": "v2",
   "market_phase": {
-    "value": "DISTRIBUTION",
-    "confidence": 73,
+    "value": "ACCUMULATION",
+    "confidence": 71,
     "confidence_band": "HIGH",
     "reason": [
-      "外資轉賣壓力高",
-      "上漲 / 下跌家數 = 0.12, 嚴重失衡",
-      "風險訊號 3 個"
+      "站上 MA20 比例 29.7%, 多數仍在均線下",
+      "近期 20 日新高股 4.8%, 偏少",
+      "大盤風險訊號少 (≤2)"
     ]
   },
   "risk_mode": {
-    "value": "DEFENSIVE",
-    "confidence": 75,
-    "confidence_band": "HIGH",
+    "value": "NORMAL",
+    "confidence": 60,
+    "confidence_band": "MEDIUM",
     "reason": [
-      "phase=DISTRIBUTION, triggers=3",
-      "派發期偏向防禦",
-      "風險訊號 3 個 (3-5)"
+      "phase=ACCUMULATION, triggers=1",
+      "不到 AGGRESSIVE 條件, 也未達 DEFENSIVE 門檻"
     ]
   },
   "market_structure": {
@@ -34,50 +33,48 @@
     "weakening_sectors": []
   },
   "candidate_bias": {
-    "hot_stock_weight": 5,
-    "strong_stock_weight": 25,
-    "base_stock_weight": 70,
+    "hot_stock_weight": 10,
+    "strong_stock_weight": 30,
+    "base_stock_weight": 60,
     "preferred_pool": [
       "BASE",
       "STRONG",
       "HOT"
     ],
     "reason": [
-      "派發期僅保留打底股池",
-      "熱門 / 強勢股池應降至最低"
+      "吸籌期應優先佈局打底股, Wyckoff Spring 候選為主",
+      "強勢股可少量配置作為先行指標"
     ]
   },
   "master_weight_policy": {
-    "Wyckoff": 39,
-    "Minervini": 1,
-    "ONeil": 1,
-    "Weinstein": 15,
-    "Darvas": 11,
-    "Livermore": 1,
-    "Lynch": 6,
-    "Fisher": 10,
-    "Buffett": 16
+    "Wyckoff": 36,
+    "Minervini": 0,
+    "ONeil": 0,
+    "Weinstein": 30,
+    "Darvas": 25,
+    "Livermore": 0,
+    "Lynch": 3,
+    "Fisher": 3,
+    "Buffett": 3
   },
   "discipline_policy": {
-    "max_position_ratio_per_stock": 10,
-    "max_total_exposure": 38,
+    "max_position_ratio_per_stock": 15,
+    "max_total_exposure": 70,
     "allow_new_position": true,
-    "allow_add_position": false,
-    "stop_loss_strictness": "HIGH",
-    "cash_minimum_ratio": 62
+    "allow_add_position": true,
+    "stop_loss_strictness": "NORMAL",
+    "cash_minimum_ratio": 30
   },
   "orchestrator_instruction": {
-    "action_bias": "REDUCE",
+    "action_bias": "MAINTAIN",
     "priority": [
-      "大幅降曝險",
-      "只挑深度價值或 Wyckoff Spring 候選"
+      "優先評估打底股池 (Wyckoff Spring)",
+      "強勢股池可少量配置作為先行確認"
     ],
-    "warning": [
-      "大量不漲 + 法人轉賣 + 廣度惡化"
-    ]
+    "warning": []
   },
   "transition_signals": {
-    "next_likely_phase": "DISTRIBUTION",
+    "next_likely_phase": "ACCUMULATION",
     "confidence": 0,
     "early_warning_days": 0,
     "triggers": [],
@@ -86,29 +83,29 @@
   "skill_feedback": {
     "active": true,
     "skill_index": {
-      "Wyckoff": 37.26,
-      "Minervini": 2.41,
-      "ONeil": 1.94,
-      "Weinstein": 25.1,
-      "Darvas": 30.07,
-      "Livermore": 2.37,
-      "Lynch": 0.21,
-      "Fisher": 0.6,
+      "Wyckoff": 36.27,
+      "Minervini": 0.0,
+      "ONeil": 0.0,
+      "Weinstein": 29.2,
+      "Darvas": 33.8,
+      "Livermore": 0.0,
+      "Lynch": 0.17,
+      "Fisher": 0.47,
       "Buffett": 0.0
     },
     "n_days_with_data": 7,
-    "alpha": 0.363,
+    "alpha": 0.36,
     "alpha_mode": "dynamic",
-    "avg_skill_std": 3.7,
-    "skill_source": "global",
-    "phase_days_current": 1
+    "avg_skill_std": 4.04,
+    "skill_source": "phase_specific:ACCUMULATION",
+    "phase_days_current": 3
   },
   "summary": {
-    "phase": "DISTRIBUTION",
-    "risk_mode": "DEFENSIVE",
-    "action_bias": "REDUCE",
+    "phase": "ACCUMULATION",
+    "risk_mode": "NORMAL",
+    "action_bias": "MAINTAIN",
     "skill_feedback_active": true
   },
-  "generated_at": "2026-12-11T22:01:03",
+  "generated_at": "2026-12-14T22:00:56",
   "available": true
 }
