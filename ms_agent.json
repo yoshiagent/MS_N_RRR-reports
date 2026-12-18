@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "schema_version": "v2",
   "market_phase": {
     "value": "UNCLEAR",
@@ -7,16 +7,15 @@
     "confidence_band": "LOW",
     "reason": [
       "無 phase 規則滿足 ≥3 條 (BEAR 需 ≥4)",
-      "breadth_regime=mixed, above_ma20=45.0%, adv_dec=0.77"
+      "breadth_regime=mixed, above_ma20=45.6%, adv_dec=0.55"
     ]
   },
   "risk_mode": {
-    "value": "NORMAL",
+    "value": "DEFENSIVE",
     "confidence": 60,
     "confidence_band": "MEDIUM",
     "reason": [
-      "phase=UNCLEAR, triggers=1",
-      "不到 AGGRESSIVE 條件, 也未達 DEFENSIVE 門檻"
+      "phase=UNCLEAR, triggers=2"
     ]
   },
   "market_structure": {
@@ -58,11 +57,11 @@
   },
   "discipline_policy": {
     "max_position_ratio_per_stock": 15,
-    "max_total_exposure": 65,
+    "max_total_exposure": 49,
     "allow_new_position": true,
     "allow_add_position": false,
-    "stop_loss_strictness": "NORMAL",
-    "cash_minimum_ratio": 35
+    "stop_loss_strictness": "HIGH",
+    "cash_minimum_ratio": 51
   },
   "orchestrator_instruction": {
     "action_bias": "MAINTAIN",
@@ -81,29 +80,29 @@
   "skill_feedback": {
     "active": true,
     "skill_index": {
-      "Wyckoff": 27.93,
-      "Minervini": 10.0,
-      "ONeil": 7.37,
-      "Weinstein": 17.4,
-      "Darvas": 27.43,
-      "Livermore": 9.77,
-      "Lynch": 0.07,
-      "Fisher": 0.13,
+      "Wyckoff": 26.7,
+      "Minervini": 10.85,
+      "ONeil": 7.9,
+      "Weinstein": 16.68,
+      "Darvas": 27.12,
+      "Livermore": 10.6,
+      "Lynch": 0.08,
+      "Fisher": 0.12,
       "Buffett": 0.0
     },
     "n_days_with_data": 7,
-    "alpha": 0.359,
+    "alpha": 0.356,
     "alpha_mode": "dynamic",
-    "avg_skill_std": 4.14,
+    "avg_skill_std": 4.36,
     "skill_source": "phase_specific:UNCLEAR",
-    "phase_days_current": 3
+    "phase_days_current": 4
   },
   "summary": {
     "phase": "UNCLEAR",
-    "risk_mode": "NORMAL",
+    "risk_mode": "DEFENSIVE",
     "action_bias": "MAINTAIN",
     "skill_feedback_active": true
   },
-  "generated_at": "2026-12-17T22:00:56",
+  "generated_at": "2026-12-18T22:00:55",
   "available": true
 }

@@ -1,7 +1,7 @@
 {
   "available": true,
-  "as_of": "2026-12-17",
-  "generated_at": "2026-12-17 22:01:37",
+  "as_of": "2026-12-18",
+  "generated_at": "2026-12-18 22:01:36",
   "params": {
     "eval_window_days": 5,
     "max_history_days": 30,
@@ -11,16 +11,16 @@
   },
   "metrics": {
     "n_snapshots": 30,
-    "n_predictions_total": 269,
-    "n_predictions_evaluated": 119,
-    "n_success": 42,
-    "n_failed": 77,
-    "n_pending": 150,
-    "overall_rate": 0.353,
-    "baseline_rate": 0.527,
-    "skill_index": 0.67,
-    "rolling_7d_rate": 0.667,
-    "rolling_30d_rate": 0.382,
+    "n_predictions_total": 270,
+    "n_predictions_evaluated": 122,
+    "n_success": 44,
+    "n_failed": 78,
+    "n_pending": 148,
+    "overall_rate": 0.361,
+    "baseline_rate": 0.526,
+    "skill_index": 0.686,
+    "rolling_7d_rate": 0.636,
+    "rolling_30d_rate": 0.349,
     "eval_window_days": 5
   },
   "calibration_table": [
@@ -54,28 +54,28 @@
     {
       "range": "20-40",
       "label": "低",
-      "n_samples": 125,
+      "n_samples": 130,
       "predicted_rate": 0.3,
-      "actual_rate": 0.168,
-      "calibration_factor": 0.56,
+      "actual_rate": 0.177,
+      "calibration_factor": 0.59,
       "reliable": true
     },
     {
       "range": "0-20",
       "label": "極低",
-      "n_samples": 53,
+      "n_samples": 50,
       "predicted_rate": 0.1,
-      "actual_rate": 0.189,
-      "calibration_factor": 1.887,
+      "actual_rate": 0.2,
+      "calibration_factor": 2.0,
       "reliable": true
     }
   ],
   "sub_score_reliability": {
     "future_score_high_rate": 0.444,
-    "future_score_low_rate": 0.345,
-    "discriminator_strength": 0.099,
+    "future_score_low_rate": 0.354,
+    "discriminator_strength": 0.09,
     "n_high": 9,
-    "n_low": 110,
+    "n_low": 113,
     "note": "未來 snapshot 加入 sub_future 子分數後可細分至 rotation_stage / money_flow / momentum_accel / trend_confirm 各別鑑別力"
   },
   "sector_reliability": [
@@ -165,6 +165,13 @@
     },
     {
       "track": "official",
+      "sector": "05_電機機械",
+      "n_samples": 3,
+      "n_success": 2,
+      "success_rate": 0.667
+    },
+    {
+      "track": "official",
       "sector": "17_金融保險",
       "n_samples": 2,
       "n_success": 1,
@@ -199,8 +206,8 @@
       "success_rate": 0.333
     },
     {
-      "track": "official",
-      "sector": "11_橡膠工業",
+      "track": "theme",
+      "sector": "化學",
       "n_samples": 3,
       "n_success": 0,
       "success_rate": 0.0
@@ -211,133 +218,36 @@
       "n_samples": 3,
       "n_success": 0,
       "success_rate": 0.0
-    },
-    {
-      "track": "official",
-      "sector": "03_塑膠工業",
-      "n_samples": 3,
-      "n_success": 0,
-      "success_rate": 0.0
     }
   ],
   "alerts": [
     {
       "level": "warn",
       "icon": "🔴",
-      "msg": "⚠ 預測能力不足：實際命中率 35% < 隨機基線 53%，建議檢視 regime 是否轉換",
+      "msg": "⚠ 預測能力不足：實際命中率 36% < 隨機基線 53%，建議檢視 regime 是否轉換",
       "color": "#fda4af"
     }
   ],
   "weight_adjustment": {
     "enabled": true,
     "min_samples_required": 30,
-    "current_samples": 119,
+    "current_samples": 122,
     "suggestions": [
       "Future Score 40-60 桶實際命中率僅 19%，建議下調該區間信心",
-      "Future Score 0-20 桶實際命中率達 19%，可上調該區間信心"
+      "Future Score 0-20 桶實際命中率達 20%，可上調該區間信心"
     ],
     "msg": "已啟用權重微調建議（基於 Calibration table）"
   },
   "labels_recent": [
     {
-      "from_date": "2026-12-14",
-      "to_date": null,
-      "track": "theme",
-      "sector": "權值股",
-      "raw_future_score": 90,
-      "raw_current_score": 50,
-      "outcome": "pending",
-      "promoted_to": null
-    },
-    {
-      "from_date": "2026-12-14",
-      "to_date": null,
-      "track": "theme",
-      "sector": "玻璃陶瓷",
-      "raw_future_score": 80,
-      "raw_current_score": 15,
-      "outcome": "pending",
-      "promoted_to": null
-    },
-    {
-      "from_date": "2026-12-14",
-      "to_date": "2026-12-16",
-      "track": "theme",
-      "sector": "AI",
-      "raw_future_score": 31,
-      "raw_current_score": 51,
-      "outcome": "pending",
-      "promoted_to": "candidate"
-    },
-    {
-      "from_date": "2026-12-14",
-      "to_date": null,
-      "track": "theme",
-      "sector": "油電燃氣",
-      "raw_future_score": 27,
-      "raw_current_score": 20,
-      "outcome": "pending",
-      "promoted_to": null
-    },
-    {
-      "from_date": "2026-12-14",
-      "to_date": "2026-12-17",
-      "track": "theme",
-      "sector": "太陽能",
-      "raw_future_score": 25,
-      "raw_current_score": 65,
-      "outcome": "success",
-      "promoted_to": "core"
-    },
-    {
       "from_date": "2026-12-15",
-      "to_date": "2026-12-16",
-      "track": "official",
-      "sector": "10_鋼鐵工業",
-      "raw_future_score": 24,
-      "raw_current_score": 82,
-      "outcome": "pending",
-      "promoted_to": "candidate"
-    },
-    {
-      "from_date": "2026-12-15",
-      "to_date": null,
-      "track": "official",
-      "sector": "08_玻璃陶瓷",
-      "raw_future_score": 22,
-      "raw_current_score": 23,
-      "outcome": "pending",
-      "promoted_to": null
-    },
-    {
-      "from_date": "2026-12-15",
-      "to_date": "2026-12-16",
-      "track": "official",
-      "sector": "20_其他",
-      "raw_future_score": 20,
-      "raw_current_score": 82,
-      "outcome": "success",
-      "promoted_to": "core"
-    },
-    {
-      "from_date": "2026-12-15",
-      "to_date": null,
-      "track": "official",
-      "sector": "21_化學工業",
-      "raw_future_score": 20,
-      "raw_current_score": 10,
-      "outcome": "pending",
-      "promoted_to": null
-    },
-    {
-      "from_date": "2026-12-15",
-      "to_date": null,
+      "to_date": "2026-12-18",
       "track": "official",
       "sector": "06_電器電纜",
       "raw_future_score": 19,
       "raw_current_score": 27,
       "outcome": "pending",
-      "promoted_to": null
+      "promoted_to": "candidate"
     },
     {
       "from_date": "2026-12-15",
@@ -536,6 +446,96 @@
       "sector": "光電",
       "raw_future_score": 25,
       "raw_current_score": 20,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "official",
+      "sector": "06_電器電纜",
+      "raw_future_score": 34,
+      "raw_current_score": 25,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "official",
+      "sector": "08_玻璃陶瓷",
+      "raw_future_score": 34,
+      "raw_current_score": 18,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "official",
+      "sector": "16_觀光餐旅",
+      "raw_future_score": 34,
+      "raw_current_score": 15,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "official",
+      "sector": "23_油電燃氣",
+      "raw_future_score": 30,
+      "raw_current_score": 10,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "theme",
+      "sector": "太陽能",
+      "raw_future_score": 72,
+      "raw_current_score": 70,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "theme",
+      "sector": "數位雲端",
+      "raw_future_score": 34,
+      "raw_current_score": 28,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "theme",
+      "sector": "觀光餐旅",
+      "raw_future_score": 34,
+      "raw_current_score": 15,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "theme",
+      "sector": "油電燃氣",
+      "raw_future_score": 30,
+      "raw_current_score": 10,
+      "outcome": "pending",
+      "promoted_to": null
+    },
+    {
+      "from_date": "2026-12-18",
+      "to_date": null,
+      "track": "theme",
+      "sector": "電子通路",
+      "raw_future_score": 22,
+      "raw_current_score": 62,
       "outcome": "pending",
       "promoted_to": null
     }
