@@ -1,122 +1,122 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "schema_version": "v1",
   "available": true,
   "shadow": true,
-  "state": "L3",
-  "state_label": "L3 空頭·現金",
-  "state_emoji": "🔴",
-  "state_tone": "bear",
-  "state_desc": "真崩/流動性危機 → 現金為王，低波股照跌故只留少量",
+  "state": "L2",
+  "state_label": "L2 轉弱·避風",
+  "state_emoji": "🟡",
+  "state_tone": "warn",
+  "state_desc": "過熱/轉弱(非崩) → 重倉璞玉低波避風港，適度現金",
   "prev_state": "L3",
-  "transition": "L3 等待解恐慌確認",
-  "days_in_state": 10,
-  "since": "2026-12-08",
+  "transition": "L3→L2 解恐慌(確認10≥10日)",
+  "days_in_state": 1,
+  "since": "2026-12-22",
   "buckets": {
-    "rr": 10,
-    "jade": 10,
-    "cash": 80
+    "rr": 50,
+    "jade": 30,
+    "cash": 20
   },
   "signals": {
-    "risk_mode": "DEFENSIVE",
-    "temp": 54.1,
-    "breadth": 74.9,
-    "rr_env": 70,
+    "risk_mode": "AGGRESSIVE",
+    "temp": 55.0,
+    "breadth": 63.2,
+    "rr_env": 90,
     "zone": "NORMAL",
-    "z250": -0.06,
-    "twii20": 7.36
+    "z250": -0.203,
+    "twii20": -3.63
   },
   "triggers": {
-    "enter_L2": true,
+    "enter_L2": false,
     "enter_L3": false,
     "exit_L3": true,
     "exit_L2": false
   },
-  "jade_constraint": "≤20%",
+  "jade_constraint": "20-40%",
   "jade_holdings": [
     {
       "symbol": "2912",
       "name": "統一超",
       "industry": "貿易百貨",
-      "sleeve_weight": 4.77,
-      "port_weight": 0.48
+      "sleeve_weight": 4.78,
+      "port_weight": 1.43
     },
     {
       "symbol": "1102",
       "name": "亞泥",
       "industry": "水泥工業",
-      "sleeve_weight": 5.36,
-      "port_weight": 0.54
-    },
-    {
-      "symbol": "3293",
-      "name": "鈊象",
-      "industry": "文化創意業",
-      "sleeve_weight": 3.81,
-      "port_weight": 0.38
+      "sleeve_weight": 5.33,
+      "port_weight": 1.6
     },
     {
       "symbol": "1216",
       "name": "統一",
       "industry": "食品工業",
       "sleeve_weight": 5.02,
-      "port_weight": 0.5
+      "port_weight": 1.51
+    },
+    {
+      "symbol": "3293",
+      "name": "鈊象",
+      "industry": "文化創意業",
+      "sleeve_weight": 3.83,
+      "port_weight": 1.15
     },
     {
       "symbol": "1229",
       "name": "聯華",
       "industry": "食品工業",
       "sleeve_weight": 5.98,
-      "port_weight": 0.6
+      "port_weight": 1.79
     },
     {
       "symbol": "5871",
       "name": "中租-KY",
       "industry": "其他",
-      "sleeve_weight": 4.73,
-      "port_weight": 0.47
+      "sleeve_weight": 4.74,
+      "port_weight": 1.42
     },
     {
       "symbol": "5876",
       "name": "上海商銀",
       "industry": "金融保險",
-      "sleeve_weight": 3.98,
-      "port_weight": 0.4
-    },
-    {
-      "symbol": "8464",
-      "name": "億豐",
-      "industry": "其他",
-      "sleeve_weight": 2.77,
-      "port_weight": 0.28
+      "sleeve_weight": 3.99,
+      "port_weight": 1.2
     },
     {
       "symbol": "1476",
       "name": "儒鴻",
       "industry": "紡織纖維",
-      "sleeve_weight": 3.52,
-      "port_weight": 0.35
+      "sleeve_weight": 3.51,
+      "port_weight": 1.05
+    },
+    {
+      "symbol": "8464",
+      "name": "億豐",
+      "industry": "其他",
+      "sleeve_weight": 2.78,
+      "port_weight": 0.83
     },
     {
       "symbol": "2347",
       "name": "聯強",
       "industry": "電子通路業",
-      "sleeve_weight": 3.44,
-      "port_weight": 0.34
+      "sleeve_weight": 3.45,
+      "port_weight": 1.03
     },
     {
       "symbol": "4904",
       "name": "遠傳",
       "industry": "通信網路業",
-      "sleeve_weight": 4.26,
-      "port_weight": 0.43
+      "sleeve_weight": 4.27,
+      "port_weight": 1.28
     },
     {
       "symbol": "1402",
       "name": "遠東新",
       "industry": "紡織纖維",
-      "sleeve_weight": 3.65,
-      "port_weight": 0.36
+      "sleeve_weight": 3.64,
+      "port_weight": 1.09
     }
   ],
   "jade_pool_n": 38,
@@ -125,12 +125,12 @@
     "L2→L1": 15
   },
   "summary": {
-    "state": "L3",
-    "rr": 10,
-    "jade": 10,
-    "cash": 80,
-    "days_in_state": 10,
+    "state": "L2",
+    "rr": 50,
+    "jade": 30,
+    "cash": 20,
+    "days_in_state": 1,
     "note": "SHADOW 避風港三桶, 不接 cio_allocator/decision; 證明降回撤才併入"
   },
-  "generated_at": "2026-12-21T22:14:05"
+  "generated_at": "2026-12-22T22:14:50"
 }

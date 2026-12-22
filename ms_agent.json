@@ -1,22 +1,23 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "schema_version": "v2",
   "market_phase": {
     "value": "EARLY_BULL",
     "confidence": 73,
     "confidence_band": "HIGH",
     "reason": [
-      "站上 MA20 比例 58.1%, 過半轉強",
-      "新高股比例 15.9%, 主流浮現",
-      "溫度 54 處於健康偏熱區"
+      "站上 MA20 比例 56.2%, 過半轉強",
+      "新高股比例 16.2%, 主流浮現",
+      "溫度 55 處於健康偏熱區"
     ]
   },
   "risk_mode": {
-    "value": "DEFENSIVE",
-    "confidence": 60,
-    "confidence_band": "MEDIUM",
+    "value": "AGGRESSIVE",
+    "confidence": 75,
+    "confidence_band": "HIGH",
     "reason": [
-      "phase=EARLY_BULL, triggers=2"
+      "phase=EARLY_BULL, 廣度健康 (regime=mixed, diff=expanding)",
+      "風險訊號 1 個, 環境可進取"
     ]
   },
   "market_structure": {
@@ -46,8 +47,8 @@
     ]
   },
   "master_weight_policy": {
-    "Wyckoff": 11,
-    "Minervini": 19,
+    "Wyckoff": 10,
+    "Minervini": 20,
     "ONeil": 22,
     "Weinstein": 19,
     "Darvas": 16,
@@ -58,11 +59,11 @@
   },
   "discipline_policy": {
     "max_position_ratio_per_stock": 20,
-    "max_total_exposure": 64,
+    "max_total_exposure": 94,
     "allow_new_position": true,
     "allow_add_position": true,
-    "stop_loss_strictness": "HIGH",
-    "cash_minimum_ratio": 36
+    "stop_loss_strictness": "LOW",
+    "cash_minimum_ratio": 6
   },
   "orchestrator_instruction": {
     "action_bias": "EXPAND",
@@ -82,29 +83,29 @@
   "skill_feedback": {
     "active": true,
     "skill_index": {
-      "Wyckoff": 31.99,
-      "Minervini": 8.29,
-      "ONeil": 6.01,
-      "Weinstein": 18.46,
-      "Darvas": 26.97,
-      "Livermore": 8.11,
+      "Wyckoff": 29.49,
+      "Minervini": 9.69,
+      "ONeil": 8.06,
+      "Weinstein": 18.16,
+      "Darvas": 25.76,
+      "Livermore": 8.69,
       "Lynch": 0.07,
       "Fisher": 0.16,
       "Buffett": 0.0
     },
     "n_days_with_data": 7,
-    "alpha": 0.358,
+    "alpha": 0.35,
     "alpha_mode": "dynamic",
-    "avg_skill_std": 4.16,
+    "avg_skill_std": 5.04,
     "skill_source": "global",
-    "phase_days_current": 0
+    "phase_days_current": 1
   },
   "summary": {
     "phase": "EARLY_BULL",
-    "risk_mode": "DEFENSIVE",
+    "risk_mode": "AGGRESSIVE",
     "action_bias": "EXPAND",
     "skill_feedback_active": true
   },
-  "generated_at": "2026-12-21T22:01:05",
+  "generated_at": "2026-12-22T22:01:03",
   "available": true
 }
