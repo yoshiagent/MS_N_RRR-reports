@@ -2,15 +2,15 @@
   "schema_version": "v1",
   "agent_name": "topping_risk",
   "agent_kind": "overlay",
-  "as_of": "2026-12-23",
-  "generated_at": "2026-12-23 22:18:55.929634",
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-24 22:22:04.504623",
   "available": true,
   "market_regime": {
-    "level_key": "warning",
-    "level_label": "🟡 警告區",
-    "trigger_count": 2,
+    "level_key": "normal",
+    "level_label": "🟢 正常",
+    "trigger_count": 1,
     "total_signals": 7,
-    "multiplier": 1.05
+    "multiplier": 1.0
   },
   "params": {
     "weights": {
@@ -27,71 +27,41 @@
   },
   "results": [
     {
-      "symbol": "6614",
-      "name": "資拓宏宇",
-      "topping_risk": 40.5,
-      "tier": "B",
-      "tier_label": "偏熱觀察",
+      "symbol": "7765",
+      "name": "中華資安",
+      "topping_risk": 68.0,
+      "tier": "A",
+      "tier_label": "過熱警戒",
       "components": {
-        "base_distribution": 23.0,
-        "stretch": 59.3,
-        "momentum": 59.3,
-        "chip_distribution": null
+        "base_distribution": 20.0,
+        "stretch": 100.0,
+        "momentum": 100.0,
+        "chip_distribution": 100.0
       },
       "features": {
-        "distMA240": 108.8,
-        "distMA240_z": 5.41,
-        "ret60": 139.9,
+        "distMA240": 171.4,
+        "distMA240_z": 5.89,
+        "ret60": 190.3,
         "drawdown_from_high": 0.0,
         "near_high": true,
         "high_factor": 1.0,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
+        "confirm_factor": 1.0,
+        "nbc15_z60": -0.78,
+        "sbd_z60": -1.9,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +109%（z=+5.4）；60日動能 +140%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "7767",
-      "name": "仁大資訊",
-      "topping_risk": 40.5,
-      "tier": "B",
-      "tier_label": "偏熱觀察",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 59.3,
-        "momentum": 59.3,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 104.6,
-        "distMA240_z": 4.4,
-        "ret60": 105.8,
-        "drawdown_from_high": -4.0,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +105%（z=+4.4）；60日動能 +106%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +171%（z=+5.9）；60日動能 +190%；主力×賣買家差 籌碼擴散(Q3) 派發分 100；distribution 基底 20；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "6865",
       "name": "偉康科技",
-      "topping_risk": 40.5,
-      "tier": "B",
-      "tier_label": "偏熱觀察",
+      "topping_risk": 38.5,
+      "tier": "C",
+      "tier_label": "正常",
       "components": {
         "base_distribution": 23.0,
         "stretch": 59.3,
@@ -99,9 +69,9 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 101.7,
-        "distMA240_z": 5.99,
-        "ret60": 135.7,
+        "distMA240": 121.1,
+        "distMA240_z": 6.33,
+        "ret60": 159.6,
         "drawdown_from_high": 0.0,
         "near_high": true,
         "high_factor": 1.0,
@@ -113,15 +83,15 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +102%（z=+6.0）；60日動能 +136%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +121%（z=+6.3）；60日動能 +160%；distribution 基底 23；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "6690",
       "name": "安碁資訊",
-      "topping_risk": 40.5,
-      "tier": "B",
-      "tier_label": "偏熱觀察",
+      "topping_risk": 38.5,
+      "tier": "C",
+      "tier_label": "正常",
       "components": {
         "base_distribution": 23.0,
         "stretch": 59.3,
@@ -129,9 +99,69 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 122.8,
-        "distMA240_z": 5.17,
-        "ret60": 121.2,
+        "distMA240": 110.5,
+        "distMA240_z": 4.42,
+        "ret60": 111.8,
+        "drawdown_from_high": -5.1,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +110%（z=+4.4）；60日動能 +112%；distribution 基底 23；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "topping_risk": 36.1,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 32.3,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 77.4
+      },
+      "features": {
+        "distMA240": -24.1,
+        "distMA240_z": -1.89,
+        "ret60": -46.6,
+        "drawdown_from_high": -50.3,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 1.0,
+        "nbc15_z60": -0.61,
+        "sbd_z60": -1.12,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -24%（z=-1.9）；60日動能 -47%；主力×賣買家差 籌碼擴散(Q3) 派發分 77；已離高點 -50.3%（過熱權重×0.40）；distribution 基底 32；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "5212",
+      "name": "凌網",
+      "topping_risk": 35.2,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 23.0,
+        "stretch": 59.3,
+        "momentum": 40.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 74.8,
+        "distMA240_z": 9.3,
+        "ret60": 74.0,
         "drawdown_from_high": 0.0,
         "near_high": true,
         "high_factor": 1.0,
@@ -143,145 +173,55 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +123%（z=+5.2）；60日動能 +121%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +75%（z=+9.3）；60日動能 +74%；distribution 基底 23；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "3529",
-      "name": "力旺",
-      "topping_risk": 40.1,
-      "tier": "B",
-      "tier_label": "偏熱觀察",
-      "components": {
-        "base_distribution": 20.5,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 100.0
-      },
-      "features": {
-        "distMA240": 39.5,
-        "distMA240_z": 0.89,
-        "ret60": 17.2,
-        "drawdown_from_high": -19.0,
-        "near_high": false,
-        "high_factor": 0.5,
-        "confirm_factor": 1.0,
-        "nbc15_z60": -0.87,
-        "sbd_z60": -0.96,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +40%（z=+0.9）；60日動能 +17%；主力×賣買家差 籌碼擴散(Q3) 派發分 100；已離高點 -19.0%（過熱權重×0.50）；distribution 基底 20；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6223",
-      "name": "旺矽",
-      "topping_risk": 38.7,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 29.4,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 83.5
-      },
-      "features": {
-        "distMA240": -36.9,
-        "distMA240_z": -2.1,
-        "ret60": -45.2,
-        "drawdown_from_high": -59.6,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 1.0,
-        "nbc15_z60": -0.17,
-        "sbd_z60": -0.64,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -37%（z=-2.1）；60日動能 -45%；主力×賣買家差 籌碼擴散(Q3) 派發分 84；已離高點 -59.6%（過熱權重×0.40）；distribution 基底 29；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6245",
-      "name": "立端",
-      "topping_risk": 37.9,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 59.3,
-        "momentum": 45.1,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 95.7,
-        "distMA240_z": 4.53,
-        "ret60": 80.9,
-        "drawdown_from_high": -3.1,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +96%（z=+4.5）；60日動能 +81%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "1802",
-      "name": "台玻",
-      "topping_risk": 37.0,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 29.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 78.8
-      },
-      "features": {
-        "distMA240": -16.2,
-        "distMA240_z": -1.72,
-        "ret60": -14.4,
-        "drawdown_from_high": -41.2,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 1.0,
-        "nbc15_z60": -0.52,
-        "sbd_z60": -0.73,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -16%（z=-1.7）；60日動能 -14%；主力×賣買家差 籌碼擴散(Q3) 派發分 79；已離高點 -41.2%（過熱權重×0.40）；distribution 基底 29；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2471",
-      "name": "資通",
-      "topping_risk": 36.8,
+      "symbol": "6614",
+      "name": "資拓宏宇",
+      "topping_risk": 35.2,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 20.0,
         "stretch": 55.5,
-        "momentum": 54.3,
+        "momentum": 55.5,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 93.2,
-        "distMA240_z": 4.49,
-        "ret60": 98.4,
+        "distMA240": 97.8,
+        "distMA240_z": 4.69,
+        "ret60": 131.0,
+        "drawdown_from_high": -4.9,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.55,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +98%（z=+4.7）；60日動能 +131%；distribution 基底 20；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "4174",
+      "name": "浩鼎",
+      "topping_risk": 35.2,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 20.0,
+        "stretch": 55.5,
+        "momentum": 55.5,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 266.4,
+        "distMA240_z": 4.98,
+        "ret60": 348.8,
         "drawdown_from_high": 0.0,
         "near_high": true,
         "high_factor": 1.0,
@@ -293,116 +233,56 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +93%（z=+4.5）；60日動能 +98%；distribution 基底 20；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +266%（z=+5.0）；60日動能 +349%；distribution 基底 20；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "5274",
       "name": "信驊",
-      "topping_risk": 36.8,
+      "topping_risk": 35.2,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 12.6,
+        "base_distribution": 19.4,
         "stretch": 0.0,
         "momentum": 0.0,
-        "chip_distribution": 100.0
+        "chip_distribution": 91.5
       },
       "features": {
-        "distMA240": -20.5,
-        "distMA240_z": -2.0,
-        "ret60": -46.5,
-        "drawdown_from_high": -49.2,
+        "distMA240": -27.8,
+        "distMA240_z": -2.14,
+        "ret60": -50.2,
+        "drawdown_from_high": -53.8,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 1.0,
-        "nbc15_z60": -1.53,
-        "sbd_z60": -0.98,
+        "nbc15_z60": -0.23,
+        "sbd_z60": -1.06,
         "quadrant": "Q3",
         "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -20%（z=-2.0）；60日動能 -46%；主力×賣買家差 籌碼擴散(Q3) 派發分 100；已離高點 -49.2%（過熱權重×0.40）；distribution 基底 13；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -28%（z=-2.1）；60日動能 -50%；主力×賣買家差 籌碼擴散(Q3) 派發分 92；已離高點 -53.8%（過熱權重×0.40）；distribution 基底 19；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "8046",
-      "name": "南電",
-      "topping_risk": 36.4,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 26.9,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 79.8
-      },
-      "features": {
-        "distMA240": -47.8,
-        "distMA240_z": -2.33,
-        "ret60": -64.1,
-        "drawdown_from_high": -70.4,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 1.0,
-        "nbc15_z60": -1.02,
-        "sbd_z60": -1.14,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -48%（z=-2.3）；60日動能 -64%；主力×賣買家差 籌碼擴散(Q3) 派發分 80；已離高點 -70.4%（過熱權重×0.40）；distribution 基底 27；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6697",
-      "name": "東捷資訊",
-      "topping_risk": 36.1,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 51.7,
-        "momentum": 46.4,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 74.1,
-        "distMA240_z": 3.6,
-        "ret60": 91.7,
-        "drawdown_from_high": -10.8,
-        "near_high": false,
-        "high_factor": 0.87,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +74%（z=+3.6）；60日動能 +92%；已離高點 -10.8%（過熱權重×0.87）；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2939",
-      "name": "永邑-KY",
-      "topping_risk": 35.8,
+      "symbol": "6245",
+      "name": "立端",
+      "topping_risk": 34.5,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 23.0,
         "stretch": 59.3,
-        "momentum": 33.6,
+        "momentum": 35.6,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 43.6,
-        "distMA240_z": 4.36,
-        "ret60": 65.3,
-        "drawdown_from_high": 0.0,
+        "distMA240": 87.3,
+        "distMA240_z": 3.96,
+        "ret60": 68.0,
+        "drawdown_from_high": -6.9,
         "near_high": true,
         "high_factor": 1.0,
         "confirm_factor": 0.59,
@@ -413,13 +293,13 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +44%（z=+4.4）；60日動能 +65%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +87%（z=+4.0）；60日動能 +68%；distribution 基底 23；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "8272",
       "name": "全景軟體",
-      "topping_risk": 35.8,
+      "topping_risk": 34.1,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -429,9 +309,9 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 193.0,
-        "distMA240_z": 6.71,
-        "ret60": 247.2,
+        "distMA240": 192.0,
+        "distMA240_z": 6.13,
+        "ret60": 238.2,
         "drawdown_from_high": 0.0,
         "near_high": true,
         "high_factor": 1.0,
@@ -443,149 +323,29 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +193%（z=+6.7）；60日動能 +247%；distribution 基底 19；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +192%（z=+6.1）；60日動能 +238%；distribution 基底 19；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "6590",
       "name": "普鴻",
-      "topping_risk": 35.8,
+      "topping_risk": 34.0,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 19.0,
-        "stretch": 54.2,
-        "momentum": 54.2,
+        "stretch": 53.9,
+        "momentum": 53.9,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 228.4,
-        "distMA240_z": 5.42,
-        "ret60": 240.8,
-        "drawdown_from_high": -0.4,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.54,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +228%（z=+5.4）；60日動能 +241%；distribution 基底 19；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "4174",
-      "name": "浩鼎",
-      "topping_risk": 35.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 19.0,
-        "stretch": 54.2,
-        "momentum": 54.2,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 236.5,
-        "distMA240_z": 4.7,
-        "ret60": 348.4,
-        "drawdown_from_high": 0.0,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.54,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +236%（z=+4.7）；60日動能 +348%；distribution 基底 19；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "7714",
-      "name": "創泓科技",
-      "topping_risk": 35.7,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 59.3,
-        "momentum": 32.5,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 80.9,
-        "distMA240_z": 3.75,
-        "ret60": 63.9,
-        "drawdown_from_high": 0.0,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +81%（z=+3.8）；60日動能 +64%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "topping_risk": 35.4,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 34.2,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 66.8
-      },
-      "features": {
-        "distMA240": -22.2,
-        "distMA240_z": -1.88,
-        "ret60": -45.0,
-        "drawdown_from_high": -49.1,
+        "distMA240": 200.5,
+        "distMA240_z": 4.5,
+        "ret60": 218.0,
+        "drawdown_from_high": -8.1,
         "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 1.0,
-        "nbc15_z60": -0.28,
-        "sbd_z60": -0.74,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -22%（z=-1.9）；60日動能 -45%；主力×賣買家差 籌碼擴散(Q3) 派發分 67；已離高點 -49.1%（過熱權重×0.40）；distribution 基底 34；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "5212",
-      "name": "凌網",
-      "topping_risk": 35.3,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 59.3,
-        "momentum": 30.6,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 59.5,
-        "distMA240_z": 9.04,
-        "ret60": 61.3,
-        "drawdown_from_high": 0.0,
-        "near_high": true,
         "high_factor": 1.0,
-        "confirm_factor": 0.59,
+        "confirm_factor": 0.54,
         "nbc15_z60": null,
         "sbd_z60": null,
         "quadrant": null,
@@ -593,206 +353,176 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +60%（z=+9.0）；60日動能 +61%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +200%（z=+4.5）；60日動能 +218%；已離高點 -8.1%（過熱權重×1.00）；distribution 基底 19；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "7823",
-      "name": "奧義賽博-KY創",
+      "symbol": "2344",
+      "name": "華邦電",
       "topping_risk": 33.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 23.0,
-        "stretch": 53.6,
-        "momentum": 29.6,
-        "chip_distribution": null
+        "base_distribution": 26.5,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 76.6
       },
       "features": {
-        "distMA240": 58.2,
-        "distMA240_z": 5.38,
-        "ret60": 64.2,
-        "drawdown_from_high": -10.1,
+        "distMA240": -27.3,
+        "distMA240_z": -1.68,
+        "ret60": -42.6,
+        "drawdown_from_high": -55.0,
         "near_high": false,
-        "high_factor": 0.9,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
+        "high_factor": 0.4,
+        "confirm_factor": 1.0,
+        "nbc15_z60": -0.63,
+        "sbd_z60": -0.88,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +58%（z=+5.4）；60日動能 +64%；已離高點 -10.1%（過熱權重×0.90）；distribution 基底 23；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -27%（z=-1.7）；60日動能 -43%；主力×賣買家差 籌碼擴散(Q3) 派發分 77；已離高點 -55.0%（過熱權重×0.40）；distribution 基底 26；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "3026",
-      "name": "禾伸堂",
+      "symbol": "2939",
+      "name": "永邑-KY",
       "topping_risk": 33.5,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 32.3,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 63.2
+        "base_distribution": 23.0,
+        "stretch": 59.3,
+        "momentum": 29.6,
+        "chip_distribution": null
       },
       "features": {
-        "distMA240": -35.2,
-        "distMA240_z": -1.25,
-        "ret60": -62.8,
-        "drawdown_from_high": -70.0,
+        "distMA240": 43.4,
+        "distMA240_z": 4.17,
+        "ret60": 60.0,
+        "drawdown_from_high": 0.0,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +43%（z=+4.2）；60日動能 +60%；distribution 基底 23；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7823",
+      "name": "奧義賽博-KY創",
+      "topping_risk": 33.1,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 20.0,
+        "stretch": 55.5,
+        "momentum": 43.3,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 73.1,
+        "distMA240_z": 5.46,
+        "ret60": 82.5,
+        "drawdown_from_high": -1.4,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.55,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +73%（z=+5.5）；60日動能 +82%；distribution 基底 20；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "3529",
+      "name": "力旺",
+      "topping_risk": 32.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 28.2,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 71.5
+      },
+      "features": {
+        "distMA240": 34.8,
+        "distMA240_z": 0.74,
+        "ret60": 11.0,
+        "drawdown_from_high": -21.5,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 1.0,
-        "nbc15_z60": -0.85,
-        "sbd_z60": -0.76,
+        "nbc15_z60": -0.08,
+        "sbd_z60": -0.01,
         "quadrant": "Q3",
         "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -35%（z=-1.2）；60日動能 -63%；主力×賣買家差 籌碼擴散(Q3) 派發分 63；已離高點 -70.0%（過熱權重×0.40）；distribution 基底 32；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +35%（z=+0.7）；60日動能 +11%；主力×賣買家差 籌碼擴散(Q3) 派發分 72；已離高點 -21.5%（過熱權重×0.40）；distribution 基底 28；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "7841",
-      "name": "7841",
-      "topping_risk": 32.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 59.3,
-        "momentum": 16.5,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 36.1,
-        "distMA240_z": 8.6,
-        "ret60": 42.3,
-        "drawdown_from_high": 0.0,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +36%（z=+8.6）；60日動能 +42%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "7765",
-      "name": "中華資安",
-      "topping_risk": 32.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 22.0,
-        "stretch": 58.0,
-        "momentum": 58.0,
-        "chip_distribution": 16.8
-      },
-      "features": {
-        "distMA240": 168.1,
-        "distMA240_z": 6.25,
-        "ret60": 180.1,
-        "drawdown_from_high": 0.0,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.58,
-        "nbc15_z60": 0.2,
-        "sbd_z60": 0.29,
-        "quadrant": "Q1",
-        "quadrant_name_cn": "主力吸籌"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +168%（z=+6.2）；60日動能 +180%；主力×賣買家差 主力吸籌(Q1) 派發分 17；distribution 基底 22；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6183",
-      "name": "關貿",
-      "topping_risk": 32.5,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 59.3,
-        "momentum": 15.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 41.4,
-        "distMA240_z": 7.34,
-        "ret60": 40.2,
-        "drawdown_from_high": 0.0,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +41%（z=+7.3）；60日動能 +40%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "4576",
-      "name": "大銀微系統",
+      "symbol": "2471",
+      "name": "資通",
       "topping_risk": 32.2,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 28.9,
-        "stretch": 0.0,
-        "momentum": 8.1,
-        "chip_distribution": 60.5
+        "base_distribution": 19.0,
+        "stretch": 54.2,
+        "momentum": 43.2,
+        "chip_distribution": null
       },
       "features": {
-        "distMA240": 48.7,
-        "distMA240_z": 0.56,
-        "ret60": 27.1,
-        "drawdown_from_high": -9.9,
-        "near_high": false,
-        "high_factor": 0.91,
-        "confirm_factor": 1.0,
-        "nbc15_z60": -0.07,
-        "sbd_z60": -0.74,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
+        "distMA240": 77.9,
+        "distMA240_z": 3.58,
+        "ret60": 83.8,
+        "drawdown_from_high": -7.5,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.54,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +49%（z=+0.6）；60日動能 +27%；主力×賣買家差 籌碼擴散(Q3) 派發分 60；已離高點 -9.9%（過熱權重×0.91）；distribution 基底 29；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +78%（z=+3.6）；60日動能 +84%；distribution 基底 19；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "6241",
-      "name": "鑫永洋",
-      "topping_risk": 31.6,
+      "symbol": "6565",
+      "name": "6565",
+      "topping_risk": 31.1,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 17.0,
         "stretch": 51.6,
-        "momentum": 41.6,
+        "momentum": 47.4,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 65.2,
-        "distMA240_z": 3.59,
-        "ret60": 84.5,
-        "drawdown_from_high": -0.3,
+        "distMA240": 78.5,
+        "distMA240_z": 4.69,
+        "ret60": 93.5,
+        "drawdown_from_high": -1.8,
         "near_high": true,
         "high_factor": 1.0,
         "confirm_factor": 0.52,
@@ -803,13 +533,133 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +65%（z=+3.6）；60日動能 +84%；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +78%（z=+4.7）；60日動能 +94%；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7767",
+      "name": "仁大資訊",
+      "topping_risk": 30.6,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 23.0,
+        "stretch": 43.1,
+        "momentum": 37.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 83.5,
+        "distMA240_z": 3.44,
+        "ret60": 87.0,
+        "drawdown_from_high": -13.6,
+        "near_high": false,
+        "high_factor": 0.75,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +84%（z=+3.4）；60日動能 +87%；已離高點 -13.6%（過熱權重×0.75）；distribution 基底 23；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6241",
+      "name": "鑫永洋",
+      "topping_risk": 30.5,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 51.6,
+        "momentum": 43.6,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 68.6,
+        "distMA240_z": 3.66,
+        "ret60": 87.5,
+        "drawdown_from_high": 0.0,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +69%（z=+3.7）；60日動能 +88%；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6213",
+      "name": "聯茂",
+      "topping_risk": 29.9,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 20.3,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 72.5
+      },
+      "features": {
+        "distMA240": 14.3,
+        "distMA240_z": -1.35,
+        "ret60": -34.3,
+        "drawdown_from_high": -52.4,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 1.0,
+        "nbc15_z60": -0.56,
+        "sbd_z60": -0.38,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +14%（z=-1.4）；60日動能 -34%；主力×賣買家差 籌碼擴散(Q3) 派發分 72；已離高點 -52.4%（過熱權重×0.40）；distribution 基底 20；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6183",
+      "name": "關貿",
+      "topping_risk": 29.8,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 23.0,
+        "stretch": 59.3,
+        "momentum": 8.5,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 31.3,
+        "distMA240_z": 5.21,
+        "ret60": 31.5,
+        "drawdown_from_high": -7.0,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +31%（z=+5.2）；60日動能 +32%；distribution 基底 23；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "4198",
       "name": "欣大健康",
-      "topping_risk": 28.7,
+      "topping_risk": 27.4,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -819,9 +669,9 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 152.2,
-        "distMA240_z": 6.98,
-        "ret60": 115.9,
+        "distMA240": 174.6,
+        "distMA240_z": 7.18,
+        "ret60": 136.5,
         "drawdown_from_high": 0.0,
         "near_high": true,
         "high_factor": 1.0,
@@ -833,55 +683,55 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +152%（z=+7.0）；60日動能 +116%；distribution 基底 13；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +175%（z=+7.2）；60日動能 +136%；distribution 基底 13；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "2344",
-      "name": "華邦電",
-      "topping_risk": 27.8,
+      "symbol": "4576",
+      "name": "大銀微系統",
+      "topping_risk": 27.1,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 26.0,
+        "base_distribution": 26.5,
         "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 53.7
+        "momentum": 0.6,
+        "chip_distribution": 54.8
       },
       "features": {
-        "distMA240": -25.8,
-        "distMA240_z": -1.67,
-        "ret60": -40.6,
-        "drawdown_from_high": -54.1,
+        "distMA240": 50.5,
+        "distMA240_z": 0.61,
+        "ret60": 20.5,
+        "drawdown_from_high": -8.5,
         "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.98,
-        "nbc15_z60": -0.62,
-        "sbd_z60": -0.8,
+        "high_factor": 0.98,
+        "confirm_factor": 1.0,
+        "nbc15_z60": -0.47,
+        "sbd_z60": -1.02,
         "quadrant": "Q3",
         "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -26%（z=-1.7）；60日動能 -41%；主力×賣買家差 籌碼擴散(Q3) 派發分 54；已離高點 -54.1%（過熱權重×0.40）；distribution 基底 26；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +50%（z=+0.6）；60日動能 +20%；主力×賣買家差 籌碼擴散(Q3) 派發分 55；已離高點 -8.5%（過熱權重×0.98）；distribution 基底 26；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "5388",
       "name": "中磊",
-      "topping_risk": 26.3,
+      "topping_risk": 26.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 17.0,
         "stretch": 51.6,
-        "momentum": 12.3,
+        "momentum": 21.1,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 30.2,
-        "distMA240_z": 5.04,
-        "ret60": 39.0,
+        "distMA240": 39.5,
+        "distMA240_z": 5.78,
+        "ret60": 52.7,
         "drawdown_from_high": 0.0,
         "near_high": true,
         "high_factor": 1.0,
@@ -893,13 +743,13 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +30%（z=+5.0）；60日動能 +39%；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +40%（z=+5.8）；60日動能 +53%；distribution 基底 17；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "3596",
       "name": "智易",
-      "topping_risk": 25.9,
+      "topping_risk": 24.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -909,8 +759,8 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 23.5,
-        "distMA240_z": 4.44,
+        "distMA240": 23.3,
+        "distMA240_z": 4.24,
         "ret60": 35.5,
         "drawdown_from_high": 0.0,
         "near_high": true,
@@ -923,58 +773,208 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +24%（z=+4.4）；60日動能 +36%；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +23%（z=+4.2）；60日動能 +36%；distribution 基底 17；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "3035",
-      "name": "智原",
-      "topping_risk": 24.2,
+      "symbol": "1303",
+      "name": "1303",
+      "topping_risk": 23.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 11.9,
+        "base_distribution": 23.8,
         "stretch": 0.0,
         "momentum": 0.0,
-        "chip_distribution": 61.0
+        "chip_distribution": 47.3
       },
       "features": {
-        "distMA240": 3.0,
-        "distMA240_z": -0.06,
-        "ret60": -9.9,
-        "drawdown_from_high": -20.2,
+        "distMA240": 13.3,
+        "distMA240_z": -2.1,
+        "ret60": -25.7,
+        "drawdown_from_high": -47.4,
         "near_high": false,
-        "high_factor": 0.45,
-        "confirm_factor": 1.0,
-        "nbc15_z60": -0.93,
-        "sbd_z60": -0.93,
+        "high_factor": 0.4,
+        "confirm_factor": 0.9,
+        "nbc15_z60": -0.21,
+        "sbd_z60": -0.83,
         "quadrant": "Q3",
         "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +3%（z=-0.1）；60日動能 -10%；主力×賣買家差 籌碼擴散(Q3) 派發分 61；已離高點 -20.2%（過熱權重×0.45）；distribution 基底 12；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +13%（z=-2.1）；60日動能 -26%；主力×賣買家差 籌碼擴散(Q3) 派發分 47；已離高點 -47.4%（過熱權重×0.40）；distribution 基底 24；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7819",
+      "name": "精誠金融",
+      "topping_risk": 22.1,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 23.0,
+        "stretch": 23.7,
+        "momentum": 16.5,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 14.0,
+        "distMA240_z": 5.27,
+        "ret60": 75.8,
+        "drawdown_from_high": -42.7,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +14%（z=+5.3）；60日動能 +76%；已離高點 -42.7%（過熱權重×0.40）；distribution 基底 23；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6285",
+      "name": "啟碁",
+      "topping_risk": 22.1,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 18.9,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 48.4
+      },
+      "features": {
+        "distMA240": 27.3,
+        "distMA240_z": -0.28,
+        "ret60": 19.8,
+        "drawdown_from_high": -11.2,
+        "near_high": false,
+        "high_factor": 0.85,
+        "confirm_factor": 0.92,
+        "nbc15_z60": -0.03,
+        "sbd_z60": -0.39,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +27%（z=-0.3）；60日動能 +20%；主力×賣買家差 籌碼擴散(Q3) 派發分 48；已離高點 -11.2%（過熱權重×0.85）；distribution 基底 19；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "2379",
+      "name": "瑞昱",
+      "topping_risk": 21.8,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 24.9,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 39.3
+      },
+      "features": {
+        "distMA240": 31.1,
+        "distMA240_z": 0.86,
+        "ret60": 9.2,
+        "drawdown_from_high": -4.5,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.8,
+        "nbc15_z60": -0.33,
+        "sbd_z60": -0.23,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +31%（z=+0.9）；60日動能 +9%；主力×賣買家差 籌碼擴散(Q3) 派發分 39；distribution 基底 25；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7841",
+      "name": "7841",
+      "topping_risk": 21.2,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 23.0,
+        "stretch": 31.3,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 11.2,
+        "distMA240_z": 4.6,
+        "ret60": 19.2,
+        "drawdown_from_high": -18.4,
+        "near_high": false,
+        "high_factor": 0.53,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +11%（z=+4.6）；60日動能 +19%；已離高點 -18.4%（過熱權重×0.53）；distribution 基底 23；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6697",
+      "name": "東捷資訊",
+      "topping_risk": 20.9,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 23.0,
+        "stretch": 18.1,
+        "momentum": 18.2,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 56.3,
+        "distMA240_z": 2.65,
+        "ret60": 73.0,
+        "drawdown_from_high": -19.8,
+        "near_high": false,
+        "high_factor": 0.46,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +56%（z=+2.6）；60日動能 +73%；已離高點 -19.8%（過熱權重×0.46）；distribution 基底 23；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "7547",
       "name": "碩網",
-      "topping_risk": 23.5,
+      "topping_risk": 20.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 17.0,
-        "stretch": 46.9,
-        "momentum": 3.3,
+        "stretch": 42.5,
+        "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 30.3,
-        "distMA240_z": 4.13,
-        "ret60": 25.6,
-        "drawdown_from_high": -10.0,
+        "distMA240": 27.4,
+        "distMA240_z": 3.75,
+        "ret60": 11.8,
+        "drawdown_from_high": -11.9,
         "near_high": false,
-        "high_factor": 0.91,
+        "high_factor": 0.82,
         "confirm_factor": 0.52,
         "nbc15_z60": null,
         "sbd_z60": null,
@@ -983,208 +983,118 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +30%（z=+4.1）；60日動能 +26%；已離高點 -10.0%（過熱權重×0.91）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +27%（z=+3.8）；60日動能 +12%；已離高點 -11.9%（過熱權重×0.82）；distribution 基底 17；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "6938",
-      "name": "6938",
-      "topping_risk": 23.0,
+      "symbol": "3035",
+      "name": "智原",
+      "topping_risk": 20.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 23.0,
-        "stretch": 33.9,
-        "momentum": 0.5,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 27.3,
-        "distMA240_z": 2.43,
-        "ret60": 20.7,
-        "drawdown_from_high": -2.6,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +27%（z=+2.4）；60日動能 +21%；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6526",
-      "name": "達發",
-      "topping_risk": 23.0,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.3,
-        "stretch": 21.6,
+        "base_distribution": 10.4,
+        "stretch": 0.0,
         "momentum": 0.0,
-        "chip_distribution": 37.0
+        "chip_distribution": 54.8
       },
       "features": {
-        "distMA240": 47.5,
-        "distMA240_z": 1.7,
-        "ret60": 7.6,
-        "drawdown_from_high": -2.3,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.77,
-        "nbc15_z60": -0.15,
-        "sbd_z60": -0.27,
+        "distMA240": 2.6,
+        "distMA240_z": -0.09,
+        "ret60": -11.7,
+        "drawdown_from_high": -20.4,
+        "near_high": false,
+        "high_factor": 0.44,
+        "confirm_factor": 1.0,
+        "nbc15_z60": -0.82,
+        "sbd_z60": -0.67,
         "quadrant": "Q3",
         "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +48%（z=+1.7）；60日動能 +8%；主力×賣買家差 籌碼擴散(Q3) 派發分 37；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +3%（z=-0.1）；60日動能 -12%；主力×賣買家差 籌碼擴散(Q3) 派發分 55；已離高點 -20.4%（過熱權重×0.44）；distribution 基底 10；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "7819",
-      "name": "精誠金融",
-      "topping_risk": 22.9,
+      "symbol": "2049",
+      "name": "上銀",
+      "topping_risk": 19.5,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 23.0,
-        "stretch": 23.7,
-        "momentum": 15.3,
-        "chip_distribution": null
+        "base_distribution": 20.1,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 38.3
       },
       "features": {
-        "distMA240": 10.9,
-        "distMA240_z": 5.32,
-        "ret60": 71.5,
-        "drawdown_from_high": -44.1,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
+        "distMA240": 30.2,
+        "distMA240_z": 0.44,
+        "ret60": 17.6,
+        "drawdown_from_high": -4.0,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.79,
+        "nbc15_z60": -0.19,
+        "sbd_z60": -0.31,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +11%（z=+5.3）；60日動能 +72%；已離高點 -44.1%（過熱權重×0.40）；distribution 基底 23；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +30%（z=+0.4）；60日動能 +18%；主力×賣買家差 籌碼擴散(Q3) 派發分 38；distribution 基底 20；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "3653",
-      "name": "健策",
-      "topping_risk": 22.9,
+      "symbol": "3006",
+      "name": "晶豪科",
+      "topping_risk": 18.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 17.0,
+        "base_distribution": 9.0,
         "stretch": 0.0,
         "momentum": 0.0,
-        "chip_distribution": 50.0
+        "chip_distribution": 50.2
       },
       "features": {
-        "distMA240": 3.3,
-        "distMA240_z": -1.7,
-        "ret60": -35.3,
-        "drawdown_from_high": -37.8,
+        "distMA240": -11.5,
+        "distMA240_z": -1.96,
+        "ret60": -34.7,
+        "drawdown_from_high": -40.4,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.94,
-        "nbc15_z60": 0.83,
-        "sbd_z60": -0.72,
-        "quadrant": "Q4",
-        "quadrant_name_cn": "短線推升"
+        "nbc15_z60": -0.74,
+        "sbd_z60": -0.47,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +3%（z=-1.7）；60日動能 -35%；主力×賣買家差 短線推升(Q4) 派發分 50；已離高點 -37.8%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -12%（z=-2.0）；60日動能 -35%；主力×賣買家差 籌碼擴散(Q3) 派發分 50；已離高點 -40.4%（過熱權重×0.40）；distribution 基底 9；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "6910",
       "name": "德鴻",
-      "topping_risk": 22.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 21.0,
-        "stretch": 37.6,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 13.4,
-        "distMA240_z": 4.78,
-        "ret60": 20.0,
-        "drawdown_from_high": -15.4,
-        "near_high": false,
-        "high_factor": 0.66,
-        "confirm_factor": 0.57,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +13%（z=+4.8）；60日動能 +20%；已離高點 -15.4%（過熱權重×0.66）；distribution 基底 21；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "5203",
-      "name": "訊連",
-      "topping_risk": 21.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 21.0,
-        "stretch": 33.0,
-        "momentum": 1.4,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 14.3,
-        "distMA240_z": 4.14,
-        "ret60": 23.3,
-        "drawdown_from_high": -17.2,
-        "near_high": false,
-        "high_factor": 0.58,
-        "confirm_factor": 0.57,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +14%（z=+4.1）；60日動能 +23%；已離高點 -17.2%（過熱權重×0.58）；distribution 基底 21；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6221",
-      "name": "晉泰",
-      "topping_risk": 21.5,
+      "topping_risk": 18.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 23.0,
-        "stretch": 22.1,
-        "momentum": 9.4,
+        "stretch": 21.1,
+        "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 59.2,
-        "distMA240_z": 2.22,
-        "ret60": 36.6,
-        "drawdown_from_high": -13.2,
+        "distMA240": 2.2,
+        "distMA240_z": 3.22,
+        "ret60": 6.0,
+        "drawdown_from_high": -23.8,
         "near_high": false,
-        "high_factor": 0.76,
+        "high_factor": 0.4,
         "confirm_factor": 0.59,
         "nbc15_z60": null,
         "sbd_z60": null,
@@ -1193,388 +1103,358 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +59%（z=+2.2）；60日動能 +37%；已離高點 -13.2%（過熱權重×0.76）；distribution 基底 23；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +2%（z=+3.2）；60日動能 +6%；已離高點 -23.8%（過熱權重×0.40）；distribution 基底 23；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "2383",
-      "name": "2383",
-      "topping_risk": 21.2,
+      "symbol": "6938",
+      "name": "6938",
+      "topping_risk": 18.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 32.1,
-        "stretch": 0.0,
+        "base_distribution": 23.0,
+        "stretch": 21.3,
         "momentum": 0.0,
-        "chip_distribution": 24.6
+        "chip_distribution": null
       },
       "features": {
-        "distMA240": -25.0,
-        "distMA240_z": -2.02,
-        "ret60": -38.8,
-        "drawdown_from_high": -51.1,
+        "distMA240": 21.6,
+        "distMA240_z": 1.9,
+        "ret60": 16.1,
+        "drawdown_from_high": -6.8,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +22%（z=+1.9）；60日動能 +16%；distribution 基底 23；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6446",
+      "name": "藥華藥",
+      "topping_risk": 18.5,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 15.3,
+        "stretch": 0.0,
+        "momentum": 0.5,
+        "chip_distribution": 41.2
+      },
+      "features": {
+        "distMA240": 48.7,
+        "distMA240_z": -0.08,
+        "ret60": 20.5,
+        "drawdown_from_high": -9.1,
+        "near_high": false,
+        "high_factor": 0.95,
+        "confirm_factor": 0.82,
+        "nbc15_z60": -0.52,
+        "sbd_z60": -0.15,
+        "quadrant": "Q3",
+        "quadrant_name_cn": "籌碼擴散"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +49%（z=-0.1）；60日動能 +20%；主力×賣買家差 籌碼擴散(Q3) 派發分 41；已離高點 -9.1%（過熱權重×0.95）；distribution 基底 15；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6751",
+      "name": "智聯服務",
+      "topping_risk": 17.8,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 23.0,
+        "stretch": 5.6,
+        "momentum": 18.9,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 54.0,
+        "distMA240_z": 1.59,
+        "ret60": 83.8,
+        "drawdown_from_high": -26.9,
         "near_high": false,
         "high_factor": 0.4,
-        "confirm_factor": 0.71,
-        "nbc15_z60": 1.01,
-        "sbd_z60": 0.05,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +54%（z=+1.6）；60日動能 +84%；已離高點 -26.9%（過熱權重×0.40）；distribution 基底 23；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "5353",
+      "name": "台林",
+      "topping_risk": 17.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 15.0,
+        "stretch": 34.6,
+        "momentum": 1.4,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 29.7,
+        "distMA240_z": 2.76,
+        "ret60": 22.3,
+        "drawdown_from_high": 0.0,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.49,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +30%（z=+2.8）；60日動能 +22%；distribution 基底 15；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6997",
+      "name": "博弘",
+      "topping_risk": 16.9,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 10.0,
+        "stretch": 42.7,
+        "momentum": 1.3,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 15.5,
+        "distMA240_z": 6.0,
+        "ret60": 22.4,
+        "drawdown_from_high": -4.8,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.43,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +16%（z=+6.0）；60日動能 +22%；distribution 基底 10；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "8039",
+      "name": "8039",
+      "topping_risk": 16.8,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 29.4,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -30.0,
+        "distMA240_z": -2.42,
+        "ret60": -55.9,
+        "drawdown_from_high": -65.8,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.67,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -30%（z=-2.4）；60日動能 -56%；已離高點 -65.8%（過熱權重×0.40）；distribution 基底 29；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "3147",
+      "name": "大綜",
+      "topping_risk": 16.8,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 23.0,
+        "stretch": 5.5,
+        "momentum": 12.8,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 53.1,
+        "distMA240_z": 1.3,
+        "ret60": 42.2,
+        "drawdown_from_high": -12.9,
+        "near_high": false,
+        "high_factor": 0.78,
+        "confirm_factor": 0.59,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +53%（z=+1.3）；60日動能 +42%；已離高點 -12.9%（過熱權重×0.78）；distribution 基底 23；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "2359",
+      "name": "2359",
+      "topping_risk": 16.5,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 28.9,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -1.8,
+        "distMA240_z": 0.29,
+        "ret60": -5.1,
+        "drawdown_from_high": -31.3,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.67,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -2%（z=+0.3）；60日動能 -5%；已離高點 -31.3%（過熱權重×0.40）；distribution 基底 29；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7785",
+      "name": "7785",
+      "topping_risk": 16.5,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 4.0,
+        "stretch": 35.1,
+        "momentum": 30.1,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 42.4,
+        "distMA240_z": 4.24,
+        "ret60": 88.7,
+        "drawdown_from_high": -6.9,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.35,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +42%（z=+4.2）；60日動能 +89%；distribution 基底 4；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6526",
+      "name": "達發",
+      "topping_risk": 16.2,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 24.0,
+        "stretch": 9.7,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 41.7,
+        "distMA240_z": 1.4,
+        "ret60": 7.0,
+        "drawdown_from_high": -5.8,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.61,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +42%（z=+1.4）；60日動能 +7%；distribution 基底 24；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "8046",
+      "name": "南電",
+      "topping_risk": 16.0,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 24.9,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 20.0
+      },
+      "features": {
+        "distMA240": -46.1,
+        "distMA240_z": -2.28,
+        "ret60": -63.8,
+        "drawdown_from_high": -69.5,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.62,
+        "nbc15_z60": 0.43,
+        "sbd_z60": 0.54,
         "quadrant": "Q1",
         "quadrant_name_cn": "主力吸籌"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -25%（z=-2.0）；60日動能 -39%；主力×賣買家差 主力吸籌(Q1) 派發分 25；已離高點 -51.1%（過熱權重×0.40）；distribution 基底 32；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2395",
-      "name": "研華",
-      "topping_risk": 19.7,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 20.8,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 34.7
-      },
-      "features": {
-        "distMA240": 60.6,
-        "distMA240_z": 0.9,
-        "ret60": 12.6,
-        "drawdown_from_high": -4.7,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.74,
-        "nbc15_z60": -0.2,
-        "sbd_z60": -0.08,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +61%（z=+0.9）；60日動能 +13%；主力×賣買家差 籌碼擴散(Q3) 派發分 35；distribution 基底 21；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "3147",
-      "name": "大綜",
-      "topping_risk": 19.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 9.2,
-        "momentum": 16.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 56.7,
-        "distMA240_z": 1.45,
-        "ret60": 45.1,
-        "drawdown_from_high": -11.1,
-        "near_high": false,
-        "high_factor": 0.86,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +57%（z=+1.4）；60日動能 +45%；已離高點 -11.1%（過熱權重×0.86）；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "8996",
-      "name": "高力",
-      "topping_risk": 19.1,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 31.9,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 0.6,
-        "distMA240_z": -1.79,
-        "ret60": -25.8,
-        "drawdown_from_high": -34.0,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.71,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +1%（z=-1.8）；60日動能 -26%；已離高點 -34.0%（過熱權重×0.40）；distribution 基底 32；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6213",
-      "name": "聯茂",
-      "topping_risk": 19.1,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 30.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 20.5
-      },
-      "features": {
-        "distMA240": 10.3,
-        "distMA240_z": -1.43,
-        "ret60": -34.1,
-        "drawdown_from_high": -54.2,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.68,
-        "nbc15_z60": 0.05,
-        "sbd_z60": -0.13,
-        "quadrant": "Q4",
-        "quadrant_name_cn": "短線推升"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +10%（z=-1.4）；60日動能 -34%；主力×賣買家差 短線推升(Q4) 派發分 20；已離高點 -54.2%（過熱權重×0.40）；distribution 基底 30；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6751",
-      "name": "智聯服務",
-      "topping_risk": 18.9,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 22.0,
-        "stretch": 7.1,
-        "momentum": 21.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 58.0,
-        "distMA240_z": 1.76,
-        "ret60": 92.5,
-        "drawdown_from_high": -25.2,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.58,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +58%（z=+1.8）；60日動能 +92%；已離高點 -25.2%（過熱權重×0.40）；distribution 基底 22；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2359",
-      "name": "2359",
-      "topping_risk": 18.5,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 30.8,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -10.7,
-        "distMA240_z": -0.4,
-        "ret60": -12.9,
-        "drawdown_from_high": -37.5,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.69,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -11%（z=-0.4）；60日動能 -13%；已離高點 -37.5%（過熱權重×0.40）；distribution 基底 31；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2492",
-      "name": "華新科",
-      "topping_risk": 18.4,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 14.8,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 38.8
-      },
-      "features": {
-        "distMA240": -21.4,
-        "distMA240_z": -1.15,
-        "ret60": -34.0,
-        "drawdown_from_high": -66.5,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.79,
-        "nbc15_z60": -0.19,
-        "sbd_z60": -0.34,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -21%（z=-1.1）；60日動能 -34%；主力×賣買家差 籌碼擴散(Q3) 派發分 39；已離高點 -66.5%（過熱權重×0.40）；distribution 基底 15；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2327",
-      "name": "2327",
-      "topping_risk": 17.9,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 11.5,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 41.5
-      },
-      "features": {
-        "distMA240": -34.5,
-        "distMA240_z": -1.37,
-        "ret60": -45.0,
-        "drawdown_from_high": -72.0,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.83,
-        "nbc15_z60": -0.23,
-        "sbd_z60": -0.46,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -34%（z=-1.4）；60日動能 -45%；主力×賣買家差 籌碼擴散(Q3) 派發分 42；已離高點 -72.0%（過熱權重×0.40）；distribution 基底 12；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "7750",
-      "name": "新代",
-      "topping_risk": 17.5,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 29.2,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -8.9,
-        "distMA240_z": -1.23,
-        "ret60": -18.0,
-        "drawdown_from_high": -47.4,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.67,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -9%（z=-1.2）；60日動能 -18%；已離高點 -47.4%（過熱權重×0.40）；distribution 基底 29；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "8039",
-      "name": "8039",
-      "topping_risk": 17.4,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 29.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -32.2,
-        "distMA240_z": -2.51,
-        "ret60": -54.9,
-        "drawdown_from_high": -67.0,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.67,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -32%（z=-2.5）；60日動能 -55%；已離高點 -67.0%（過熱權重×0.40）；distribution 基底 29；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "3006",
-      "name": "晶豪科",
-      "topping_risk": 16.6,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 8.5,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 41.3
-      },
-      "features": {
-        "distMA240": -10.9,
-        "distMA240_z": -1.96,
-        "ret60": -32.0,
-        "drawdown_from_high": -40.1,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.83,
-        "nbc15_z60": -0.31,
-        "sbd_z60": -0.37,
-        "quadrant": "Q3",
-        "quadrant_name_cn": "籌碼擴散"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -11%（z=-2.0）；60日動能 -32%；主力×賣買家差 籌碼擴散(Q3) 派發分 41；已離高點 -40.1%（過熱權重×0.40）；distribution 基底 8；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -46%（z=-2.3）；60日動能 -64%；主力×賣買家差 主力吸籌(Q1) 派發分 20；已離高點 -69.5%（過熱權重×0.40）；distribution 基底 25；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "2451",
       "name": "創見",
-      "topping_risk": 16.4,
+      "topping_risk": 15.9,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 27.4,
+        "base_distribution": 27.8,
         "stretch": 0.0,
         "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 11.8,
-        "distMA240_z": -1.01,
-        "ret60": 2.5,
-        "drawdown_from_high": -16.5,
+        "distMA240": 13.9,
+        "distMA240_z": -0.95,
+        "ret60": 4.0,
+        "drawdown_from_high": -14.7,
         "near_high": false,
-        "high_factor": 0.61,
+        "high_factor": 0.7,
         "confirm_factor": 0.65,
         "nbc15_z60": null,
         "sbd_z60": null,
@@ -1583,29 +1463,29 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +12%（z=-1.0）；60日動能 +2%；已離高點 -16.5%（過熱權重×0.61）；distribution 基底 27；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +14%（z=-0.9）；60日動能 +4%；已離高點 -14.7%（過熱權重×0.70）；distribution 基底 28；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "3533",
-      "name": "嘉澤",
-      "topping_risk": 15.4,
+      "symbol": "6884",
+      "name": "海柏特",
+      "topping_risk": 15.9,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 25.6,
-        "stretch": 0.0,
-        "momentum": 0.0,
+        "base_distribution": 18.0,
+        "stretch": 21.2,
+        "momentum": 0.8,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -5.5,
-        "distMA240_z": -0.78,
-        "ret60": 5.0,
-        "drawdown_from_high": -36.6,
+        "distMA240": 18.3,
+        "distMA240_z": 4.07,
+        "ret60": 23.2,
+        "drawdown_from_high": -27.5,
         "near_high": false,
         "high_factor": 0.4,
-        "confirm_factor": 0.63,
+        "confirm_factor": 0.53,
         "nbc15_z60": null,
         "sbd_z60": null,
         "quadrant": null,
@@ -1613,25 +1493,115 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -6%（z=-0.8）；60日動能 +5%；已離高點 -36.6%（過熱權重×0.40）；distribution 基底 26；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +18%（z=+4.1）；60日動能 +23%；已離高點 -27.5%（過熱權重×0.40）；distribution 基底 18；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "3564",
+      "name": "其陽",
+      "topping_risk": 15.5,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 10.0,
+        "stretch": 30.1,
+        "momentum": 12.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 47.4,
+        "distMA240_z": 2.76,
+        "ret60": 42.5,
+        "drawdown_from_high": -4.6,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.43,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +47%（z=+2.8）；60日動能 +42%；distribution 基底 10；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "2383",
+      "name": "2383",
+      "topping_risk": 15.0,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 16.6,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 28.0
+      },
+      "features": {
+        "distMA240": -21.2,
+        "distMA240_z": -1.94,
+        "ret60": -33.9,
+        "drawdown_from_high": -48.6,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.66,
+        "nbc15_z60": 0.32,
+        "sbd_z60": 0.46,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -21%（z=-1.9）；60日動能 -34%；主力×賣買家差 主力吸籌(Q1) 派發分 28；已離高點 -48.6%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6221",
+      "name": "晉泰",
+      "topping_risk": 14.8,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 20.0,
+        "stretch": 11.3,
+        "momentum": 2.7,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 50.6,
+        "distMA240_z": 1.92,
+        "ret60": 26.9,
+        "drawdown_from_high": -17.8,
+        "near_high": false,
+        "high_factor": 0.55,
+        "confirm_factor": 0.55,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +51%（z=+1.9）；60日動能 +27%；已離高點 -17.8%（過熱權重×0.55）；distribution 基底 20；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "3558",
       "name": "神準",
-      "topping_risk": 15.3,
+      "topping_risk": 14.4,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 17.0,
-        "stretch": 18.8,
+        "stretch": 18.4,
         "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
         "distMA240": 8.2,
-        "distMA240_z": 1.94,
-        "ret60": 7.8,
+        "distMA240_z": 1.92,
+        "ret60": 5.6,
         "drawdown_from_high": -8.7,
         "near_high": false,
         "high_factor": 0.97,
@@ -1643,29 +1613,29 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +8%（z=+1.9）；60日動能 +8%；已離高點 -8.7%（過熱權重×0.97）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +8%（z=+1.9）；60日動能 +6%；已離高點 -8.7%（過熱權重×0.97）；distribution 基底 17；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "9921",
       "name": "9921",
-      "topping_risk": 15.2,
+      "topping_risk": 13.4,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 20.9,
-        "stretch": 10.0,
+        "base_distribution": 20.8,
+        "stretch": 6.1,
         "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 15.4,
-        "distMA240_z": 1.59,
-        "ret60": 4.5,
-        "drawdown_from_high": -13.6,
+        "distMA240": 12.7,
+        "distMA240_z": 1.41,
+        "ret60": -1.7,
+        "drawdown_from_high": -15.6,
         "near_high": false,
-        "high_factor": 0.75,
-        "confirm_factor": 0.57,
+        "high_factor": 0.65,
+        "confirm_factor": 0.56,
         "nbc15_z60": null,
         "sbd_z60": null,
         "quadrant": null,
@@ -1673,359 +1643,239 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +15%（z=+1.6）；60日動能 +4%；已離高點 -13.6%（過熱權重×0.75）；distribution 基底 21；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +13%（z=+1.4）；60日動能 -2%；已離高點 -15.6%（過熱權重×0.65）；distribution 基底 21；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "1303",
-      "name": "1303",
-      "topping_risk": 15.0,
+      "symbol": "6533",
+      "name": "晶心科",
+      "topping_risk": 13.0,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 28.2,
+        "base_distribution": 24.9,
         "stretch": 0.0,
         "momentum": 0.0,
         "chip_distribution": 10.0
       },
       "features": {
-        "distMA240": 13.6,
-        "distMA240_z": -2.11,
-        "ret60": -22.9,
-        "drawdown_from_high": -47.4,
+        "distMA240": 6.2,
+        "distMA240_z": 0.72,
+        "ret60": -20.3,
+        "drawdown_from_high": -34.0,
         "near_high": false,
         "high_factor": 0.4,
-        "confirm_factor": 0.66,
-        "nbc15_z60": 0.15,
-        "sbd_z60": -0.06,
-        "quadrant": "Q4",
-        "quadrant_name_cn": "短線推升"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +14%（z=-2.1）；60日動能 -23%；主力×賣買家差 短線推升(Q4) 派發分 10；已離高點 -47.4%（過熱權重×0.40）；distribution 基底 28；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "4561",
-      "name": "健椿",
-      "topping_risk": 14.0,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.0,
-        "stretch": 13.7,
-        "momentum": 0.8,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 26.5,
-        "distMA240_z": 1.7,
-        "ret60": 21.3,
-        "drawdown_from_high": -9.2,
-        "near_high": false,
-        "high_factor": 0.95,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +26%（z=+1.7）；60日動能 +21%；已離高點 -9.2%（過熱權重×0.95）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "1591",
-      "name": "駿吉-KY",
-      "topping_risk": 13.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 5.7,
-        "distMA240_z": 0.94,
-        "ret60": 9.2,
-        "drawdown_from_high": -34.9,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.59,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +6%（z=+0.9）；60日動能 +9%；已離高點 -34.9%（過熱權重×0.40）；distribution 基底 23；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "3037",
-      "name": "欣興",
-      "topping_risk": 13.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 31.4,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 0.0
-      },
-      "features": {
-        "distMA240": -31.2,
-        "distMA240_z": -1.98,
-        "ret60": -55.1,
-        "drawdown_from_high": -59.8,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.7,
-        "nbc15_z60": 0.76,
-        "sbd_z60": 0.37,
-        "quadrant": "Q1",
-        "quadrant_name_cn": "主力吸籌"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -31%（z=-2.0）；60日動能 -55%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -59.8%（過熱權重×0.40）；distribution 基底 31；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "5353",
-      "name": "台林",
-      "topping_risk": 12.1,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 15.0,
-        "stretch": 11.4,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 18.6,
-        "distMA240_z": 1.58,
-        "ret60": 12.8,
-        "drawdown_from_high": -3.9,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.49,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +19%（z=+1.6）；60日動能 +13%；distribution 基底 15；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2465",
-      "name": "麗臺",
-      "topping_risk": 12.0,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 20.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 15.4,
-        "distMA240_z": -0.33,
-        "ret60": 6.4,
-        "drawdown_from_high": -42.3,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.55,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +15%（z=-0.3）；60日動能 +6%；已離高點 -42.3%（過熱權重×0.40）；distribution 基底 20；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "4577",
-      "name": "達航科技",
-      "topping_risk": 12.0,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 20.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -11.9,
-        "distMA240_z": -1.13,
-        "ret60": -0.4,
-        "drawdown_from_high": -53.9,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.55,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -12%（z=-1.1）；60日動能 -0%；已離高點 -53.9%（過熱權重×0.40）；distribution 基底 20；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "1519",
-      "name": "華城",
-      "topping_risk": 11.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 19.7,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -16.2,
-        "distMA240_z": -0.98,
-        "ret60": -15.6,
-        "drawdown_from_high": -39.0,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.55,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -16%（z=-1.0）；60日動能 -16%；已離高點 -39.0%（過熱權重×0.40）；distribution 基底 20；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "7607",
-      "name": "7607",
-      "topping_risk": 11.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 19.0,
-        "stretch": 0.0,
-        "momentum": 2.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -3.0,
-        "distMA240_z": 0.24,
-        "ret60": 27.5,
-        "drawdown_from_high": -34.3,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.54,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -3%（z=+0.2）；60日動能 +28%；已離高點 -34.3%（過熱權重×0.40）；distribution 基底 19；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2379",
-      "name": "瑞昱",
-      "topping_risk": 11.6,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 18.9,
-        "stretch": 2.6,
-        "momentum": 0.0,
-        "chip_distribution": 10.0
-      },
-      "features": {
-        "distMA240": 35.5,
-        "distMA240_z": 1.12,
-        "ret60": 14.3,
-        "drawdown_from_high": -1.5,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.54,
-        "nbc15_z60": -0.09,
-        "sbd_z60": 0.57,
+        "confirm_factor": 0.62,
+        "nbc15_z60": -0.04,
+        "sbd_z60": 0.32,
         "quadrant": "Q2",
         "quadrant_name_cn": "承接觀察"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +36%（z=+1.1）；60日動能 +14%；主力×賣買家差 承接觀察(Q2) 派發分 10；distribution 基底 19；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +6%（z=+0.7）；60日動能 -20%；主力×賣買家差 承接觀察(Q2) 派發分 10；已離高點 -34.0%（過熱權重×0.40）；distribution 基底 25；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "2049",
-      "name": "上銀",
-      "topping_risk": 11.3,
+      "symbol": "3037",
+      "name": "欣興",
+      "topping_risk": 12.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 19.2,
+        "base_distribution": 31.5,
         "stretch": 0.0,
         "momentum": 0.0,
-        "chip_distribution": 10.2
+        "chip_distribution": 0.0
       },
       "features": {
-        "distMA240": 25.4,
-        "distMA240_z": 0.23,
-        "ret60": 16.4,
-        "drawdown_from_high": -7.8,
-        "near_high": true,
-        "high_factor": 1.0,
-        "confirm_factor": 0.54,
-        "nbc15_z60": 0.03,
-        "sbd_z60": -0.04,
-        "quadrant": "Q4",
-        "quadrant_name_cn": "短線推升"
+        "distMA240": -27.6,
+        "distMA240_z": -1.91,
+        "ret60": -51.8,
+        "drawdown_from_high": -57.7,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.7,
+        "nbc15_z60": 0.31,
+        "sbd_z60": 0.39,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +25%（z=+0.2）；60日動能 +16%；主力×賣買家差 短線推升(Q4) 派發分 10；distribution 基底 19；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -28%（z=-1.9）；60日動能 -52%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -57.7%（過熱權重×0.40）；distribution 基底 32；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "6231",
-      "name": "系微",
+      "symbol": "8996",
+      "name": "高力",
+      "topping_risk": 12.6,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 22.1,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 7.4,
+        "distMA240_z": -1.6,
+        "ret60": -23.3,
+        "drawdown_from_high": -29.4,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.58,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +7%（z=-1.6）；60日動能 -23%；已離高點 -29.4%（過熱權重×0.40）；distribution 基底 22；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "3664",
+      "name": "安瑞-KY",
+      "topping_risk": 12.0,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 9.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -6.7,
+        "distMA240_z": 2.09,
+        "ret60": -4.0,
+        "drawdown_from_high": -54.1,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -7%（z=+2.1）；60日動能 -4%；已離高點 -54.1%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "3533",
+      "name": "嘉澤",
+      "topping_risk": 11.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 20.4,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -5.8,
+        "distMA240_z": -0.79,
+        "ret60": 3.5,
+        "drawdown_from_high": -36.8,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.56,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -6%（z=-0.8）；60日動能 +4%；已離高點 -36.8%（過熱權重×0.40）；distribution 基底 20；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "3026",
+      "name": "禾伸堂",
+      "topping_risk": 11.6,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 28.9,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 0.0
+      },
+      "features": {
+        "distMA240": -32.8,
+        "distMA240_z": -1.23,
+        "ret60": -60.7,
+        "drawdown_from_high": -68.9,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.67,
+        "nbc15_z60": 0.49,
+        "sbd_z60": 0.75,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -33%（z=-1.2）；60日動能 -61%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -68.9%（過熱權重×0.40）；distribution 基底 29；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "2465",
+      "name": "麗臺",
+      "topping_risk": 11.4,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 20.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 13.8,
+        "distMA240_z": -0.4,
+        "ret60": 1.6,
+        "drawdown_from_high": -43.0,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.55,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +14%（z=-0.4）；60日動能 +2%；已離高點 -43.0%（過熱權重×0.40）；distribution 基底 20；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "1519",
+      "name": "華城",
       "topping_risk": 11.1,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 17.0,
-        "stretch": 3.1,
-        "momentum": 0.5,
+        "base_distribution": 19.5,
+        "stretch": 0.0,
+        "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 22.0,
-        "distMA240_z": 1.24,
-        "ret60": 21.3,
-        "drawdown_from_high": -16.2,
+        "distMA240": -13.2,
+        "distMA240_z": -0.87,
+        "ret60": -11.2,
+        "drawdown_from_high": -36.8,
         "near_high": false,
-        "high_factor": 0.63,
-        "confirm_factor": 0.52,
+        "high_factor": 0.4,
+        "confirm_factor": 0.55,
         "nbc15_z60": null,
         "sbd_z60": null,
         "quadrant": null,
@@ -2033,88 +1883,88 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +22%（z=+1.2）；60日動能 +21%；已離高點 -16.2%（過熱權重×0.63）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -13%（z=-0.9）；60日動能 -11%；已離高點 -36.8%（過熱權重×0.40）；distribution 基底 20；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "6418",
-      "name": "詠昇",
-      "topping_risk": 11.0,
+      "symbol": "2395",
+      "name": "研華",
+      "topping_risk": 10.8,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 17.0,
-        "stretch": 2.5,
-        "momentum": 0.7,
-        "chip_distribution": null
+        "base_distribution": 20.8,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 8.2
       },
       "features": {
-        "distMA240": 23.9,
-        "distMA240_z": 1.27,
-        "ret60": 22.3,
-        "drawdown_from_high": -20.0,
-        "near_high": false,
-        "high_factor": 0.45,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
+        "distMA240": 58.8,
+        "distMA240_z": 0.84,
+        "ret60": 10.5,
+        "drawdown_from_high": -5.4,
+        "near_high": true,
+        "high_factor": 1.0,
+        "confirm_factor": 0.56,
+        "nbc15_z60": 0.17,
+        "sbd_z60": 0.17,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +24%（z=+1.3）；60日動能 +22%；已離高點 -20.0%（過熱權重×0.45）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "3564",
-      "name": "其陽",
-      "topping_risk": 10.7,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 10.0,
-        "stretch": 14.3,
-        "momentum": 4.9,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 34.3,
-        "distMA240_z": 2.1,
-        "ret60": 32.1,
-        "drawdown_from_high": -13.3,
-        "near_high": false,
-        "high_factor": 0.76,
-        "confirm_factor": 0.43,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +34%（z=+2.1）；60日動能 +32%；已離高點 -13.3%（過熱權重×0.76）；distribution 基底 10；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +59%（z=+0.8）；60日動能 +10%；主力×賣買家差 主力吸籌(Q1) 派發分 8；distribution 基底 21；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "3532",
       "name": "3532",
-      "topping_risk": 10.6,
+      "topping_risk": 10.4,
       "tier": "C",
       "tier_label": "正常",
       "components": {
-        "base_distribution": 17.6,
+        "base_distribution": 18.2,
         "stretch": 0.0,
         "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -33.3,
-        "distMA240_z": -1.76,
-        "ret60": -60.0,
-        "drawdown_from_high": -65.4,
+        "distMA240": -31.6,
+        "distMA240_z": -1.72,
+        "ret60": -59.0,
+        "drawdown_from_high": -64.4,
         "near_high": false,
         "high_factor": 0.4,
+        "confirm_factor": 0.53,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -32%（z=-1.7）；60日動能 -59%；已離高點 -64.4%（過熱權重×0.40）；distribution 基底 18；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6231",
+      "name": "系微",
+      "topping_risk": 10.1,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 1.5,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 20.1,
+        "distMA240_z": 1.13,
+        "ret60": 16.6,
+        "drawdown_from_high": -17.4,
+        "near_high": false,
+        "high_factor": 0.57,
         "confirm_factor": 0.52,
         "nbc15_z60": null,
         "sbd_z60": null,
@@ -2123,43 +1973,13 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -33%（z=-1.8）；60日動能 -60%；已離高點 -65.4%（過熱權重×0.40）；distribution 基底 18；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6446",
-      "name": "藥華藥",
-      "topping_risk": 10.6,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 16.7,
-        "stretch": 0.0,
-        "momentum": 3.1,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 49.9,
-        "distMA240_z": -0.04,
-        "ret60": 25.1,
-        "drawdown_from_high": -8.8,
-        "near_high": false,
-        "high_factor": 0.96,
-        "confirm_factor": 0.51,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +50%（z=-0.0）；60日動能 +25%；已離高點 -8.8%（過熱權重×0.96）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +20%（z=+1.1）；60日動能 +17%；已離高點 -17.4%（過熱權重×0.57）；distribution 基底 17；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "6550",
       "name": "北極星藥業-KY",
-      "topping_risk": 10.2,
+      "topping_risk": 9.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -2169,10 +1989,10 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -30.8,
-        "distMA240_z": 0.9,
+        "distMA240": -36.6,
+        "distMA240_z": 0.56,
         "ret60": 9.5,
-        "drawdown_from_high": -69.6,
+        "drawdown_from_high": -72.3,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.52,
@@ -2183,133 +2003,13 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -31%（z=+0.9）；60日動能 +10%；已離高點 -69.6%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "8298",
-      "name": "8298",
-      "topping_risk": 10.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -3.0,
-        "distMA240_z": -0.94,
-        "ret60": 1.0,
-        "drawdown_from_high": -32.6,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -3%（z=-0.9）；60日動能 +1%；已離高點 -32.6%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2316",
-      "name": "楠梓電",
-      "topping_risk": 10.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 4.7,
-        "distMA240_z": -1.0,
-        "ret60": -10.9,
-        "drawdown_from_high": -38.4,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +5%（z=-1.0）；60日動能 -11%；已離高點 -38.4%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2374",
-      "name": "佳能",
-      "topping_risk": 10.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -12.9,
-        "distMA240_z": -0.73,
-        "ret60": -10.3,
-        "drawdown_from_high": -34.8,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -13%（z=-0.7）；60日動能 -10%；已離高點 -34.8%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "4585",
-      "name": "達明",
-      "topping_risk": 10.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -20.9,
-        "distMA240_z": -0.34,
-        "ret60": -19.5,
-        "drawdown_from_high": -40.8,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -21%（z=-0.3）；60日動能 -20%；已離高點 -40.8%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -37%（z=+0.6）；60日動能 +10%；已離高點 -72.3%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "6142",
       "name": "友勁",
-      "topping_risk": 10.2,
+      "topping_risk": 9.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -2319,10 +2019,10 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -16.1,
-        "distMA240_z": -1.13,
-        "ret60": -17.6,
-        "drawdown_from_high": -33.6,
+        "distMA240": -7.7,
+        "distMA240_z": -0.2,
+        "ret60": -9.3,
+        "drawdown_from_high": -27.0,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.52,
@@ -2333,13 +2033,13 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -16%（z=-1.1）；60日動能 -18%；已離高點 -33.6%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -8%（z=-0.2）；60日動能 -9%；已離高點 -27.0%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "6166",
-      "name": "凌華",
-      "topping_risk": 10.2,
+      "symbol": "2316",
+      "name": "楠梓電",
+      "topping_risk": 9.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -2349,9 +2049,129 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": 30.3,
-        "distMA240_z": 0.04,
-        "ret60": -1.1,
+        "distMA240": 14.7,
+        "distMA240_z": -0.64,
+        "ret60": -3.1,
+        "drawdown_from_high": -32.4,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +15%（z=-0.6）；60日動能 -3%；已離高點 -32.4%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "2365",
+      "name": "昆盈",
+      "topping_risk": 9.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -16.9,
+        "distMA240_z": -0.32,
+        "ret60": -8.5,
+        "drawdown_from_high": -38.2,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -17%（z=-0.3）；60日動能 -8%；已離高點 -38.2%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "4510",
+      "name": "高鋒",
+      "topping_risk": 9.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -3.9,
+        "distMA240_z": 0.06,
+        "ret60": -4.6,
+        "drawdown_from_high": -24.4,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -4%（z=+0.1）；60日動能 -5%；已離高點 -24.4%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7805",
+      "name": "威聯通",
+      "topping_risk": 9.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -8.2,
+        "distMA240_z": 0.03,
+        "ret60": -7.4,
+        "drawdown_from_high": -27.9,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -8%（z=+0.0）；60日動能 -7%；已離高點 -27.9%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6166",
+      "name": "凌華",
+      "topping_risk": 9.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 29.9,
+        "distMA240_z": 0.03,
+        "ret60": -3.3,
         "drawdown_from_high": -21.6,
         "near_high": false,
         "high_factor": 0.4,
@@ -2363,386 +2183,326 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +30%（z=+0.0）；60日動能 -1%；已離高點 -21.6%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +30%（z=+0.0）；60日動能 -3%；已離高點 -21.6%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "6215",
       "name": "和椿",
-      "topping_risk": 10.2,
+      "topping_risk": 9.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
         "base_distribution": 17.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -17.8,
-        "distMA240_z": -0.84,
-        "ret60": -15.0,
-        "drawdown_from_high": -38.5,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -18%（z=-0.8）；60日動能 -15%；已離高點 -38.5%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "8088",
-      "name": "品安",
-      "topping_risk": 10.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -26.4,
-        "distMA240_z": -1.3,
-        "ret60": -14.8,
-        "drawdown_from_high": -50.1,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -26%（z=-1.3）；60日動能 -15%；已離高點 -50.1%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "8374",
-      "name": "羅昇",
-      "topping_risk": 10.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -15.6,
-        "distMA240_z": -0.43,
-        "ret60": -11.2,
-        "drawdown_from_high": -40.7,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -16%（z=-0.4）；60日動能 -11%；已離高點 -40.7%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6842",
-      "name": "6842",
-      "topping_risk": 10.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 17.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -1.6,
-        "distMA240_z": -0.61,
-        "ret60": 2.1,
-        "drawdown_from_high": -53.9,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.52,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -2%（z=-0.6）；60日動能 +2%；已離高點 -53.9%（過熱權重×0.40）；distribution 基底 17；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2330",
-      "name": "2330",
-      "topping_risk": 10.2,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 14.6,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 13.0
-      },
-      "features": {
-        "distMA240": -4.9,
-        "distMA240_z": -2.31,
-        "ret60": -16.3,
-        "drawdown_from_high": -19.9,
-        "near_high": false,
-        "high_factor": 0.46,
-        "confirm_factor": 0.49,
-        "nbc15_z60": 0.1,
-        "sbd_z60": -0.28,
-        "quadrant": "Q4",
-        "quadrant_name_cn": "短線推升"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -5%（z=-2.3）；60日動能 -16%；主力×賣買家差 短線推升(Q4) 派發分 13；已離高點 -19.9%（過熱權重×0.46）；distribution 基底 15；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6533",
-      "name": "晶心科",
-      "topping_risk": 10.0,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 23.9,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 0.0
-      },
-      "features": {
-        "distMA240": 4.0,
-        "distMA240_z": 0.61,
-        "ret60": -14.1,
-        "drawdown_from_high": -35.3,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.6,
-        "nbc15_z60": 0.1,
-        "sbd_z60": 0.06,
-        "quadrant": "Q1",
-        "quadrant_name_cn": "主力吸籌"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +4%（z=+0.6）；60日動能 -14%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -35.3%（過熱權重×0.40）；distribution 基底 24；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "9914",
-      "name": "9914",
-      "topping_risk": 9.8,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 16.3,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -7.7,
-        "distMA240_z": 0.92,
-        "ret60": -3.9,
-        "drawdown_from_high": -32.0,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.51,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -8%（z=+0.9）；60日動能 -4%；已離高點 -32.0%（過熱權重×0.40）；distribution 基底 16；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "8477",
-      "name": "創業家",
-      "topping_risk": 9.0,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 15.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 14.6,
-        "distMA240_z": 0.48,
-        "ret60": 15.0,
-        "drawdown_from_high": -20.5,
-        "near_high": false,
-        "high_factor": 0.43,
-        "confirm_factor": 0.49,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +15%（z=+0.5）；60日動能 +15%；已離高點 -20.5%（過熱權重×0.43）；distribution 基底 15；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6285",
-      "name": "啟碁",
-      "topping_risk": 8.5,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 19.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": 1.6
-      },
-      "features": {
-        "distMA240": 29.4,
-        "distMA240_z": -0.21,
-        "ret60": 18.5,
-        "drawdown_from_high": -10.1,
-        "near_high": false,
-        "high_factor": 0.9,
-        "confirm_factor": 0.54,
-        "nbc15_z60": 0.25,
-        "sbd_z60": 0.76,
-        "quadrant": "Q1",
-        "quadrant_name_cn": "主力吸籌"
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +29%（z=-0.2）；60日動能 +18%；主力×賣買家差 主力吸籌(Q1) 派發分 2；已離高點 -10.1%（過熱權重×0.90）；distribution 基底 19；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "2233",
-      "name": "宇隆",
-      "topping_risk": 8.4,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 14.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -45.5,
-        "distMA240_z": -1.37,
-        "ret60": -31.7,
-        "drawdown_from_high": -70.0,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.48,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -46%（z=-1.4）；60日動能 -32%；已離高點 -70.0%（過熱權重×0.40）；distribution 基底 14；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "6588",
-      "name": "東典光電",
-      "topping_risk": 8.4,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 14.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -5.2,
-        "distMA240_z": -1.0,
-        "ret60": -19.3,
-        "drawdown_from_high": -43.3,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.48,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -5%（z=-1.0）；60日動能 -19%；已離高點 -43.3%（過熱權重×0.40）；distribution 基底 14；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "3664",
-      "name": "安瑞-KY",
-      "topping_risk": 7.6,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 11.0,
-        "stretch": 3.6,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -15.5,
-        "distMA240_z": 1.51,
-        "ret60": -12.6,
-        "drawdown_from_high": -58.3,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.44,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -16%（z=+1.5）；60日動能 -13%；已離高點 -58.3%（過熱權重×0.40）；distribution 基底 11；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "1503",
-      "name": "1503",
-      "topping_risk": 7.1,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 11.8,
         "stretch": 0.0,
         "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
         "distMA240": -14.1,
-        "distMA240_z": -1.48,
-        "ret60": -14.3,
-        "drawdown_from_high": -35.8,
+        "distMA240_z": -0.52,
+        "ret60": -11.5,
+        "drawdown_from_high": -35.7,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -14%（z=-0.5）；60日動能 -12%；已離高點 -35.7%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6418",
+      "name": "詠昇",
+      "topping_risk": 9.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 16.4,
+        "distMA240_z": 0.92,
+        "ret60": 14.6,
+        "drawdown_from_high": -24.9,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +16%（z=+0.9）；60日動能 +15%；已離高點 -24.9%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "8298",
+      "name": "8298",
+      "topping_risk": 9.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -0.4,
+        "distMA240_z": -0.87,
+        "ret60": 3.7,
+        "drawdown_from_high": -30.7,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -0%（z=-0.9）；60日動能 +4%；已離高點 -30.7%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "8477",
+      "name": "創業家",
+      "topping_risk": 9.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 14.8,
+        "distMA240_z": 0.49,
+        "ret60": 17.4,
+        "drawdown_from_high": -20.2,
+        "near_high": false,
+        "high_factor": 0.45,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +15%（z=+0.5）；60日動能 +17%；已離高點 -20.2%（過熱權重×0.45）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "1536",
+      "name": "和大",
+      "topping_risk": 9.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 17.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -14.2,
+        "distMA240_z": -0.05,
+        "ret60": -9.5,
+        "drawdown_from_high": -35.5,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.52,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -14%（z=-0.1）；60日動能 -10%；已離高點 -35.5%（過熱權重×0.40）；distribution 基底 17；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "9914",
+      "name": "9914",
+      "topping_risk": 8.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 15.2,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -8.2,
+        "distMA240_z": 0.88,
+        "ret60": -5.1,
+        "drawdown_from_high": -32.4,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.49,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -8%（z=+0.9）；60日動能 -5%；已離高點 -32.4%（過熱權重×0.40）；distribution 基底 15；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "4160",
+      "name": "訊聯基因",
+      "topping_risk": 8.1,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 13.0,
+        "stretch": 2.5,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -5.9,
+        "distMA240_z": 1.33,
+        "ret60": -3.3,
+        "drawdown_from_high": -28.9,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.47,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -6%（z=+1.3）；60日動能 -3%；已離高點 -28.9%（過熱權重×0.40）；distribution 基底 13；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6588",
+      "name": "東典光電",
+      "topping_risk": 8.0,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 14.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 4.0,
+        "distMA240_z": -0.87,
+        "ret60": -7.5,
+        "drawdown_from_high": -37.7,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.48,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +4%（z=-0.9）；60日動能 -8%；已離高點 -37.7%（過熱權重×0.40）；distribution 基底 14；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7737",
+      "name": "7737",
+      "topping_risk": 8.0,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 14.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -54.3,
+        "distMA240_z": -2.34,
+        "ret60": -56.9,
+        "drawdown_from_high": -64.5,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.48,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -54%（z=-2.3）；60日動能 -57%；已離高點 -64.5%（過熱權重×0.40）；distribution 基底 14；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7607",
+      "name": "7607",
+      "topping_risk": 7.9,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 13.0,
+        "stretch": 0.0,
+        "momentum": 3.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -2.8,
+        "distMA240_z": 0.26,
+        "ret60": 32.7,
+        "drawdown_from_high": -34.3,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.47,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -3%（z=+0.3）；60日動能 +33%；已離高點 -34.3%（過熱權重×0.40）；distribution 基底 13；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "3259",
+      "name": "鑫創",
+      "topping_risk": 7.1,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 12.0,
+        "stretch": 0.0,
+        "momentum": 1.2,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -16.4,
+        "distMA240_z": 0.54,
+        "ret60": 25.1,
+        "drawdown_from_high": -46.7,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.45,
@@ -2753,13 +2513,103 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -14%（z=-1.5）；60日動能 -14%；已離高點 -35.8%（過熱權重×0.40）；distribution 基底 12；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -16%（z=+0.5）；60日動能 +25%；已離高點 -46.7%（過熱權重×0.40）；distribution 基底 12；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "4534",
+      "name": "慶騰",
+      "topping_risk": 6.9,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 12.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -4.7,
+        "distMA240_z": -0.86,
+        "ret60": -9.9,
+        "drawdown_from_high": -40.7,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.45,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -5%（z=-0.9）；60日動能 -10%；已離高點 -40.7%（過熱權重×0.40）；distribution 基底 12；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6838",
+      "name": "台新藥",
+      "topping_risk": 6.9,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 12.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -15.2,
+        "distMA240_z": -0.4,
+        "ret60": -17.9,
+        "drawdown_from_high": -34.2,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.45,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -15%（z=-0.4）；60日動能 -18%；已離高點 -34.2%（過熱權重×0.40）；distribution 基底 12；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "1503",
+      "name": "1503",
+      "topping_risk": 6.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 11.8,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -12.0,
+        "distMA240_z": -1.32,
+        "ret60": -11.3,
+        "drawdown_from_high": -34.3,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.45,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -12%（z=-1.3）；60日動能 -11%；已離高點 -34.3%（過熱權重×0.40）；distribution 基底 12；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "2382",
       "name": "2382",
-      "topping_risk": 6.9,
+      "topping_risk": 6.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -2769,100 +2619,70 @@
         "chip_distribution": 0.0
       },
       "features": {
-        "distMA240": -5.7,
-        "distMA240_z": -1.28,
-        "ret60": -14.5,
-        "drawdown_from_high": -27.6,
+        "distMA240": -3.6,
+        "distMA240_z": -1.09,
+        "ret60": -12.0,
+        "drawdown_from_high": -26.0,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.51,
-        "nbc15_z60": 1.29,
-        "sbd_z60": 1.87,
+        "nbc15_z60": 1.1,
+        "sbd_z60": 1.61,
         "quadrant": "Q1",
         "quadrant_name_cn": "主力吸籌"
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -6%（z=-1.3）；60日動能 -14%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -27.6%（過熱權重×0.40）；distribution 基底 16；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -4%（z=-1.1）；60日動能 -12%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -26.0%（過熱權重×0.40）；distribution 基底 16；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "3485",
-      "name": "敘豐",
-      "topping_risk": 6.6,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 11.0,
-        "stretch": 0.0,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": -32.1,
-        "distMA240_z": -1.47,
-        "ret60": -25.5,
-        "drawdown_from_high": -60.5,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.44,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -32%（z=-1.5）；60日動能 -26%；已離高點 -60.5%（過熱權重×0.40）；distribution 基底 11；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "4924",
-      "name": "欣厚-KY",
-      "topping_risk": 6.1,
-      "tier": "C",
-      "tier_label": "正常",
-      "components": {
-        "base_distribution": 10.0,
-        "stretch": 0.5,
-        "momentum": 0.0,
-        "chip_distribution": null
-      },
-      "features": {
-        "distMA240": 28.0,
-        "distMA240_z": 1.08,
-        "ret60": 0.0,
-        "drawdown_from_high": -23.5,
-        "near_high": false,
-        "high_factor": 0.4,
-        "confirm_factor": 0.43,
-        "nbc15_z60": null,
-        "sbd_z60": null,
-        "quadrant": null,
-        "quadrant_name_cn": null
-      },
-      "dist_tier": "C",
-      "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 +28%（z=+1.1）；60日動能 +0%；已離高點 -23.5%（過熱權重×0.40）；distribution 基底 10；大盤 🟡 警告區（×1.05）"
-    },
-    {
-      "symbol": "3259",
-      "name": "鑫創",
+      "symbol": "2330",
+      "name": "2330",
       "topping_risk": 6.0,
       "tier": "C",
       "tier_label": "正常",
       "components": {
+        "base_distribution": 15.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 0.0
+      },
+      "features": {
+        "distMA240": -2.5,
+        "distMA240_z": -2.14,
+        "ret60": -14.1,
+        "drawdown_from_high": -17.7,
+        "near_high": false,
+        "high_factor": 0.56,
+        "confirm_factor": 0.49,
+        "nbc15_z60": 1.7,
+        "sbd_z60": 1.68,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -2%（z=-2.1）；60日動能 -14%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -17.7%（過熱權重×0.56）；distribution 基底 15；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6708",
+      "name": "天擎",
+      "topping_risk": 5.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
         "base_distribution": 10.0,
         "stretch": 0.0,
         "momentum": 0.0,
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -24.1,
-        "distMA240_z": 0.03,
-        "ret60": 11.1,
-        "drawdown_from_high": -51.5,
+        "distMA240": 18.9,
+        "distMA240_z": 0.35,
+        "ret60": 17.3,
+        "drawdown_from_high": -40.7,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.43,
@@ -2873,13 +2693,13 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -24%（z=+0.0）；60日動能 +11%；已離高點 -51.5%（過熱權重×0.40）；distribution 基底 10；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +19%（z=+0.3）；60日動能 +17%；已離高點 -40.7%（過熱權重×0.40）；distribution 基底 10；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "4919",
       "name": "新唐",
-      "topping_risk": 6.0,
+      "topping_risk": 5.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -2889,10 +2709,10 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -2.6,
-        "distMA240_z": -0.73,
-        "ret60": -13.6,
-        "drawdown_from_high": -46.3,
+        "distMA240": 0.5,
+        "distMA240_z": -0.68,
+        "ret60": -10.3,
+        "drawdown_from_high": -44.5,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.43,
@@ -2903,13 +2723,13 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -3%（z=-0.7）；60日動能 -14%；已離高點 -46.3%（過熱權重×0.40）；distribution 基底 10；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +0%（z=-0.7）；60日動能 -10%；已離高點 -44.5%（過熱權重×0.40）；distribution 基底 10；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "4747",
-      "name": "強生製藥",
-      "topping_risk": 6.0,
+      "symbol": "6786",
+      "name": "6786",
+      "topping_risk": 5.7,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -2919,10 +2739,10 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -26.7,
-        "distMA240_z": -0.89,
-        "ret60": -24.4,
-        "drawdown_from_high": -39.6,
+        "distMA240": -23.3,
+        "distMA240_z": -0.95,
+        "ret60": 5.9,
+        "drawdown_from_high": -60.9,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.43,
@@ -2933,13 +2753,133 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -27%（z=-0.9）；60日動能 -24%；已離高點 -39.6%（過熱權重×0.40）；distribution 基底 10；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -23%（z=-0.9）；60日動能 +6%；已離高點 -60.9%（過熱權重×0.40）；distribution 基底 10；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "6898",
-      "name": "6898",
-      "topping_risk": 4.8,
+      "symbol": "3653",
+      "name": "健策",
+      "topping_risk": 5.6,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 14.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 0.0
+      },
+      "features": {
+        "distMA240": 13.3,
+        "distMA240_z": -1.35,
+        "ret60": -28.6,
+        "drawdown_from_high": -31.6,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.48,
+        "nbc15_z60": 1.87,
+        "sbd_z60": 1.9,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +13%（z=-1.4）；60日動能 -29%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -31.6%（過熱權重×0.40）；distribution 基底 14；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "3017",
+      "name": "奇鋐",
+      "topping_risk": 5.2,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 13.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 0.0
+      },
+      "features": {
+        "distMA240": -6.2,
+        "distMA240_z": -2.25,
+        "ret60": -31.6,
+        "drawdown_from_high": -36.9,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.47,
+        "nbc15_z60": 2.12,
+        "sbd_z60": 1.84,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -6%（z=-2.2）；60日動能 -32%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -36.9%（過熱權重×0.40）；distribution 基底 13；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "2492",
+      "name": "華新科",
+      "topping_risk": 5.0,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 12.4,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 0.0
+      },
+      "features": {
+        "distMA240": -19.4,
+        "distMA240_z": -1.12,
+        "ret60": -30.1,
+        "drawdown_from_high": -65.6,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.46,
+        "nbc15_z60": 0.01,
+        "sbd_z60": 0.06,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -19%（z=-1.1）；60日動能 -30%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -65.6%（過熱權重×0.40）；distribution 基底 12；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "2327",
+      "name": "2327",
+      "topping_risk": 4.7,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 11.7,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": 0.0
+      },
+      "features": {
+        "distMA240": -33.8,
+        "distMA240_z": -1.35,
+        "ret60": -41.1,
+        "drawdown_from_high": -71.7,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.45,
+        "nbc15_z60": 0.17,
+        "sbd_z60": 0.29,
+        "quadrant": "Q1",
+        "quadrant_name_cn": "主力吸籌"
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -34%（z=-1.4）；60日動能 -41%；主力×賣買家差 主力吸籌(Q1) 派發分 0；已離高點 -71.7%（過熱權重×0.40）；distribution 基底 12；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "6541",
+      "name": "泰福-KY",
+      "topping_risk": 4.6,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -2949,10 +2889,10 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -13.1,
-        "distMA240_z": 0.12,
-        "ret60": -10.9,
-        "drawdown_from_high": -39.8,
+        "distMA240": -19.7,
+        "distMA240_z": 0.27,
+        "ret60": 1.3,
+        "drawdown_from_high": -50.5,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.4,
@@ -2963,13 +2903,43 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -13%（z=+0.1）；60日動能 -11%；已離高點 -39.8%（過熱權重×0.40）；distribution 基底 8；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -20%（z=+0.3）；60日動能 +1%；已離高點 -50.5%（過熱權重×0.40）；distribution 基底 8；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "4924",
+      "name": "欣厚-KY",
+      "topping_risk": 4.3,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 7.0,
+        "stretch": 1.2,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": 31.4,
+        "distMA240_z": 1.2,
+        "ret60": 10.3,
+        "drawdown_from_high": -21.4,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.39,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 +31%（z=+1.2）；60日動能 +10%；已離高點 -21.4%（過熱權重×0.40）；distribution 基底 7；大盤 🟢 正常（×1.0）"
     },
     {
       "symbol": "6907",
       "name": "雅特力-KY",
-      "topping_risk": 2.4,
+      "topping_risk": 2.3,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -2979,10 +2949,10 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -15.8,
-        "distMA240_z": -0.87,
-        "ret60": -35.2,
-        "drawdown_from_high": -50.6,
+        "distMA240": -7.6,
+        "distMA240_z": -0.57,
+        "ret60": -28.3,
+        "drawdown_from_high": -45.8,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.35,
@@ -2993,13 +2963,13 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -16%（z=-0.9）；60日動能 -35%；已離高點 -50.6%（過熱權重×0.40）；distribution 基底 4；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -8%（z=-0.6）；60日動能 -28%；已離高點 -45.8%（過熱權重×0.40）；distribution 基底 4；大盤 🟢 正常（×1.0）"
     },
     {
-      "symbol": "7745",
-      "name": "7745",
-      "topping_risk": 2.4,
+      "symbol": "7848",
+      "name": "7848",
+      "topping_risk": 2.3,
       "tier": "C",
       "tier_label": "正常",
       "components": {
@@ -3009,10 +2979,10 @@
         "chip_distribution": null
       },
       "features": {
-        "distMA240": -28.1,
-        "distMA240_z": 0.65,
-        "ret60": -9.3,
-        "drawdown_from_high": -71.9,
+        "distMA240": -33.0,
+        "distMA240_z": -1.51,
+        "ret60": -40.5,
+        "drawdown_from_high": -52.7,
         "near_high": false,
         "high_factor": 0.4,
         "confirm_factor": 0.35,
@@ -3023,19 +2993,49 @@
       },
       "dist_tier": "C",
       "dist_phase": "Phase A（早期 / 仍強）",
-      "market_multiplier": 1.05,
-      "reason": "年線乖離 -28%（z=+0.7）；60日動能 -9%；已離高點 -71.9%（過熱權重×0.40）；distribution 基底 4；大盤 🟡 警告區（×1.05）"
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -33%（z=-1.5）；60日動能 -40%；已離高點 -52.7%（過熱權重×0.40）；distribution 基底 4；大盤 🟢 正常（×1.0）"
+    },
+    {
+      "symbol": "7415",
+      "name": "7415",
+      "topping_risk": 0.6,
+      "tier": "C",
+      "tier_label": "正常",
+      "components": {
+        "base_distribution": 1.0,
+        "stretch": 0.0,
+        "momentum": 0.0,
+        "chip_distribution": null
+      },
+      "features": {
+        "distMA240": -24.3,
+        "distMA240_z": null,
+        "ret60": -32.6,
+        "drawdown_from_high": -65.8,
+        "near_high": false,
+        "high_factor": 0.4,
+        "confirm_factor": 0.31,
+        "nbc15_z60": null,
+        "sbd_z60": null,
+        "quadrant": null,
+        "quadrant_name_cn": null
+      },
+      "dist_tier": "C",
+      "dist_phase": "Phase A（早期 / 仍強）",
+      "market_multiplier": 1.0,
+      "reason": "年線乖離 -24%；60日動能 -33%；已離高點 -65.8%（過熱權重×0.40）；distribution 基底 1；大盤 🟢 正常（×1.0）"
     }
   ],
   "summary": {
     "total": 100,
     "by_tier": {
       "S": 0,
-      "A": 0,
-      "B": 5,
-      "C": 95
+      "A": 1,
+      "B": 0,
+      "C": 99
     },
-    "n_high_risk": 0,
-    "avg": 19.7
+    "n_high_risk": 1,
+    "avg": 17.5
   }
 }
