@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "schema_version": "v2",
   "market_phase": {
     "value": "UNCLEAR",
@@ -7,20 +7,21 @@
     "confidence_band": "LOW",
     "reason": [
       "無 phase 規則滿足 ≥3 條 (BEAR 需 ≥4)",
-      "breadth_regime=weak, above_ma20=43.6%, adv_dec=0.31"
+      "breadth_regime=mixed, above_ma20=52.8%, adv_dec=0.75"
     ]
   },
   "risk_mode": {
-    "value": "DEFENSIVE",
+    "value": "NORMAL",
     "confidence": 60,
     "confidence_band": "MEDIUM",
     "reason": [
-      "phase=UNCLEAR, triggers=2"
+      "phase=UNCLEAR, triggers=0",
+      "不到 AGGRESSIVE 條件, 也未達 DEFENSIVE 門檻"
     ]
   },
   "market_structure": {
-    "taiex_trend": "DOWN",
-    "otc_trend": "DOWN",
+    "taiex_trend": "SIDEWAYS",
+    "otc_trend": "SIDEWAYS",
     "leadership": "LARGE_CAP",
     "breadth_status": "EXPANDING",
     "volume_status": "NORMAL"
@@ -47,9 +48,9 @@
   "master_weight_policy": {
     "Wyckoff": 16,
     "Minervini": 12,
-    "ONeil": 10,
+    "ONeil": 11,
     "Weinstein": 12,
-    "Darvas": 17,
+    "Darvas": 16,
     "Livermore": 12,
     "Lynch": 7,
     "Fisher": 7,
@@ -57,11 +58,11 @@
   },
   "discipline_policy": {
     "max_position_ratio_per_stock": 15,
-    "max_total_exposure": 49,
+    "max_total_exposure": 65,
     "allow_new_position": true,
     "allow_add_position": false,
-    "stop_loss_strictness": "HIGH",
-    "cash_minimum_ratio": 51
+    "stop_loss_strictness": "NORMAL",
+    "cash_minimum_ratio": 35
   },
   "orchestrator_instruction": {
     "action_bias": "MAINTAIN",
@@ -80,29 +81,29 @@
   "skill_feedback": {
     "active": true,
     "skill_index": {
-      "Wyckoff": 23.92,
-      "Minervini": 12.92,
-      "ONeil": 9.5,
-      "Weinstein": 14.6,
-      "Darvas": 25.88,
-      "Livermore": 12.8,
-      "Lynch": 0.14,
+      "Wyckoff": 23.28,
+      "Minervini": 13.38,
+      "ONeil": 9.74,
+      "Weinstein": 14.18,
+      "Darvas": 25.68,
+      "Livermore": 13.3,
+      "Lynch": 0.16,
       "Fisher": 0.26,
       "Buffett": 0.0
     },
     "n_days_with_data": 7,
-    "alpha": 0.377,
+    "alpha": 0.378,
     "alpha_mode": "dynamic",
-    "avg_skill_std": 2.28,
+    "avg_skill_std": 2.22,
     "skill_source": "phase_specific:UNCLEAR",
     "phase_days_current": 5
   },
   "summary": {
     "phase": "UNCLEAR",
-    "risk_mode": "DEFENSIVE",
+    "risk_mode": "NORMAL",
     "action_bias": "MAINTAIN",
     "skill_feedback_active": true
   },
-  "generated_at": "2026-12-28T22:01:01",
+  "generated_at": "2026-12-29T22:01:30",
   "available": true
 }
